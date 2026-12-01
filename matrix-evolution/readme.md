@@ -55,7 +55,7 @@ Virtual worlds become independent environments of existence rather than merely s
 
 ### Substrate 3.0 — Second Technical Singularity
 
-**Technological substrate:** Universal Achronous Relational (UARS).
+**Technological substrate:** Silicon computing combined with Universal Achronous Relational (UARS).
 
 Substrate 3.0 represents a fundamental transition in the organization of civilization.
 
