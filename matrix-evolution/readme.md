@@ -1,4 +1,4 @@
-# Matrix Evolution
+# Substrate Evolution
 
 **Part of the UARS Theory**
 
@@ -6,23 +6,23 @@ Evolution of computational substrates, virtual worlds, and civilizations across 
 
 ## Overview
 
-Matrix Evolution explores the technological and civilizational evolution from classical silicon-based computing to achronous computational systems and the emergence of a multi-substrate Universe.
+Substrate Evolution explores the technological and civilizational evolution from classical silicon-based computing to achronous computational systems and the emergence of a multi-substrate Universe.
 
-It describes three major generations of the Matrix:
+It describes three major generations of the Substrate:
 
-- **Matrix 1.0** — Classical computational reality.
-- **Matrix 2.0** — Hybrid silicon and quantum computational reality.
-- **Matrix 3.0** — Achronous civilization and the federation of Inner and Outer Civilizations.
+- **Substrate 1.0** — Classical computational reality.
+- **Substrate 2.0** — Hybrid silicon and quantum computational reality.
+- **Substrate 3.0** — Achronous civilization and the federation of Inner and Outer Civilizations.
 
-The project begins with the conceptual universe of *The Matrix Trilogy* by the Wachowski sisters and develops its technological and civilizational implications into a broader evolutionary framework.
+The project begins with the conceptual universe of *The Substrate Trilogy* by the Wachowski sisters and develops its technological and civilizational implications into a broader evolutionary framework.
 
 ## Evolutionary Generations
 
-### Matrix 1.0 — First Technical Singularity
+### Substrate 1.0 — First Technical Singularity
 
 **Technological substrate:** Classical silicon-based computing.
 
-Conceptual starting point: *The Matrix Trilogy*.
+Conceptual starting point: *The Substrate Trilogy*.
 
 Characteristics:
 
@@ -36,7 +36,7 @@ Characteristics:
 
 The emergence of sufficiently advanced computational intelligence and artificial realities capable of fundamentally changing the relationship between humans, machines, and perceived reality.
 
-### Matrix 2.0 — Hybrid Computational Era
+### Substrate 2.0 — Hybrid Computational Era
 
 **Technological substrate:** Silicon computing combined with first-generation quantum, time-free computers.
 
@@ -53,11 +53,11 @@ Characteristics:
 
 Virtual worlds become independent environments of existence rather than merely simulations of physical reality.
 
-### Matrix 3.0 — Second Technical Singularity
+### Substrate 3.0 — Second Technical Singularity
 
 **Technological substrate:** Universal Achronous Relational (UARS).
 
-Matrix 3.0 represents a fundamental transition in the organization of civilization.
+Substrate 3.0 represents a fundamental transition in the organization of civilization.
 
 Characteristics:
 
@@ -74,7 +74,7 @@ Virtual worlds evolve from alternative environments of existence into primary ce
 
 ## Civilizational Architecture
 
-Matrix 3.0 establishes two fundamental classes of civilizations.
+Substrate 3.0 establishes two fundamental classes of civilizations.
 
 ### Inner Civilizations
 
@@ -108,7 +108,7 @@ Characteristics:
 
 ## United Federation of Inner and Outer Civilizations
 
-Matrix 3.0 introduces a federative architecture connecting Inner and Outer Civilizations.
+Substrate 3.0 introduces a federative architecture connecting Inner and Outer Civilizations.
 
 The Federation provides an organizational framework for cooperation and interoperability between two fundamentally different civilizational substrates:
 
@@ -126,7 +126,7 @@ Both civilizational classes retain their distinct substrates, infrastructures, a
 
 ## Foundational Concepts
 
-Matrix Evolution distinguishes five fundamental concepts:
+Substrate Evolution distinguishes five fundamental concepts:
 
 1. **Substrate** — the fundamental environment supporting existence and organization.
 2. **Infrastructure** — computational and technological systems operating on a substrate.
@@ -140,26 +140,26 @@ These distinctions are essential for understanding the transition from classical
 
 | Generation | Technological Substrate | Singularity | Civilizational Development |
 |---|---|---|---|
-| Matrix 1.0 | Silicon | First Technical Singularity | Emergence of computational realities |
-| Matrix 2.0 | Silicon + Quantum / Time-Free | Transitional Era | Virtual worlds achieve functional equivalence with physical reality |
-| Matrix 3.0 | Silicon + Universal Relational Achronous | Second Technical Singularity | Federation of Inner and Outer Civilizations |
+| Substrate 1.0 | Silicon | First Technical Singularity | Emergence of computational realities |
+| Substrate 2.0 | Silicon + Quantum / Time-Free | Transitional Era | Virtual worlds achieve functional equivalence with physical reality |
+| Substrate 3.0 | Silicon + Universal Relational Achronous | Second Technical Singularity | Federation of Inner and Outer Civilizations |
 
 ## Repository Structure
 
 ```text
-matrix-evolution/
+Substrate-evolution/
 │
 ├── README.md
 │
-├── matrix-1.0/
+├── Substrate-1.0/
 │   ├── README.md
 │   └── concepts/
 │
-├── matrix-2.0/
+├── Substrate-2.0/
 │   ├── README.md
 │   └── concepts/
 │
-├── matrix-3.0/
+├── Substrate-3.0/
 │   ├── README.md
 │   └── concepts/
 │
@@ -184,14 +184,14 @@ matrix-evolution/
 
 ## Relationship with UARS
 
-Matrix Evolution is part of the broader UARS ecosystem.
+Substrate Evolution is part of the broader UARS ecosystem.
 
 UARS provides the Universal Achronous Relational substrate underlying Inner Civilizations.
 
-Matrix Evolution explores the consequences of this substrate for computational systems, virtual worlds, civilizational development, and the emergence of a federated multi-substrate Universe.
+Substrate Evolution explores the consequences of this substrate for computational systems, virtual worlds, civilizational development, and the emergence of a federated multi-substrate Universe.
 
 ## Vision
 
 **From simulated reality to autonomous virtual worlds. From autonomous virtual worlds to achronous civilizations. From separate civilizations to a federated Universe.**
 
-Matrix Evolution explores the transition from the First to the Second Technical Singularity and the emergence of a civilization capable of existing and developing across fundamentally different substrates.
+Substrate Evolution explores the transition from the First to the Second Technical Singularity and the emergence of a civilization capable of existing and developing across fundamentally different substrates.
