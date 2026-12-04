@@ -1,6 +1,6 @@
-# ARC — Achronal Relational Connectivity
+# ARC — Achronous Relational Connectivity
 ## Conceptual Research Report
-### Quantum Entanglement Through the Lens of Achronal Substrate and Relational Gravity
+### Quantum Entanglement Through the Lens of Achronous Substrate and Relational Gravity
 
 **Status:** Working Hypothesis  
 **Research Domain:** Quantum Foundations, Emergent Spacetime, Relational Ontology, Quantum Gravity  
@@ -10,11 +10,11 @@
 
 # 1. Executive Summary
 
-This document introduces ARC (Achronal Relational Connectivity) as a conceptual mechanism for interpreting quantum entanglement within the broader UARS framework.
+This document introduces ARC (Achronous Relational Connectivity) as a conceptual mechanism for interpreting quantum entanglement within the broader UARS framework.
 
 The central hypothesis is:
 
-**Quantum entanglement is a physical manifestation of achronal relational connectivity between quantum systems, independent of their spacetime separation.**
+**Quantum entanglement is a physical manifestation of Achronous relational connectivity between quantum systems, independent of their spacetime separation.**
 
 The hypothesis suggests that spatially separated quantum systems may remain fundamentally connected through a deeper relational structure that does not depend on conventional spacetime distance or temporal separation.
 
@@ -62,7 +62,7 @@ Consequently, spatial distance does not necessarily represent fundamental relati
 
 Two systems may be spatially distant while remaining structurally connected.
 
-# 3. ARC — Achronal Relational Connectivity
+# 3. ARC — Achronous Relational Connectivity
 
 ## 3.1. Definition
 
@@ -70,7 +70,7 @@ ARC is defined as a hypothesized fundamental relational property connecting quan
 
 Its central proposition:
 
-"Quantum entanglement is a physical manifestation of achronal relational connectivity between quantum systems, independent of their spacetime separation."
+"Quantum entanglement is a physical manifestation of Achronous relational connectivity between quantum systems, independent of their spacetime separation."
 
 ARC does not propose conventional information transmission between entangled particles.
 
@@ -82,7 +82,7 @@ Instead, it explores the possibility that correlated quantum systems are manifes
 
 Fundamental relations may be more basic than spacetime geometry.
 
-**Principle 2 — Achronal Connectivity**
+**Principle 2 — Achronous Connectivity**
 
 Fundamental relational connectivity does not require temporal mediation.
 
@@ -92,7 +92,7 @@ Spacetime distance does not necessarily imply fundamental relational independenc
 
 **Principle 4 — Quantum Manifestation**
 
-Quantum entanglement may represent an observable manifestation of achronal relational connectivity.
+Quantum entanglement may represent an observable manifestation of Achronous relational connectivity.
 
 **Principle 5 — No-Signalling Compatibility**
 
@@ -116,7 +116,7 @@ The systems are spatially distinguishable but remain components of a common fund
 
 Their correlations do not require signals to propagate between them at measurement time.
 
-Instead, the correlations arise from their participation in a shared quantum state, potentially grounded in an underlying achronal relational structure.
+Instead, the correlations arise from their participation in a shared quantum state, potentially grounded in an underlying Achronous relational structure.
 
 Importantly, ARC must not assume that measurement outcomes are predetermined by classical hidden variables.
 
@@ -128,8 +128,8 @@ The research framework proposes three conceptual layers.
 
 | Layer | Component | Function |
 |---|---|---|
-| L0 | UARS | Fundamental achronal relational ontology |
-| L1 | ARC | Achronal connectivity between quantum systems |
+| L0 | UARS | Fundamental Achronous relational ontology |
+| L1 | ARC | Achronous connectivity between quantum systems |
 | L2 | Relational Gravity | Emergent spacetime geometry and gravitational manifestations |
 
 The proposed relationship is:
@@ -185,7 +185,7 @@ The following objectives define the transition from conceptual ontology to mathe
 
 ### Objective A — Formalize UARS
 
-Develop a mathematical definition of the achronal relational structure.
+Develop a mathematical definition of the Achronous relational structure.
 
 Investigate:
 - Relational graphs and hypergraphs.
@@ -196,7 +196,7 @@ Investigate:
 
 ### Objective B — Formalize ARC
 
-Define a mathematical object representing achronal relational connectivity.
+Define a mathematical object representing Achronous relational connectivity.
 
 Investigate whether ARC can be represented through:
 
@@ -237,7 +237,7 @@ Possible research directions include:
 The following questions should guide further investigation.
 
 1. Is ARC an independent fundamental property or an emergent property of UARS?
-2. Is achronal connectivity symmetric, directed, or more generally relational?
+2. Is Achronous connectivity symmetric, directed, or more generally relational?
 3. Does ARC connect individual quantum systems, quantum events, or entire quantum states?
 4. Can ARC be represented without introducing an implicit temporal structure?
 5. Is spatial distance an emergent measure of relational separation?
@@ -258,7 +258,7 @@ Avoid treating conceptual compatibility as mathematical proof.
 
 Avoid claiming that ARC explains quantum entanglement until a complete mathematical model has been developed.
 
-Do not confuse achronality with retrocausality, superluminal communication, or a conventional hidden-variable mechanism.
+Do not confuse Achronousity with retrocausality, superluminal communication, or a conventional hidden-variable mechanism.
 
 The framework must remain consistent with established experimental results.
 
@@ -272,7 +272,7 @@ Please perform the following:
 
 1. Identify conceptual ambiguities and contradictions.
 2. Compare ARC with relational quantum mechanics, quantum information theory, emergent spacetime approaches, and relevant quantum gravity research.
-3. Identify existing mathematical structures that could represent achronal relational connectivity.
+3. Identify existing mathematical structures that could represent Achronous relational connectivity.
 4. Propose at least two alternative mathematical formalizations.
 5. Evaluate their compatibility with Bell's theorem and no-signalling.
 6. Investigate the relationship between entanglement structure and emergent gravitational geometry.
@@ -287,7 +287,7 @@ Existing theories should be treated as comparison points and potential mathemati
 
 The foundational idea to preserve throughout the research is:
 
-**Quantum entanglement may be understood as a physical manifestation of achronal relational connectivity between quantum systems, independent of their spacetime separation.**
+**Quantum entanglement may be understood as a physical manifestation of Achronous relational connectivity between quantum systems, independent of their spacetime separation.**
 
 The deeper research ambition is to investigate whether quantum correlations and gravitational geometry are different observable manifestations of a common relational foundation of physical reality.
 
