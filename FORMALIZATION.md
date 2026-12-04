@@ -63,10 +63,22 @@ This document **does not** claim that the hypothesis is already a proven physica
 
 ## 3. Stage 3: Limiting Transitions and Comparison with SR and GR
 
+### 3.1. Homogeneous Limiting Case and Special Relativity (SR)
 * **`PROP-03.1` Limiting Transition to Special Relativity (SR) `[Consequence/Derivation]`:** In a homogeneous and stationary regime ($\Phi = \text{const}$, flat effective metric in inertial coordinates), invariance of causal order is preserved for causally connected events, while the relativity of coordinate simultaneity for spacelike-separated events is explained by differences in coordinate reconstructions without violating causality.
+
+### 3.2. Local Equivalence Principle and Local Measurements
 * **`PROP-03.2` Local Equivalence Principle `[Consequence/Derivation]`:** In a sufficiently small local region, a uniform gravitational field and uniform acceleration are locally indistinguishable by local measurements; beyond the local approximation, inhomogeneity and tidal differences arise.
-* **`PROP-03.3` Weak Field and Standard Tests `[Consequence/Derivation]`:** In the weak field, the model via $g_{\mathrm{eff}}$ (and corresponding approximations for $n_{\mathrm{eff}}$) should reproduce light deflection, signal time delay, and agree with equations of motion in the weak-field limit of GR.
-* **`LIM-03.1` Incomplete Equivalence from the Weak Field `[Model Limitation]`:** Reproducing weak-field effects or specific optical analogies does not automatically prove identity with GR in strong fields or in all dynamical regimes.
+
+### 3.3. Light Rays, Weak Fields, and Standard Gravity Tests
+* **`PROP-03.3` Weak-Field Effective Geometry and Ray Bending `[Consequence/Derivation]`:** In the weak-field regime—modeled through inhomogeneous signal-propagation conditions $\Phi$, causal structure $(\mathcal{E}, \prec)$, and a reconstructed effective metric $g_{\mathrm{eff}}$—signal trajectories follow $\delta T[\gamma] = 0$ (with ray curvature $\frac{\mathrm{d}}{\mathrm{d}l}\left(n_{\mathrm{eff}}\,\frac{\mathrm{d}\mathbf{r}}{\mathrm{d}l}\right) = \nabla_{\perp} n_{\mathrm{eff}}$ in the ray parameterization) and connect to the weak-field limit of GR.
+* **`BENCH-03.3` Weak-Field Benchmark Criteria `[Consequence/Derivation]`:** A concrete UARS realization in the weak-field limit is evaluated against four standard benchmarks:
+  1. **Gravitational deflection of light:** for a static spherically symmetric weak field with Newtonian potential $\Phi_{\mathrm{N}}(r) = -GM/r \ll c_0^2$, impact parameter $b \gg r_s = 2GM/c_0^2$, and isotropic effective metric parameterization
+     $$\mathrm{d}s_{\mathrm{eff}}^2 \approx -\left(1 + \frac{2\Phi_{\mathrm{N}}}{c_0^2}\right)c_0^2\,\mathrm{d}t^2 + \left(1 - \frac{2\gamma_{\mathrm{eff}}\Phi_{\mathrm{N}}}{c_0^2}\right)\mathrm{d}\mathbf{x}^2,$$
+     the deflection angle takes the form $\Delta \theta_{\mathrm{eff}} \approx \frac{2(1 + \gamma_{\mathrm{eff}})\,GM}{c_0^2 b}$, matching the GR weak-field deflection $\frac{4GM}{c_0^2 b}$ when $\gamma_{\mathrm{eff}} = 1$.
+  2. **Signal time delay:** the propagation functional $T[\gamma]$ derived from $g_{\mathrm{eff}}$ and causal paths $\prec$ yields a positive delay $\Delta t_{\mathrm{signal}} = t_{\mathrm{eff}} - t_{\mathrm{ref}} > 0$ past a gravitating source consistent with weak-field observations.
+  3. **Gravitational redshift / frequency shift:** signals transmitted between causally ordered events $e_{\mathrm{em}} \prec e_{\mathrm{rec}}$ across differing background conditions $\Phi$ reproduce $\Delta \nu / \nu \approx \Delta \Phi_{\mathrm{N}} / c_0^2$ to first order.
+  4. **Free-fall / geodesic motion:** slow test-body motion in the weak-field limit reduces to $\ddot{\mathbf{x}} \approx -\nabla \Phi_{\mathrm{N}}$ along timelike/causal paths.
+* **`LIM-03.1` Incomplete Equivalence from the Weak Field `[Model Limitation]`:** Reproducing weak-field effects (such as light bending, signal delay, or redshift) or specific optical analogies does **not** automatically prove mathematical or physical identity with GR in strong fields, around rotating/compact sources, or in full dynamical tensor regimes.
 
 ---
 
@@ -82,7 +94,7 @@ This document **does not** claim that the hypothesis is already a proven physica
 
 ### 4.3. Falsifiability Criteria
 * **`FALS-01` Violation of Invariance of Causal Order `[Falsifiability Criterion]`:** A specific implementation is falsified if, for causally connected events $e_1 \prec e_2$, the causal order becomes dependent on the choice of coordinates or observer.
-* **`FALS-02` Failure to Reproduce Basic SR and Weak-Field Tests `[Falsifiability Criterion]`:** The model is falsified if, within its stated domain of applicability, it fails to reproduce verified SR effects or standard weak-field tests of gravity (light deflection, signal delay) within observational uncertainties.
+* **`FALS-02` Failure to Reproduce Basic SR and Weak-Field Tests `[Falsifiability Criterion]`:** The model is falsified if, within its stated domain of applicability, it fails to reproduce verified SR effects or standard weak-field tests of gravity (light deflection, signal delay, redshift, or weak-field free fall) within observational uncertainties.
 * **`FALS-03` Inconsistency Between Causal Cones and $g_{\mathrm{eff}}$ `[Falsifiability Criterion]`:** A version is falsified if the reconstructed metric $g_{\mathrm{eff}}$ defines causal boundaries that contradict the original causal relation $\prec$.
 * **`FALS-04` Failure of Tensor / Complete Description Beyond Simple Optics `[Falsifiability Criterion]`:** An implementation that reduces to a simple scalar $n_{\mathrm{eff}} = c_0 / c_g$ is falsified as a complete theory of gravity if it cannot describe tensor gravitational effects in regimes where a simple optical analogy is insufficient.
 
@@ -100,8 +112,9 @@ All detailed mathematical derivations, step-by-step checks of the definition $n_
 | `PROP-02.1`–`02.2` | Causal boundaries, propagation time, and Fermat's principle | `[Consequence/Derivation]` | `DEF-02.1`–`02.2` |
 | `LIM-02.1` | Limit of the scalar optical analogy | `[Model Limitation]` | `DEF-02.2`, `PROP-02.2` |
 | `AX-02.1` | Coordinate consistency of the effective metric | `[Axiom/Hypothesis]` | `DEF-02.3` |
-| `PROP-03.1`–`03.3` | Limiting transitions: SR, local equivalence, weak field | `[Consequence/Derivation]` | Stages 1–2 |
-| `LIM-03.1` | Incomplete equivalence from the weak field | `[Model Limitation]` | `PROP-03.3` |
+| `PROP-03.1`–`03.3` | Limiting transitions: SR, local equivalence, weak field & ray bending | `[Consequence/Derivation]` | Stages 1–2 |
+| `BENCH-03.3` | Weak-field benchmark criteria (deflection, delay, redshift, free fall) | `[Consequence/Derivation]` | `DEF-02.3`, `PROP-03.3` |
+| `LIM-03.1` | Incomplete equivalence from the weak field | `[Model Limitation]` | `PROP-03.3`, `BENCH-03.3` |
 | `AX-04.1`–`04.2` | Update dynamics and causal correctness | `[Axiom/Hypothesis]` | Stages 1–3 |
 | `LIM-04.1`–`04.2` | Scalar limit of $n_{\mathrm{eff}}$, strong fields, and discreteness | `[Model Limitation]` | Stages 2–4 |
 | `FALS-01`–`04` | Falsifiability criteria for the hypothesis / specific implementations | `[Falsifiability Criterion]` | Stages 1–4 |
