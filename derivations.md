@@ -1,7 +1,6 @@
 # Supplement to Formalization: Derivations and Limiting Cases
 
 **Main Specification:** [`FORMALIZATION.md`](FORMALIZATION.md)  
-**Repository:** `https://github.com/oleksandr-shvets/uarst/`
 
 This supplement collects step-by-step derivations, identities, and analyses of limiting regimes for the **UARS Relational Gravity** hypothesis in accordance with the statements in `FORMALIZATION.md`.
 
