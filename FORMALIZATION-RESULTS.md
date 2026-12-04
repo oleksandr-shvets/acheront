@@ -39,7 +39,9 @@ $$T[\gamma] = \int_{\gamma} \frac{\mathrm{d}l}{c_g(x)} = \frac{1}{c_0} \int_{\ga
 By the principle of least time (Fermat's principle), an extremal trajectory satisfies the variational condition:
 $$\delta T[\gamma] = \frac{1}{c_0}\,\delta \int_{\gamma} n_{\mathrm{eff}}(x)\,\mathrm{d}l = 0.$$
 
-If $n_{\mathrm{eff}}(x)$ varies in space (for instance, increases in the direction $\nabla n_{\mathrm{eff}} \neq 0$, corresponding to a decrease in $c_g(x)$), the signal trajectory bends toward higher $n_{\mathrm{eff}}$ (lower $c_g$).
+In three-dimensional spatial ray parameterization with unit tangent $\hat{\mathbf{t}} = \mathrm{d}\mathbf{r}/\mathrm{d}l$, varying the optical path length yields the ray bending equation:
+$$\frac{\mathrm{d}}{\mathrm{d}l}\left(n_{\mathrm{eff}}\,\frac{\mathrm{d}\mathbf{r}}{\mathrm{d}l}\right) = \nabla_{\perp} n_{\mathrm{eff}},$$
+where $\nabla_{\perp}$ denotes the component of the spatial gradient perpendicular to $\hat{\mathbf{t}}$. If $n_{\mathrm{eff}}(x)$ varies in space (for instance, increases in the direction $\nabla_{\perp} n_{\mathrm{eff}} \neq 0$, corresponding to a decrease in $c_g(x)$), the signal trajectory bends toward higher $n_{\mathrm{eff}}$ (lower $c_g$).
 
 ---
 
@@ -75,9 +77,28 @@ In the limit of homogeneous propagation conditions ($\Phi = \text{const}$), when
 ### 3.2. Local Equivalence (`PROP-03.2`)
 In a small local region where gradients of propagation conditions and tidal effects can be neglected, the local causal and kinematic picture for an observer in an accelerated frame or in a uniform gravitational field is indistinguishable in local measurements. Global distinguishability arises when considering broader regions (due to inhomogeneity of conditions $\Phi$ or the presence of field sources).
 
-### 3.3. Weak Field and Limits of a Simple Optical Analogy (`PROP-03.3`, `LIM-02.1`, `LIM-04.1`)
-In a weak field, the effective metric $g_{\mathrm{eff}}$ (or, in a restricted approximation, a spatially varying effective refractive index $n_{\mathrm{eff}}(x)$) allows describing light deflection via $\delta \int_{\gamma} n_{\mathrm{eff}}(x)\,\mathrm{d}l = 0$ and signal time delays.
+### 3.3. Light Rays, Weak Fields, and Standard Gravity Tests (`PROP-03.3`, `BENCH-03.3`, `LIM-02.1`, `LIM-03.1`, `LIM-04.1`)
 
-At the same time, when moving to more general configurations:
-* the scalar parameter $n_{\mathrm{eff}} = c_0 / c_g$ does not cover all components of the metric tensor and dynamical tensor degrees of freedom;
-* therefore, a full check of the model requires consistency of the tensor structure of $g_{\mathrm{eff}}$, the dynamics `AX-04.1`–`AX-04.2`, and the falsifiability criteria `FALS-01`–`FALS-04`.
+#### 3.3.1. Ray Parameterization vs. Isotropic Weak-Field Metric
+In the weak-field regime around a localized source of mass $M$ with Newtonian potential $\Phi_{\mathrm{N}}(r) = -GM/r$ ($|\Phi_{\mathrm{N}}| \ll c_0^2$) and impact parameter $b \gg r_s = 2GM/c_0^2$, two levels of description are contrasted:
+
+1. **Ray / refractive parameterization (`PROP-02.2`, `PROP-03.3`):** setting $\mathrm{d}s_{\mathrm{eff}}^2 = 0$ along a spatial path with effective index $n_{\mathrm{eff}}(x) = c_0 / c_g(x)$ gives the variational law $\delta \int_{\gamma} n_{\mathrm{eff}}(x)\,\mathrm{d}l = 0$ and the transverse bending relation
+   $$\frac{\mathrm{d}}{\mathrm{d}l}\left(n_{\mathrm{eff}}\,\frac{\mathrm{d}\mathbf{r}}{\mathrm{d}l}\right) = \nabla_{\perp} n_{\mathrm{eff}}.$$
+2. **Isotropic effective metric (`BENCH-03.3`):** in isotropic weak-field coordinates, an effective metric with spatial parameter $\gamma_{\mathrm{eff}}$ is written as
+   $$\mathrm{d}s_{\mathrm{eff}}^2 \approx -\left(1 + \frac{2\Phi_{\mathrm{N}}}{c_0^2}\right)c_0^2\,\mathrm{d}t^2 + \left(1 - \frac{2\gamma_{\mathrm{eff}}\Phi_{\mathrm{N}}}{c_0^2}\right)\mathrm{d}\mathbf{x}^2.$$
+
+For null rays ($\mathrm{d}s_{\mathrm{eff}}^2 = 0$) in this weak-field metric, the coordinate light speed along the path satisfies
+$$\frac{\mathrm{d}l}{\mathrm{d}t} \approx c_0 \sqrt{\frac{1 + \frac{2\Phi_{\mathrm{N}}}{c_0^2}}{1 - \frac{2\gamma_{\mathrm{eff}}\Phi_{\mathrm{N}}}{c_0^2}}} \approx c_0\left[1 + (1 + \gamma_{\mathrm{eff}})\frac{\Phi_{\mathrm{N}}}{c_0^2}\right].$$
+
+#### 3.3.2. Weak-Field Benchmarks (`BENCH-03.3`)
+1. **Light deflection:** integrating the transverse deflection across the weak-field encounter yields
+   $$\Delta \theta_{\mathrm{eff}} \approx \frac{2(1 + \gamma_{\mathrm{eff}})\,GM}{c_0^2 b}.$$
+   Reproducing the standard GR weak-field deflection $\Delta \theta_{\mathrm{GR}} \approx \frac{4GM}{c_0^2 b}$ requires $\gamma_{\mathrm{eff}} = 1$. A purely temporal-only shift ($\gamma_{\mathrm{eff}} = 0$) produces only $\frac{2GM}{c_0^2 b}$, highlighting the role of spatial metric components.
+2. **Signal time delay:** along a causal signal path passing near a gravitating concentration, the modified coordinate travel time relative to an unperturbed reference produces a positive delay $\Delta t_{\mathrm{signal}} = t_{\mathrm{eff}} - t_{\mathrm{ref}} > 0$ matching weak-field delay scaling.
+3. **Gravitational redshift:** for causally ordered emission and reception events $e_{\mathrm{em}} \prec e_{\mathrm{rec}}$ across a weak-field potential difference, the first-order relative shift satisfies $\Delta \nu / \nu \approx \Delta \Phi_{\mathrm{N}} / c_0^2$.
+4. **Free-fall motion:** in the non-relativistic weak-field limit, timelike/causal trajectories of test particles reduce to $\ddot{\mathbf{x}} \approx -\nabla \Phi_{\mathrm{N}}$.
+
+#### 3.3.3. Explicit Anti-Conflation Checks and Limits (`LIM-02.1`, `LIM-03.1`, `LIM-04.1`)
+* **Speed vs. index vs. medium:** $n_{\mathrm{eff}} = c_0 / c_g$ is a parameterization; it does not by itself turn empty space into a material medium or prove full tensorial equivalence with GR.
+* **Weak-field agreement vs. full theory:** matching weak-field deflection, delay, redshift, and Newtonian free fall is a necessary benchmark (`FALS-02`), not a complete proof of GR equivalence in strong fields or full dynamical tensor regimes (`LIM-03.1`, `FALS-04`).
+* **Causality vs. arrival time:** path-dependent travel time differences do not reverse causal order ($e_1 \prec e_2$) along causally connected events.
