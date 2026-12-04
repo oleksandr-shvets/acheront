@@ -2,7 +2,7 @@
 
 **Status:** Working specification of a research hypothesis (Stages 1–5)  
 **Repository:** `https://github.com/oleksandr-shvets/uarst/`  
-**Companion Supplement:** [`FORMALIZATION–RESULTS.md`](FORMALIZATION–RESULTS.md)
+**Companion Supplement:** [`derivations.md`](derivations.md)
 
 ---
 
