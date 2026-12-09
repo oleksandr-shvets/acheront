@@ -1,6 +1,6 @@
 # ARC-03: A Gram-positivity test — where the ARC-01/02 families sit relative to the quantum set
  
-**Status:** v0.1, reproducible with [`arc_03_positivity_test.py`](arc_03_positivity_test.py) (numpy + scipy, about 1 minute). Follows [ARC-01](../ARC-toy-model/README.md) and [ARC-02](../ARC-02/README.md). It **corrects an interpretation in ARC-01** (see §4).
+**Status:** v0.1, reproducible with [`arc_03_positivity_test.py`](arc_03_positivity_test.py) (numpy + scipy, about 1 minute). Follows [ARC-01](ARC-01-Gibbs-consistency_correlations.md) and [ARC-02](ARC-02-L0-Weight.md). It **corrects an interpretation in ARC-01** (see §4).
  
 ## 1. Criterion (exact)
  
