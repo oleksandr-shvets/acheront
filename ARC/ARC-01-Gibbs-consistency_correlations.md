@@ -2,7 +2,7 @@
  
 **Status:** exploratory toy model, v0.2 (corrected after critical review). **Not** a derivation of quantum mechanics and **not** a QM–GR bridge. It tests one narrow question: what does a single global, setting-symmetric "consistency" rule at an atemporal level (L0) buy us for bipartite Bell correlations?
  
-Reproduce everything with [`gibbs_chsh.py`](gibbs_chsh.py) (numpy only, about 1 minute).
+Reproduce everything with [`ARC-01-Gibbs-chsh.py`](ARC-01-Gibbs-chsh.py) (numpy only, about 1 minute).
  
 > **For reviewers / LLMs:** please read the criticisms in §6 first. Challenge every claim.
  
