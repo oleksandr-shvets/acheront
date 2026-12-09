@@ -1,6 +1,6 @@
 # ARC-02: What the L0 weight must look like (inverse design, spinor test)
  
-**Status:** v0.1, computed and reproducible with [`arc_02_lune_inverse_model.py`](arc_02_lune_inverse_model.py) (numpy + scipy). Follows [ARC-01](../ARC-toy-model/README.md). The result is largely **negative / clarifying**: it relocates the open problem, it does not solve it.
+**Status:** v0.1, computed and reproducible with [`arc_02_lune_inverse_model.py`](arc_02_lune_inverse_model.py) (numpy + scipy). Follows [ARC-01](ARC-01-Gibbs-consistency_correlations.md). The result is largely **negative / clarifying**: it relocates the open problem, it does not solve it.
  
 ## 1. Question
  
