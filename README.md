@@ -1,3 +1,5 @@
+[AlphaXiv paper: Acheront — Effective Geometry from Quotient Curvature](https://www.alphaxiv.org/abs/2612.acheront-effective-geometry-quotient-curvature)
+
 # ACHERONT: UARS — Universal Atemporal Relational Substrate (ontology)
 ### Toward an Atemporal Computational Ontology of Emergent Space-Time and Physical Reality
 ---
