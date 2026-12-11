@@ -1,6 +1,6 @@
 # ARC-02: What the L0 weight must look like (inverse design, spinor test)
  
-**Status:** v0.1, computed and reproducible with [`arc_02_lune_inverse_model.py`](arc_02_lune_inverse_model.py) (numpy + scipy). Follows [ARC-01](ARC-01-Gibbs-consistency_correlations.md). The result is largely **negative / clarifying**: it relocates the open problem, it does not solve it.
+**Status:** v0.2, reproducible with [`arc_02_lune_inverse_model.py`](arc_02_lune_inverse_model.py) and the pinned dependencies in [`requirements.txt`](requirements.txt). Run `/tmp/arc-venv/bin/python ARC/arc_02_lune_inverse_model.py` after the setup in ARC-01. The script prints dependency versions, a 1-degree full-angle and no-signalling sweep, total-variation diagnostics, and the seeded finite-dimensional optimization. Follows [ARC-01](ARC-01-Gibbs-consistency_correlations.md). This is an inverse-designed toy model, not a mechanism.
  
 ## 1. Question
  
@@ -10,16 +10,21 @@ ARC-01 showed a one-parameter scalar Gibbs weight on an S² link gives exact no-
  
 Setup: link λ ∈ S², outcomes A = sign(a·λ), B = −sign(b·λ), no-signalling marginals P(A=+) = P(B=+) = ½. Write E = ⟨sign(a·λ) sign(b·λ)⟩ (singlet-convention correlation is −E).
  
-- The two marginal constraints force the opposite-sign lunes to carry equal mass, and E = cos θ is equivalent to **P(same sign) = cos²(θ/2)**.
-- The minimal-TV solution keeps λ uniform inside each of the four lunes cut by the planes ⊥ a and ⊥ b and only reweights the lune masses. In Gibbs form ρ ∝ exp(μ·sign(x)), x = (a·λ)(b·λ), this needs a coupling
+- The construction imposes equal probability on the two lunes in each sign class, which gives unbiased marginals. The target raw correlator $E=\cos\theta$ is equivalent to **$q_{\rm same}=P(\operatorname{sign}(a\cdot\lambda)=\operatorname{sign}(b\cdot\lambda))=\cos^2(\theta/2)$**.
+- Under the uniform prior, the same-sign region has area fraction $p_u=1-\theta/\pi$. The density relative to that prior is constant on each sign class and reweights the total same-sign mass from $p_u$ to $q_{\rm same}$:
+  $$\rho(\lambda|a,b)=\begin{cases}\frac{q_{\rm same}}{p_u}\rho_0(\lambda),&\operatorname{sign}(a\cdot\lambda)=\operatorname{sign}(b\cdot\lambda),\\[3pt]\frac{1-q_{\rm same}}{1-p_u}\rho_0(\lambda),&\operatorname{sign}(a\cdot\lambda)\ne\operatorname{sign}(b\cdot\lambda).\end{cases}$$
+  Here $\rho_0$ is uniform on $S^2$. This is the minimum-$\mathrm{TV}(\rho,\rho_0)$ reweighting **within the chosen four-lune, class-uniform ansatz**; it does not establish a global minimum over all possible hidden-variable models.
+- In the equivalent sign-only Gibbs notation $\rho\propto\exp[\mu(\theta)\operatorname{sign}(x)]$, $x=(a\cdot\lambda)(b\cdot\lambda)$, the required coupling is
  
   **μ(θ) = ½ ln[ cot²(θ/2) · θ/(π − θ) ]**
  
   which is not constant: μ(10°) = 1.02, μ(30°) = 0.51, μ(60°) = 0.20, μ(90°) = 0, and odd under θ → π − θ.
  
-Verified numerically: E = cos θ at all tested angles, P(A=+) = ½ exactly, CHSH = 2.8284 (= 2√2).
+The analytic construction gives $E=2q_{\rm same}-1=\cos\theta$ for every $\theta\in[0,\pi]$, with unbiased marginals and the singlet-convention correlation $C=-E=-\cos\theta$. The uniform weighting inside each sign lune also gives no-signalling for either wing. The script checks these identities numerically at every integer angle from $0^\circ$ to $180^\circ$; the analytic argument, rather than that finite scan, establishes the all-angle law. The correlator is quantum-admissible: $K(a,b)=a\cdot b$ is a Gram kernel (Legendre coefficient $c_1=1$, all others zero), and the unbiased marginals plus $C=-\cos\theta$ recover the two-qubit singlet probabilities.
  
-**Measurement-dependence cost.** Max TV between ρ and uniform is 0.105 (θ ≈ 39.5°). Hall's measure (largest TV between conditionals over setting pairs, search over 8 angles, 25 restarts) gives M/2 ≥ 0.1417, so F ≲ 0.858. This matches Hall's published ≈14% relaxation (PRL 105, 250404 (2010)), consistent with this being essentially his cost. Caveat: the search gives a lower bound on M/2; F is therefore an upper bound.
+**Price of setting dependence.** Bell's measurement-independence premise is dropped because $\rho(\lambda|a,b)$ is explicitly conditioned on both settings. At the script's 1-degree sweep, the deviation from a fixed uniform prior has $\max_\theta\mathrm{TV}(\rho_\theta,\rho_0)=0.105224$, at $141^\circ$ (with the symmetric value near $39^\circ$). This single-prior distance is not Hall's pairwise cost.
+
+Hall defines $M=\sup_{a,b,a',b'}\int|\rho_{ab}-\rho_{a'b'}|\,d\lambda$ and $F=1-M/2$, so $M/2$ is the supremum of pairwise total variation. The finite $160\times320$ sphere quadrature and 25 fixed-seed Nelder–Mead restarts search over four 3D setting directions and find $M/2\ge0.141744$, hence estimate $F\le0.858256$. This is a numerical restricted-search estimate, not a certified continuum bound or exact global value. Hall's exact all-setting singlet result is $F=(4-\sqrt2)/3\approx0.861929$ under the same measure ([Hall 2010](https://arxiv.org/abs/1007.5518)); the current search suggests this inverse model is slightly costlier, but a convergence/global-optimization study is needed before claiming a precise comparison.
  
 **Why ARC-01 failed:** a constant κ and a magnitude-dependent scalar weight cannot supply a θ-dependent, sign-only, antisymmetric μ(θ).
  
@@ -35,14 +40,14 @@ A gauge-invariant weight from the Bargmann invariant, Re Tr[Π_a Π_b Π_n] = (1
  
 ## 5. Conclusions
  
-1. The exact quantum law, no-signalling and Tsirelson saturation are all reproducible by an explicit setting-dependent weight at Hall's known cost (F ≈ 0.86). The existence of such a model is not new.
-2. In this model class **any** f(θ) = P(same) is no-signalling-consistent; PR correlations are reachable too. No ceiling at 2√2 arises. The ceiling is therefore not explained by a richer link variable; **a selection principle for cos²(θ/2) is what is missing**.
+1. The exact quantum law, no-signalling, and Tsirelson saturation are reproducible by this explicit setting-dependent inverse weight. Its Hall cost is only estimated by a finite coplanar search here; its global value is not established. The existence of measurement-dependent singlet models is not new.
+2. In this model class, reweighting sign classes permits arbitrary $f(\theta)=P(\mathrm{same})$ while keeping unbiased marginals; this includes PR-box correlations. Quantum admissibility is therefore a further constraint, and the model's inverse design does not explain why $\cos^2(\theta/2)$ should be selected.
 3. Spinor/double-cover geometry is the natural *home* of the half-angle, but its use here is circular unless an independent principle selects it.
  
 ## 6. Open criticisms (please attack)
  
 - The lune model is hand-built from the target; it demonstrates the cost of the law, not a mechanism.
-- Hall's M is assumed TV-type; verify against the paper's exact definition.
+- The numerical Hall-cost search uses finite optimizer restarts over 3D setting directions; the global supremum remains uncomputed. Hall's definition is the $L^1$ distance in the cited paper (equivalently twice TV).
 - "Spinor link" was tested only in the naive gauge-invariant form. Even-symmetrized or phase-dependent outcome rules are untested.
 - Information causality for general f(θ) is not computed. Candidate selection principles (information causality, macroscopic locality, local orthogonality, Tsirelson/Schoenberg-type positivity of the correlation kernel) are untested here.
 - Multipartite behaviour, Born rule beyond two outcomes, and all gravity/URG content remain untouched.

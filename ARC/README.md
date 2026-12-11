@@ -24,6 +24,30 @@ The framework explores whether quantum correlations and gravitational geometry c
 
 ARC is not presented as an established physical theory. It is a research hypothesis requiring mathematical formalization and empirical consistency checks.
 
+## 1.1. Status of the Implemented Bell-Correlation Toys
+
+The numerical notes test toy models, not the ARC ontology itself. In the deterministic sign models, outcome factorization is retained but measurement independence is explicitly dropped because $\rho(\lambda|a,b)$ depends on both settings.
+
+| Note | Result | Status / limit |
+|---|---|---|
+| [ARC-01](ARC-01-Gibbs-consistency_correlations.md) | A tuned Gibbs weight reaches $2\sqrt2$ in one symmetric CHSH family but misses the singlet angular law and fails the Gram-positivity test at the sampled nonzero couplings. | Hall's all-setting cost $M$ is uncomputed. On four CHSH setting pairs, quadrature estimates $M/2\ge0.328624$, hence $F\le0.671376$; this is only a restricted numerical estimate. |
+| [ARC-02](ARC-02-L0-Weight.md) | An inverse-designed lune weight yields the exact singlet law $C=-\cos\theta$, unbiased marginals, and a quantum-admissible cosine kernel. | The law is fitted by construction. A finite search over 3D setting directions estimates $M/2\ge0.141744$ and $F\le0.858256$; no continuum-certified global cost is claimed. |
+| [ARC-03](ARC-03-Gram-positivity_test.md) | The exact cosine kernel is PSD; ARC-01 has negative $c_2$ in the displayed numerical scan. | This disqualifies those tested Gibbs parameters, not every $\kappa>0$ analytically. Positivity is not derived from UARS. |
+
+Hall's convention is $M=\sup\int|\rho_{ab}-\rho_{a'b'}|d\lambda$ and $F=1-M/2$. Pairwise TV from a uniform reference distribution is a different cost measure; the notes keep them separate. Reproduction instructions and pinned NumPy/SciPy versions are in [ARC/requirements.txt](requirements.txt) and in the computational notes.
+
+Reproduce the numerical reports from the repository root with Python 3.9–3.12:
+
+```sh
+python3 -m venv /tmp/arc-venv
+/tmp/arc-venv/bin/python -m pip install -r ARC/requirements.txt
+/tmp/arc-venv/bin/python ARC/arc_01_gibbs_chsh.py
+/tmp/arc-venv/bin/python ARC/arc_02_lune_inverse_model.py
+/tmp/arc-venv/bin/python ARC/arc_03_positivity_test.py
+```
+
+The runs use NumPy 1.26.4 and SciPy 1.13.1, fixed quadrature grids and seeds, and print the settings needed to interpret each numerical estimate.
+
 # 2. Conceptual Background
 
 ## 2.1. UARS — Universal Atemporal Relational Substrate

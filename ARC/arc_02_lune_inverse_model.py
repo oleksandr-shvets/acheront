@@ -9,6 +9,7 @@ planes perpendicular to a and b, reweight the lune masses.
 """
 import numpy as np
 from scipy.optimize import minimize
+import scipy
 
 NA, NP = 160, 320
 _al = (np.arange(NA) + .5) * np.pi / NA
@@ -27,6 +28,11 @@ def rho_lune(a, b):
     same = np.sign(L @ a) * np.sign(L @ b) > 0
     pu = W[same].sum()                      # uniform mass of same-sign lunes = 1 - th/pi
     t = np.cos(th / 2) ** 2                 # required P(same)
+    # At theta=0 or pi one lune class has zero area; the uniform density is a
+    # continuous, normalized endpoint extension and gives the required perfect
+    # (anti)correlation because the zero-area class is absent.
+    if pu < 1e-14 or 1 - pu < 1e-14:
+        return W.copy()
     r = np.where(same, t / pu, (1 - t) / (1 - pu)) * W
     return r / r.sum()
 
@@ -42,6 +48,7 @@ def mu_needed(th):
 
 if __name__ == "__main__":
     D = np.pi / 180
+    print(f"numpy={np.__version__}, scipy={scipy.__version__}; midpoint grid={NA}x{NP}; TV convention=0.5*L1")
     a = vec(0)
     print("theta  E_model  cos  P(A=+)")
     for t in [20, 45, 90, 135, 160]:
@@ -51,6 +58,28 @@ if __name__ == "__main__":
     print("CHSH:", round(E(A, B) + E(A, B2) + E(A2, B) - E(A2, B2), 4))
     print("mu(theta):", {t: round(mu_needed(t * D), 3) for t in [10, 30, 60, 90, 120, 150, 170]})
 
+    # Sweep the full angular domain, including the endpoint conventions.
+    angles = np.linspace(0, np.pi, 181)
+    errors = np.array([E(a, vec(t)) - np.cos(t) for t in angles])
+    print(f"full-angle grid: 0..180 deg, step=1 deg; max |E-cos(theta)|={np.max(np.abs(errors)):.3e}")
+    print("analytic law: q_same=cos^2(theta/2), E=2*q_same-1=cos(theta); c1=1, all other Legendre coefficients=0")
+    # No-signalling marginals on the same sweep; B=-sign(b.l).
+    max_marginal_error = 0.0
+    for t in angles:
+        b = vec(t); r = rho_lune(a, b)
+        pa = r[(L @ a) > 0].sum()
+        pb = r[(L @ b) < 0].sum()
+        max_marginal_error = max(max_marginal_error, abs(pa-.5), abs(pb-.5))
+    print(f"no-signalling grid: max marginal deviation from 1/2={max_marginal_error:.3e}")
+
+    # Distinguish deviation from a fixed uniform prior from Hall's pairwise
+    # measurement-dependence measure.
+    tv_uniform = []
+    for t in angles:
+        r = rho_lune(a, vec(t))
+        tv_uniform.append(0.5 * np.abs(r - W).sum())
+    print(f"TV(rho_theta, uniform): max={max(tv_uniform):.6f} at {angles[np.argmax(tv_uniform)]*180/np.pi:.1f} deg")
+
     def negTV(p):
         v = [vec(p[2 * i], p[2 * i + 1]) for i in range(4)]
         return -0.5 * np.abs(rho_lune(v[0], v[1]) - rho_lune(v[2], v[3])).sum()
@@ -59,7 +88,7 @@ if __name__ == "__main__":
         r = minimize(negTV, rng.uniform(0, np.pi, 8), method="Nelder-Mead",
                      options={"maxiter": 1500, "xatol": 1e-4, "fatol": 1e-7})
         best = max(best, -r.fun)
-    print("Hall M/2 >=", round(best, 4), " F <=", round(1 - best, 4))
+    print(f"Hall sample: M/2=TV>= {best:.6f}; hence global F=1-M/2 <= {1-best:.6f} (sampled lower bound from 25 fixed-seed Nelder-Mead restarts over four 3D setting directions)")
 
     # Naive gauge-invariant spinor (Bargmann) weight: Re Tr[Pa Pb Pn] = (1 + a.b + (a+b).n)/4
     for k in [1.0, 4.0]:
