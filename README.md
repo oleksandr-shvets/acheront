@@ -1,12 +1,11 @@
 # ACHERONT: Universal Atemporal Relational Substrate (ontology)
-## Toward an Atemporal Computational Ontology of Emergent Space-Time and Physical Reality
-
+### Toward an Atemporal Computational Ontology of Emergent Space-Time and Physical Reality
+---
 **Author:** Oleksandr A. Shvets  
 **Research Area:** Theoretical Physics, Computational Ontology, Foundations of Space-Time  
 **Version:** 0.1.2 — Conceptual Research Draft  
-**Date:** November 2026
-
----
+**Date:** November 2026.    
+**Discuss at:** [t.me/DataBates](https://t.me/DataBates)
 
 ## Abstract
 
