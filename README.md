@@ -1,11 +1,10 @@
-[AlphaXiv paper: Acheront — Effective Geometry from Quotient Curvature](https://www.alphaxiv.org/abs/2612.acheront-effective-geometry-quotient-curvature)
-
 # ACHERONT: UARS — Universal Atemporal Relational Substrate (ontology)
+**AlphaXiv paper:** [Acheront — Effective Geometry from Quotient Curvature](https://www.alphaxiv.org/abs/2612.acheront-effective-geometry-quotient-curvature) 
 ### Toward an Atemporal Computational Ontology of Emergent Space-Time and Physical Reality
----
+---    
 **Author:** Oleksandr A. Shvets  
 **Research Area:** Theoretical Physics, Computational Ontology, Foundations of Space-Time  
-**Version:** 0.1.2 — Conceptual Research Draft  
+**Version:** 0.2.1 — Conceptual Research Draft  
 **Date:** November 2026.    
 **Discuss at:** [t.me/DataBates](https://t.me/DataBates)
 
