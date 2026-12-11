@@ -15,6 +15,8 @@ This document **does not** claim that the hypothesis is already a proven physica
 * `[Axiom/Hypothesis]` — an initial assumption of the UARS model.
 * `[Consequence/Derivation]` — a statement obtained from definitions and axioms (detailed derivations are provided in `derivations.md`).
 * `[Consequence/Known Result]` — a standard result from established mathematical physics, with its assumptions stated.
+* `[Benchmark Criterion]` — an observational target against which a specific model version is to be evaluated.
+* `[Model Requirement]` — a minimum item that each concrete version must specify to be assessable.
 * `[Model Limitation]` — an explicit boundary on the applicability of an approximation or analogy.
 * `[Falsifiability Criterion]` — a condition under which a specific version of the model is considered falsified.
 
@@ -78,7 +80,7 @@ This document **does not** claim that the hypothesis is already a proven physica
 
 ### 3.3. Light Rays, Weak Fields, and Standard Gravity Tests
 * **`PROP-03.3` Weak-Field Effective Geometry and Ray Bending `[Consequence/Derivation]`:** In the weak-field regime—modeled through inhomogeneous signal-propagation conditions $\Phi$, causal structure $(\mathcal{E}, \prec)$, and a reconstructed effective metric $g_{\mathrm{eff}}$—signal trajectories follow $\delta T[\gamma] = 0$ (with ray curvature $\frac{\mathrm{d}}{\mathrm{d}l}\left(n_{\mathrm{eff}}\,\frac{\mathrm{d}\mathbf{r}}{\mathrm{d}l}\right) = \nabla_{\perp} n_{\mathrm{eff}}$ in the ray parameterization) and connect to the weak-field limit of GR.
-* **`BENCH-03.3` Weak-Field Benchmark Criteria `[Consequence/Derivation]`:** A concrete UARS realization in the weak-field limit is evaluated against four standard benchmarks:
+* **`BENCH-03.3` Weak-Field Benchmark Criteria `[Benchmark Criterion]`:** A concrete UARS realization in the weak-field limit is evaluated against four standard benchmarks:
   1. **Gravitational deflection of light:** for a static spherically symmetric weak field with Newtonian potential $\Phi_{\mathrm{N}}(r) = -GM/r \ll c_0^2$, impact parameter $b \gg r_s = 2GM/c_0^2$, and isotropic effective metric parameterization
      $$\mathrm{d}s_{\mathrm{eff}}^2 \approx -\left(1 + \frac{2\Phi_{\mathrm{N}}}{c_0^2}\right)c_0^2\,\mathrm{d}t^2 + \left(1 - \frac{2\gamma_{\mathrm{eff}}\Phi_{\mathrm{N}}}{c_0^2}\right)\mathrm{d}\mathbf{x}^2,$$
      the deflection angle takes the form $\Delta \theta_{\mathrm{eff}} \approx \frac{2(1 + \gamma_{\mathrm{eff}})\,GM}{c_0^2 b}$, matching the GR weak-field deflection $\frac{4GM}{c_0^2 b}$ when $\gamma_{\mathrm{eff}} = 1$.
@@ -86,6 +88,7 @@ This document **does not** claim that the hypothesis is already a proven physica
   3. **Gravitational redshift / frequency shift:** signals transmitted between causally ordered events $e_{\mathrm{em}} \prec e_{\mathrm{rec}}$ across differing background conditions $\Phi$ reproduce $\Delta \nu / \nu \approx \Delta \Phi_{\mathrm{N}} / c_0^2$ to first order.
   4. **Free-fall / geodesic motion:** slow test-body motion in the weak-field limit reduces to $\ddot{\mathbf{x}} \approx -\nabla \Phi_{\mathrm{N}}$ along timelike/causal paths.
 * **`LIM-03.1` Incomplete Equivalence from the Weak Field `[Model Limitation]`:** Reproducing weak-field effects (such as light bending, signal delay, or redshift) or specific optical analogies does **not** automatically prove mathematical or physical identity with GR in strong fields, around rotating/compact sources, or in full dynamical tensor regimes.
+* **`LIM-03.2` Calibration of $\gamma_{\mathrm{eff}}$ `[Model Limitation]`:** In the current version, $\gamma_{\mathrm{eff}}$ is a free parameter; the GR benchmark in `BENCH-03.3` holds for $\gamma_{\mathrm{eff}}=1$ by assumption. A version that does not derive $\gamma_{\mathrm{eff}}$ from its dynamics (`AX-04.1`) is calibrated to the GR result, not a derivation of it.
 
 ---
 
@@ -104,6 +107,12 @@ This document **does not** claim that the hypothesis is already a proven physica
 * **`FALS-02` Failure to Reproduce Basic SR and Weak-Field Tests `[Falsifiability Criterion]`:** The model is falsified if, within its stated domain of applicability, it fails to reproduce verified SR effects or standard weak-field tests of gravity (light deflection, signal delay, redshift, or weak-field free fall) within observational uncertainties.
 * **`FALS-03` Inconsistency Between Causal Cones and $g_{\mathrm{eff}}$ `[Falsifiability Criterion]`:** A version is falsified if the reconstructed metric $g_{\mathrm{eff}}$ defines causal boundaries that contradict the original causal relation $\prec$.
 * **`FALS-04` Failure of Tensor / Complete Description Beyond Simple Optics `[Falsifiability Criterion]`:** An implementation that reduces to a simple scalar $n_{\mathrm{eff}} = c_0 / c_g$ is falsified as a complete theory of gravity if it cannot describe tensor gravitational effects in regimes where a simple optical analogy is insufficient.
+* **`FALS-05` Fixed Parametrized-Post-Newtonian Parameters `[Falsifiability Criterion]`:** A version that derives PPN parameters from its dynamics (`AX-04.1`) is falsified if its predicted $\gamma$ or $\beta$ lies outside current observational bounds. Cassini reports $\gamma-1=(-1.3\pm5.2)\times10^{-5}$ ([NASA record of the Cassini result](https://ntrs.nasa.gov/citations/20060044277)); a recent Solar-System constraint gives $|\beta-1|\lesssim8\times10^{-5}$ ([2025 analysis](https://www.aanda.org/articles/aa/abs/2025/02/aa52814-24/aa52814-24.html)). These bounds apply to the stated PPN framework and experimental analyses.
+* **`FALS-06` Gravitomagnetic Effects `[Falsifiability Criterion]`:** A version that purports to describe rotating sources or precision terrestrial tests, but has no gravitomagnetic/vector sector (for example, it restricts the metric to a pure scalar refractive index with no relevant off-diagonal $g_{0i}$ terms), is falsified if it cannot reproduce observed Sagnac and frame-dragging effects, including measurements with LAGEOS and Gravity Probe B. The companion supplement does not define the proposed time-connection curvature $F$, so this criterion is stated in terms of the metric sector instead.
+* **`FALS-07` Gravitational-Wave Propagation Speed `[Falsifiability Criterion]`:** Every version in which signal speed depends on $\Phi$ must state whether and how those conditions affect gravitational-wave propagation, and give the resulting speed. A version is falsified if its predicted fractional difference from the local speed of light falls outside the GW170817/GRB 170817A bound $-3\times10^{-15}\le(v_{\mathrm{GW}}-c_0)/c_0\le7\times10^{-16}$, subject to the assumed source emission delay and propagation model ([LIGO/Virgo collaboration paper](https://arxiv.org/abs/1710.05834)).
+
+### 4.4. Model-Version Reporting Requirement
+* **`REQ-04.1` Predictions and Observational Discriminants `[Model Requirement]`:** Each concrete version of the model must state (i) which GR predictions it reproduces and to what accuracy; (ii) at least one observable quantity for which it predicts a difference from GR; and (iii) how existing observations constrain that difference. Without item (ii), the version has no stated observational discriminator and does not answer `README.md` Q9.
 
 ---
 
@@ -123,8 +132,10 @@ All detailed mathematical derivations, step-by-step checks of the definition $n_
 | `LIM-02.1` | Limit of the scalar optical analogy | `[Model Limitation]` | `DEF-02.2`, `PROP-02.2`–`02.3` |
 | `AX-02.1` | Coordinate consistency of the effective metric | `[Axiom/Hypothesis]` | `DEF-02.3` |
 | `PROP-03.1`–`03.3` | Limiting transitions: SR, local equivalence, weak field & ray bending | `[Consequence/Derivation]` | Stages 1–2 |
-| `BENCH-03.3` | Weak-field benchmark criteria (deflection, delay, redshift, free fall) | `[Consequence/Derivation]` | `DEF-02.3`, `PROP-03.3` |
+| `BENCH-03.3` | Weak-field benchmark criteria (deflection, delay, redshift, free fall) | `[Benchmark Criterion]` | `DEF-02.3`, `PROP-03.3` |
 | `LIM-03.1` | Incomplete equivalence from the weak field | `[Model Limitation]` | `PROP-03.3`, `BENCH-03.3` |
+| `LIM-03.2` | Calibration of $\gamma_{\mathrm{eff}}$ | `[Model Limitation]` | `BENCH-03.3`, `AX-04.1` |
 | `AX-04.1`–`04.2` | Update dynamics and causal correctness | `[Axiom/Hypothesis]` | Stages 1–3 |
 | `LIM-04.1`–`04.2` | Scalar limit of $n_{\mathrm{eff}}$, strong fields, and discreteness | `[Model Limitation]` | Stages 2–4 |
-| `FALS-01`–`04` | Falsifiability criteria for the hypothesis / specific implementations | `[Falsifiability Criterion]` | Stages 1–4 |
+| `FALS-01`–`07` | Falsifiability criteria for the hypothesis / specific implementations | `[Falsifiability Criterion]` | Stages 1–4 |
+| `REQ-04.1` | Predictions and observational discriminants for each model version | `[Model Requirement]` | `BENCH-03.3`, `FALS-01`–`07` |

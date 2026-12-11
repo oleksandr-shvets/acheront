@@ -76,7 +76,7 @@ In the limit of homogeneous propagation conditions ($\Phi = \text{const}$), when
 ### 3.2. Local Equivalence (`PROP-03.2`)
 In a small local region where gradients of propagation conditions and tidal effects can be neglected, the local causal and kinematic picture for an observer in an accelerated frame or in a uniform gravitational field is indistinguishable in local measurements. Global distinguishability arises when considering broader regions (due to inhomogeneity of conditions $\Phi$ or the presence of field sources).
 
-### 3.3. Light Rays, Weak Fields, and Standard Gravity Tests (`PROP-03.3`, `BENCH-03.3`, `LIM-02.1`, `LIM-03.1`, `LIM-04.1`)
+### 3.3. Light Rays, Weak Fields, and Standard Gravity Tests (`PROP-03.3`, `BENCH-03.3`, `LIM-02.1`, `LIM-03.1`, `LIM-03.2`, `LIM-04.1`)
 
 #### 3.3.1. Ray Parameterization vs. Isotropic Weak-Field Metric
 In the weak-field regime around a localized source of mass $M$ with Newtonian potential $\Phi_{\mathrm{N}}(r) = -GM/r$ ($|\Phi_{\mathrm{N}}| \ll c_0^2$) and impact parameter $b \gg r_s = 2GM/c_0^2$, two levels of description are contrasted:
@@ -93,6 +93,7 @@ $$\frac{\mathrm{d}l}{\mathrm{d}t} \approx c_0 \sqrt{\frac{1 + \frac{2\Phi_{\math
 1. **Light deflection:** integrating the transverse deflection across the weak-field encounter yields
    $$\Delta \theta_{\mathrm{eff}} \approx \frac{2(1 + \gamma_{\mathrm{eff}})\,GM}{c_0^2 b}.$$
    Reproducing the standard GR weak-field deflection $\Delta \theta_{\mathrm{GR}} \approx \frac{4GM}{c_0^2 b}$ requires $\gamma_{\mathrm{eff}} = 1$. A purely temporal-only shift ($\gamma_{\mathrm{eff}} = 0$) produces only $\frac{2GM}{c_0^2 b}$, highlighting the role of spatial metric components.
+   In the current specification, $\gamma_{\mathrm{eff}}$ remains a free parameter: choosing $\gamma_{\mathrm{eff}}=1$ calibrates this benchmark to GR and is not derived from a dynamics law in `AX-04.1` (`LIM-03.2`).
 2. **Signal time delay:** along a causal signal path passing near a gravitating concentration, the modified coordinate travel time relative to an unperturbed reference produces a positive delay $\Delta t_{\mathrm{signal}} = t_{\mathrm{eff}} - t_{\mathrm{ref}} > 0$ matching weak-field delay scaling.
 3. **Gravitational redshift:** for causally ordered emission and reception events $e_{\mathrm{em}} \prec e_{\mathrm{rec}}$ across a weak-field potential difference, the first-order relative shift satisfies $\Delta \nu / \nu \approx \Delta \Phi_{\mathrm{N}} / c_0^2$.
 4. **Free-fall motion:** in the non-relativistic weak-field limit, timelike/causal trajectories of test particles reduce to $\ddot{\mathbf{x}} \approx -\nabla \Phi_{\mathrm{N}}$.
