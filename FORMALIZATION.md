@@ -14,6 +14,7 @@ This document **does not** claim that the hypothesis is already a proven physica
 * `[Definition]` — a mathematical or operational definition of a quantity or object.
 * `[Axiom/Hypothesis]` — an initial assumption of the UARS model.
 * `[Consequence/Derivation]` — a statement obtained from definitions and axioms (detailed derivations are provided in `derivations.md`).
+* `[Consequence/Known Result]` — a standard result from established mathematical physics, with its assumptions stated.
 * `[Model Limitation]` — an explicit boundary on the applicability of an approximation or analogy.
 * `[Falsifiability Criterion]` — a condition under which a specific version of the model is considered falsified.
 
@@ -56,11 +57,12 @@ This document **does not** claim that the hypothesis is already a proven physica
   $$T[\gamma] = \int_{\gamma} \frac{\mathrm{d}l}{c_g} = \frac{1}{c_0} \int_{\gamma} n_{\mathrm{eff}}\,\mathrm{d}l,$$
   and the variational condition $\delta T[\gamma] = 0$ describes ray deflection in spatially inhomogeneous conditions of $n_{\mathrm{eff}}$.
   `[Model Limitation]` The quantities $c_g$, $n_{\mathrm{eff}}$ and the functional $T[\gamma]$ presuppose a notion of duration (clock readings). In the atemporal setting this is available only after the emergence of clock observables (`AX-00`). A partial order $\prec$ alone does not define duration (README §7).
-* **`LIM-02.1` Limit of the Scalar Optical Analogy `[Model Limitation]`:** The relation $n_{\mathrm{eff}} = c_0 / c_g$ is a parameterization / ray analogy dependent on the choice of coordinates (when $c_g$ is a coordinate speed). A variable propagation speed on its own does not exhaust the full tensor structure of the gravitational field.
+* **`LIM-02.1` Limit of the Scalar Optical Analogy `[Model Limitation]`:** The relation $n_{\mathrm{eff}} = c_0 / c_g$ is a parameterization / ray analogy dependent on the choice of coordinates (when $c_g$ is a coordinate speed). Light rays determine only the conformal class of the metric; with the weak-field temporal component held fixed, light deflection constrains the combination $1+\gamma_{\mathrm{eff}}$, not $\gamma_{\mathrm{eff}}$ independently. Slow-body free fall also depends on $g_{00}$ (equivalently, the Newtonian potential in the stated weak-field gauge). A variable propagation speed on its own does not exhaust the full tensor structure of the gravitational field.
 
 ### 2.3. Reconstruction of Effective Interval and Metric $g_{\mathrm{eff}}$
-* **`DEF-02.3` Effective Metric $g_{\mathrm{eff}}$ `[Definition]`:** The effective interval is consistent with causal signal boundaries and conditions $\Phi$, and in coordinates $x^{\mu}$ is expressed as
-  $$\mathrm{d}s_{\mathrm{eff}}^2 = g_{\mathrm{eff}}(\Phi, c_g)_{\mu\nu}\,\mathrm{d}x^{\mu}\mathrm{d}x^{\nu}.$$
+* **`DEF-02.3` Effective Metric $g_{\mathrm{eff}}$ `[Definition]`:** A Lorentzian metric whose null cones coincide with the causal boundaries of $\prec$ (`PROP-02.1`) and whose conformal factor (equivalently, volume element or proper-time normalization) is fixed by clock observables (`AX-00`) and the propagation conditions $\Phi$. In coordinates $x^{\mu}$ it is expressed as
+  $$\mathrm{d}s_{\mathrm{eff}}^2 = g_{\mathrm{eff},\mu\nu}\,\mathrm{d}x^{\mu}\mathrm{d}x^{\nu}.$$
+* **`PROP-02.3` Conformal Underdetermination `[Consequence/Known Result]`:** Given $(\mathcal E,\prec)$ alone, or equivalently its signal-cone structure, a Lorentzian metric is determined only up to conformal rescaling $g\to\Omega^2 g$ under the standard regularity and causality assumptions of spacetime reconstruction (Hawking–King–McCarthy 1976; Malament 1977). Fixing the conformal factor requires additional scalar data, such as a volume element or proper-time normalization. In the weak-field parameterization of `BENCH-03.3`, $\gamma_{\mathrm{eff}}$ measures the spatial-curvature contribution relative to the temporal component; for the stated parameterization light deflection depends on $1+\gamma_{\mathrm{eff}}$.
 * **`AX-02.1` Coordinate Consistency of Reconstruction `[Axiom/Hypothesis]`:** Under a coordinate transformation $x^{\mu} \mapsto \tilde{x}^{\alpha}(x)$, the effective metric transforms as a tensor:
   $$\tilde{g}_{\mathrm{eff}}(\alpha\beta) = \frac{\partial x^{\mu}}{\partial \tilde{x}^{\alpha}} \frac{\partial x^{\nu}}{\partial \tilde{x}^{\beta}} g_{\mathrm{eff}}(\mu\nu).$$
 
@@ -117,7 +119,8 @@ All detailed mathematical derivations, step-by-step checks of the definition $n_
 | `AX-01.1`–`01.4` | Primacy of causality, invariance, distinction of quantities | `[Axiom/Hypothesis]` | `AX-00`, `DEF-01.1`–`01.4` |
 | `DEF-02.1`–`02.3` | Causal sets, $n_{\mathrm{eff}} = c_0 / c_g$, metric $g_{\mathrm{eff}}$ | `[Definition]` | `DEF-01.1`–`01.4`, `AX-01.3` |
 | `PROP-02.1`–`02.2` | Causal boundaries, propagation time, and Fermat's principle | `[Consequence/Derivation]` | `DEF-02.1`–`02.2` |
-| `LIM-02.1` | Limit of the scalar optical analogy | `[Model Limitation]` | `DEF-02.2`, `PROP-02.2` |
+| `PROP-02.3` | Conformal underdetermination of the metric | `[Consequence/Known Result]` | `DEF-02.1`, `AX-00` |
+| `LIM-02.1` | Limit of the scalar optical analogy | `[Model Limitation]` | `DEF-02.2`, `PROP-02.2`–`02.3` |
 | `AX-02.1` | Coordinate consistency of the effective metric | `[Axiom/Hypothesis]` | `DEF-02.3` |
 | `PROP-03.1`–`03.3` | Limiting transitions: SR, local equivalence, weak field & ray bending | `[Consequence/Derivation]` | Stages 1–2 |
 | `BENCH-03.3` | Weak-field benchmark criteria (deflection, delay, redshift, free fall) | `[Consequence/Derivation]` | `DEF-02.3`, `PROP-03.3` |
