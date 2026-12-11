@@ -102,23 +102,19 @@ is retained only as a restricted toy model; its fixed spatial metric gives $\gam
 
 ---
 
-## 5. Relationship to General Relativity Theory
+## 5. GR References, Calibration, and Model Outputs
 
-URG is intended to investigate an alternative interpretation of gravitational phenomena, not to modify GR theory arbitrarily.
+URG compares its specified L1 model with GR; the categories below keep established GR results, observationally chosen inputs, and outputs of the selected model distinct.
 
-The initial research objective is to determine whether the following phenomena can be reproduced:
+| Quantity | GR reference / test | Status in the selected Brans–Dicke baseline |
+|---|---|---|
+| Light deflection and lensing | Weak-field PPN deflection | The equations predict $\gamma_{\mathrm{PPN}}=(\omega_{\mathrm{BD}}+1)/(\omega_{\mathrm{BD}}+2)$; observational agreement requires the Cassini-compatible range. |
+| Shapiro time delay | Positive weak-field delay | A benchmark target; the BD-specific travel-time calculation has not yet been done. |
+| Redshift | Ratio of static clock lapse factors | Derived for the model in the weak field; a strong-field source solution is still needed. |
+| Orbits | Newtonian limit and post-Newtonian periapsis advance | Test-body geodesics and the PPN periapsis expression follow from the Jordan metric; strong-field binary dynamics is not covered. |
+| Gravitational waves | Luminal tensor-wave speed | Tensor and scalar characteristics are luminal in vacuum for the massless model; extra scalar radiation is allowed, but its source-dependent amplitude is not calculated here. |
 
-| General Relativity phenomenon | URG research interpretation |
-|---|---|
-| Gravitational time dilation and redshift | Jordan-metric clock rates in the BD solution |
-| Gravitational light deflection and lensing | Effective metric with $\gamma_{\mathrm{PPN}}=(\omega_{\mathrm{BD}}+1)/(\omega_{\mathrm{BD}}+2)$ |
-| Shapiro time delay | Null propagation in the same weak-field metric |
-| Orbital dynamics | Jordan-metric geodesics and their post-Newtonian corrections |
-| Gravitational waves | Luminal tensor and scalar characteristics, with possible scalar radiation |
-
-These predictions are conditional on the specified massless Brans–Dicke baseline and its parameter range; they are not a derivation from Level 0.
-
-The lapse-only $c_g$ toy model does not reproduce these effects together; the selected scalar–tensor baseline instead supplies coupled metric and scalar field equations.
+The coupling $\omega_{\mathrm{BD}}$ is a free model input. Cassini supplies a lower bound of roughly $4\times10^4$ for massless constant-coupling BD; choosing a value in that range is observational calibration, not a value derived from UARS. The PPN formulas and redshift/orbit results are known consequences of Brans–Dicke theory, not novel results of URG. The earlier lapse-only $c_g$ toy model does not reproduce the GR benchmarks and remains a restricted ansatz.
 
 ---
 

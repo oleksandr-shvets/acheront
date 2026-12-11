@@ -86,6 +86,7 @@ UARS distinguishes two levels and one concrete physical research direction:
 
 URG is therefore not a claim that spacetime is the L0 substrate or that the effective L1 geometry is fundamentally static. Its specific physical content must come from a defined L1 dynamics and testable predictions.
 The model equations and their weak-field checks are documented in [FORMALIZATION.md](FORMALIZATION.md) and [derivations.md](derivations.md).
+In that baseline, $\omega_{\mathrm{BD}}$ remains a free input; observational bounds constrain it but UARS does not derive its value. The listed Brans–Dicke results are model outputs, not new results claimed for GR or UARS.
 
 # 3. Axiomatic Foundations
 

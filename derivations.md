@@ -73,10 +73,10 @@ In the limit of homogeneous propagation conditions ($\Phi = \text{const}$), when
 * if two events satisfy $e_1 \prec e_2$, the existence of a causally connected path between them is independent of the inertial frame;
 * for spacelike-separated events, different observers can obtain different coordinate moments of simultaneity, which agrees with the relativity of simultaneity in SR without conflating it with causality.
 
-### 3.2. Local Equivalence (`PROP-03.2`)
-In a small local region where gradients of propagation conditions and tidal effects can be neglected, the local causal and kinematic picture for an observer in an accelerated frame or in a uniform gravitational field is indistinguishable in local measurements. Global distinguishability arises when considering broader regions (due to inhomogeneity of conditions $\Phi$ or the presence of field sources).
+### 3.2. Local Equivalence Reference (`GR-03.2`)
+In a small local region where tidal effects can be neglected, GR's local-equivalence result makes a uniform gravitational field and uniform acceleration indistinguishable by local measurements. The selected BD model's universal Jordan-metric coupling gives the corresponding test-body premise. This is a known reference property of metric theories, not a derivation from UARS Level 0.
 
-### 3.3. Light Rays, Weak Fields, and Standard Gravity Tests (`PROP-03.3`, `BENCH-03.3`, `LIM-02.1`, `LIM-03.1`, `LIM-03.2`, `LIM-04.1`)
+### 3.3. GR Reference Results and Weak-Field Benchmarks (`PROP-03.3`, `BENCH-03.3`, `LIM-02.1`, `LIM-03.1`, `LIM-03.2`, `LIM-04.1`)
 
 #### 3.3.1. Ray Parameterization vs. Isotropic Weak-Field Metric
 In the weak-field regime around a localized source of mass $M$ with Newtonian potential $\Phi_{\mathrm{N}}(r) = -GM/r$ ($|\Phi_{\mathrm{N}}| \ll c_0^2$) and impact parameter $b \gg r_s = 2GM/c_0^2$, two levels of description are contrasted:
@@ -89,17 +89,25 @@ In the weak-field regime around a localized source of mass $M$ with Newtonian po
 For null rays ($\mathrm{d}s_{\mathrm{eff}}^2 = 0$) in this weak-field metric, the coordinate light speed along the path satisfies
 $$\frac{\mathrm{d}l}{\mathrm{d}t} \approx c_0 \sqrt{\frac{1 + \frac{2\Phi_{\mathrm{N}}}{c_0^2}}{1 - \frac{2\gamma_{\mathrm{eff}}\Phi_{\mathrm{N}}}{c_0^2}}} \approx c_0\left[1 + (1 + \gamma_{\mathrm{eff}})\frac{\Phi_{\mathrm{N}}}{c_0^2}\right].$$
 
-#### 3.3.2. Weak-Field Benchmarks (`BENCH-03.3`)
+#### 3.3.2. PPN Formula and GR Reference (`GR-03.1`, `BENCH-03.3`)
+
+The following light-deflection formula is obtained from the parameterized weak-field metric above; it is not a field-equation derivation for URG. General Relativity supplies the comparison value $\gamma=1$:
+
 1. **Light deflection:** integrating the transverse deflection across the weak-field encounter yields
    $$\Delta \theta_{\mathrm{eff}} \approx \frac{2(1 + \gamma_{\mathrm{eff}})\,GM}{c_0^2 b}.$$
-   Reproducing the standard GR weak-field deflection $\Delta \theta_{\mathrm{GR}} \approx \frac{4GM}{c_0^2 b}$ requires $\gamma_{\mathrm{eff}} = 1$. A purely temporal-only shift ($\gamma_{\mathrm{eff}} = 0$) produces only $\frac{2GM}{c_0^2 b}$, highlighting the role of spatial metric components.
-   In the current specification, $\gamma_{\mathrm{eff}}$ remains a free parameter: choosing $\gamma_{\mathrm{eff}}=1$ calibrates this benchmark to GR and is not derived from a dynamics law in `AX-04.1` (`LIM-03.2`).
-2. **Signal time delay:** along a causal signal path passing near a gravitating concentration, the modified coordinate travel time relative to an unperturbed reference produces a positive delay $\Delta t_{\mathrm{signal}} = t_{\mathrm{eff}} - t_{\mathrm{ref}} > 0$ matching weak-field delay scaling.
-3. **Gravitational redshift:** for causally ordered emission and reception events $e_{\mathrm{em}} \prec e_{\mathrm{rec}}$ across a weak-field potential difference, the first-order relative shift satisfies $\Delta \nu / \nu \approx \Delta \Phi_{\mathrm{N}} / c_0^2$.
-4. **Free-fall motion:** in the non-relativistic weak-field limit, timelike/causal trajectories of test particles reduce to $\ddot{\mathbf{x}} \approx -\nabla \Phi_{\mathrm{N}}$.
+   The GR value $\Delta \theta_{\mathrm{GR}} \approx 4GM/(c_0^2b)$ follows when $\gamma_{\mathrm{eff}}=1$. A purely temporal-only shift ($\gamma_{\mathrm{eff}}=0$) gives half that value. In the phenomenological metric, setting $\gamma_{\mathrm{eff}}=1$ is calibration, not an URG derivation (`LIM-03.2`). The Brans–Dicke equations instead predict a conditional $\gamma_{\mathrm{PPN}}(\omega_{\mathrm{BD}})$ in §4.
 
-#### 3.3.3. Explicit Anti-Conflation Checks and Limits (`LIM-02.1`, `LIM-03.1`, `LIM-04.1`)
+#### 3.3.3. Benchmark Targets, Not Derived URG Results (`BENCH-03.3`)
+
+The remaining entries in `BENCH-03.3` state what a concrete model must calculate and compare. The general statements below are GR/Newtonian reference targets; they do not follow from causal order, the optical analogy, or the benchmark definition alone:
+
+* **Signal time delay:** calculate travel time from a specified model metric and compare it with the positive Shapiro delay of GR. The Brans–Dicke supplement does not yet calculate this observable.
+* **Gravitational redshift:** calculate clock-frequency ratios from the model metric. For a stationary GR spacetime, the reference is the ratio of lapse factors; the weak-field potential formula is a target. A separate calculation for the BD model appears in §4.3.
+* **Free fall and orbits:** derive the motion law from the model's matter coupling and compare it with the Newtonian weak-field acceleration. The test-body geodesic and periapsis results for BD are given in §4.4; these are model-specific calculations, not consequences of the UARS axioms alone.
+
+#### 3.3.4. Explicit Anti-Conflation Checks and Limits (`LIM-02.1`, `LIM-03.1`, `LIM-04.1`)
 * **Speed vs. index vs. medium:** $n_{\mathrm{eff}} = c_0 / c_g$ is a parameterization; it does not by itself turn empty space into a material medium or prove full tensorial equivalence with GR.
+* **Reference result vs. model output:** the GR values are comparison targets; agreement must be shown by solving or approximating a specific model. The selected BD model's outputs are stated separately in §4.
 * **Weak-field agreement vs. full theory:** matching weak-field deflection, delay, redshift, and Newtonian free fall is a necessary benchmark (`FALS-02`), not a complete proof of GR equivalence in strong fields or full dynamical tensor regimes (`LIM-03.1`, `FALS-04`).
 * **Causality vs. arrival time:** path-dependent travel time differences do not reverse causal order ($e_1 \prec e_2$) along causally connected events.
 
@@ -116,11 +124,11 @@ $$G_{\mu\nu}=\frac{8\pi}{\phi}T_{\mu\nu}+\frac{\omega_{\mathrm{BD}}}{\phi^2}\lef
 $$\Box\phi=\frac{8\pi T}{2\omega_{\mathrm{BD}}+3},\qquad \nabla_\mu T^{\mu\nu}=0,$$
 where $T_{\mu\nu}=-(2/\sqrt{-g})\delta S_{\mathrm m}/\delta g^{\mu\nu}$ and $T=g^{\mu\nu}T_{\mu\nu}$. The scalar equation follows by combining the direct scalar variation with the trace of the metric equation. The conservation law follows from diffeomorphism invariance of the matter action and its universal metric coupling.
 
-### 4.2. PPN Parameters and Cassini Constraint (`PRED-04.1`)
+### 4.2. PPN Predictions and Observational Calibration (`CAL-04.1`, `PRED-04.1`)
 
 For the massless constant-coupling theory in the weak-field regime with asymptotic scalar value $\phi_0$, the standard PPN solution gives
 $$\gamma_{\mathrm{PPN}}=\frac{\omega_{\mathrm{BD}}+1}{\omega_{\mathrm{BD}}+2},\qquad \beta_{\mathrm{PPN}}=1.$$
-Thus $\gamma_{\mathrm{PPN}}-1=-1/(\omega_{\mathrm{BD}}+2)$; it is not an independently adjustable value once $\omega_{\mathrm{BD}}$ is chosen. In units $c=1$, the Newton constant measured in a Cavendish experiment is $G_N=\phi_0^{-1}(2\omega_{\mathrm{BD}}+4)/(2\omega_{\mathrm{BD}}+3)$. Using the commonly quoted Cassini bound $|\gamma-1|<2.1\times10^{-5}$ gives $\omega_{\mathrm{BD}}\gtrsim4.7\times10^4$ (often summarized as $\omega_{\mathrm{BD}}>4\times10^4$). The bound is conditional on the massless constant-$\omega$ BD model; adding a scalar mass or screening changes the inference. See [Scholarpedia's Jordan–Brans–Dicke review](https://www.scholarpedia.org/article/Jordan-Brans-Dicke_Theory) and Clifford Will's [review of tests of GR](https://link.springer.com/article/10.12942/lrr-2014-4) for the PPN result, and [this review](https://arxiv.org/abs/1710.03156) for the Cassini-to-$\omega_{\mathrm{BD}}$ constraint.
+Thus $\gamma_{\mathrm{PPN}}-1=-1/(\omega_{\mathrm{BD}}+2)$; it is a model output conditional on the input coupling, not an independently selected PPN fit parameter. In units $c=1$, the Newton constant measured in a Cavendish experiment is $G_N=\phi_0^{-1}(2\omega_{\mathrm{BD}}+4)/(2\omega_{\mathrm{BD}}+3)$. Using the commonly quoted Cassini bound $|\gamma-1|<2.1\times10^{-5}$ gives $\omega_{\mathrm{BD}}\gtrsim4.7\times10^4$ (often summarized as $\omega_{\mathrm{BD}}>4\times10^4$). This lower bound calibrates the allowed input parameter; the theory does not derive a unique $\omega_{\mathrm{BD}}$ value. It applies to massless constant-$\omega$ BD; adding a scalar mass or screening changes the inference. See [Scholarpedia's Jordan–Brans–Dicke review](https://www.scholarpedia.org/article/Jordan-Brans-Dicke_Theory) and Clifford Will's [review of tests of GR](https://link.springer.com/article/10.12942/lrr-2014-4) for the PPN result, and [this review](https://arxiv.org/abs/1710.03156) for the Cassini-to-$\omega_{\mathrm{BD}}$ constraint.
 
 In the weak-field isotropic metric, using the locally measured Newton constant $G_N$ and Newtonian potential $U=G_NM/r>0$,
 $$g_{00}=-(1-2U/c^2)+O(c^{-4}),\qquad g_{ij}=(1+2\gamma_{\mathrm{PPN}}U/c^2)\delta_{ij}+O(c^{-4}).$$
@@ -142,6 +150,6 @@ where $a$ and $e$ are the orbit's semi-major axis and eccentricity. The second e
 
 Linearizing the massless field equations about a regular vacuum background yields two tensor polarizations and one scalar radiative degree of freedom. The principal (highest-derivative) parts of the tensor and scalar wave equations have the Jordan-metric null cone as their characteristic cone, so their geometric-optics propagation speed is the local metric light speed $c$. The model can still differ from GR in polarization content and source generation, including scalar radiation. The multimessenger GW170817/GRB 170817A constraint on tensor-wave speed is consistent with this luminal prediction; it is not a bound on every possible scalar amplitude or emission channel. See the [Brans–Dicke wave-sector review](https://link.springer.com/article/10.1140/epjc/s10052-021-09123-7) and the [LIGO/Virgo multimessenger result](https://arxiv.org/abs/1710.05834).
 
-### 4.6. What This Baseline Establishes—and Does Not (`LIM-04.3`)
+### 4.6. Model-Specific Outputs and Their Status (`LIM-04.3`)
 
-The model supplies one set of equations tying matter, the effective metric, and the scalar field together. Its distinguishing weak-field parameter is $\gamma_{\mathrm{PPN}}<1$ at finite $\omega_{\mathrm{BD}}$, constrained to be very close to one; its additional scalar radiation is another possible discriminator. It reproduces weak-field GR only within observational precision at large $\omega_{\mathrm{BD}}$. It leaves open the UARS Level-0-to-Level-1 emergence map and must not be described as a derivation of spacetime or of a varying physical local $c$.
+The equations yield the conditional PPN parameters, metric redshift, test-body geodesics, and luminal wave characteristics calculated above. The additional scalar degree of freedom allows scalar polarization/radiation; its quantitative amplitude for a source is not calculated here, so it is a candidate discriminator rather than a new, quantified URG prediction. These are known consequences of the selected Brans–Dicke model, not novel results of this research program. The model reproduces weak-field GR only within observational precision at large $\omega_{\mathrm{BD}}$. It leaves open the UARS Level-0-to-Level-1 emergence map and must not be described as a derivation of spacetime or of a varying physical local $c$.
