@@ -38,9 +38,11 @@ $$T[\gamma] = \int_{\gamma} \frac{\mathrm{d}l}{c_g(x)} = \frac{1}{c_0} \int_{\ga
 By the principle of least time (Fermat's principle), an extremal trajectory satisfies the variational condition:
 $$\delta T[\gamma] = \frac{1}{c_0}\,\delta \int_{\gamma} n_{\mathrm{eff}}(x)\,\mathrm{d}l = 0.$$
 
-In three-dimensional spatial ray parameterization with unit tangent $\hat{\mathbf{t}} = \mathrm{d}\mathbf{r}/\mathrm{d}l$, varying the optical path length yields the ray bending equation:
-$$\frac{\mathrm{d}}{\mathrm{d}l}\left(n_{\mathrm{eff}}\,\frac{\mathrm{d}\mathbf{r}}{\mathrm{d}l}\right) = \nabla_{\perp} n_{\mathrm{eff}},$$
-where $\nabla_{\perp}$ denotes the component of the spatial gradient perpendicular to $\hat{\mathbf{t}}$. If $n_{\mathrm{eff}}(x)$ varies in space (for instance, increases in the direction $\nabla_{\perp} n_{\mathrm{eff}} \neq 0$, corresponding to a decrease in $c_g(x)$), the signal trajectory bends toward higher $n_{\mathrm{eff}}$ (lower $c_g$).
+For a static, isotropic scalar-index model, parameterize the ray by Euclidean arclength $l$ and set $\hat{\mathbf{t}}=\mathrm{d}\mathbf{r}/\mathrm{d}l$. The Euler–Lagrange equation for $\int n_{\mathrm{eff}}(\mathbf r)\,dl$ is
+$$\frac{\mathrm{d}}{\mathrm{d}l}\left(n_{\mathrm{eff}}\hat{\mathbf{t}}\right)=\nabla n_{\mathrm{eff}}.$$
+Taking its component perpendicular to the ray gives the equivalent bending equation
+$$n_{\mathrm{eff}}\frac{\mathrm{d}\hat{\mathbf{t}}}{\mathrm{d}l}=\nabla_{\perp} n_{\mathrm{eff}},\qquad \text{or}\qquad \frac{\mathrm{d}\hat{\mathbf{t}}}{\mathrm{d}l}=\nabla_{\perp}\ln n_{\mathrm{eff}}.$$
+The longitudinal component of the full Euler–Lagrange equation is the identity $dn_{\mathrm{eff}}/dl=\hat{\mathbf{t}}\cdot\nabla n_{\mathrm{eff}}$. Rays bend toward higher $n_{\mathrm{eff}}$ (lower $c_g$) when the transverse gradient is nonzero. These scalar equations assume the fixed spatial reference metric stated in `PROP-02.2`; a general curved or stationary metric requires its corresponding optical metric / functional.
 
 ---
 
@@ -101,7 +103,7 @@ The following light-deflection formula is obtained from the parameterized weak-f
 
 The remaining entries in `BENCH-03.3` state what a concrete model must calculate and compare. The general statements below are GR/Newtonian reference targets; they do not follow from causal order, the optical analogy, or the benchmark definition alone:
 
-* **Signal time delay:** calculate travel time from a specified model metric and compare it with the positive Shapiro delay of GR. The Brans–Dicke supplement does not yet calculate this observable.
+* **Signal time delay:** the Brans–Dicke Shapiro delay is calculated in §4.3 below.
 * **Gravitational redshift:** calculate clock-frequency ratios from the model metric. For a stationary GR spacetime, the reference is the ratio of lapse factors; the weak-field potential formula is a target. A separate calculation for the BD model appears in §4.3.
 * **Free fall and orbits:** derive the motion law from the model's matter coupling and compare it with the Newtonian weak-field acceleration. The test-body geodesic and periapsis results for BD are given in §4.4; these are model-specific calculations, not consequences of the UARS axioms alone.
 
@@ -128,28 +130,46 @@ where $T_{\mu\nu}=-(2/\sqrt{-g})\delta S_{\mathrm m}/\delta g^{\mu\nu}$ and $T=g
 
 For the massless constant-coupling theory in the weak-field regime with asymptotic scalar value $\phi_0$, the standard PPN solution gives
 $$\gamma_{\mathrm{PPN}}=\frac{\omega_{\mathrm{BD}}+1}{\omega_{\mathrm{BD}}+2},\qquad \beta_{\mathrm{PPN}}=1.$$
-Thus $\gamma_{\mathrm{PPN}}-1=-1/(\omega_{\mathrm{BD}}+2)$; it is a model output conditional on the input coupling, not an independently selected PPN fit parameter. In units $c=1$, the Newton constant measured in a Cavendish experiment is $G_N=\phi_0^{-1}(2\omega_{\mathrm{BD}}+4)/(2\omega_{\mathrm{BD}}+3)$. Using the commonly quoted Cassini bound $|\gamma-1|<2.1\times10^{-5}$ gives $\omega_{\mathrm{BD}}\gtrsim4.7\times10^4$ (often summarized as $\omega_{\mathrm{BD}}>4\times10^4$). This lower bound calibrates the allowed input parameter; the theory does not derive a unique $\omega_{\mathrm{BD}}$ value. It applies to massless constant-$\omega$ BD; adding a scalar mass or screening changes the inference. See [Scholarpedia's Jordan–Brans–Dicke review](https://www.scholarpedia.org/article/Jordan-Brans-Dicke_Theory) and Clifford Will's [review of tests of GR](https://link.springer.com/article/10.12942/lrr-2014-4) for the PPN result, and [this review](https://arxiv.org/abs/1710.03156) for the Cassini-to-$\omega_{\mathrm{BD}}$ constraint.
+Thus $\gamma_{\mathrm{PPN}}-1=-1/(\omega_{\mathrm{BD}}+2)$; it is a model output conditional on the input coupling, not an independently selected PPN fit parameter. In units $c=1$, the Newton constant measured in a Cavendish experiment is $G_N=\phi_0^{-1}(2\omega_{\mathrm{BD}}+4)/(2\omega_{\mathrm{BD}}+3)$. The published Cassini measurement is $\gamma-1=(2.1\pm2.3)\times10^{-5}$, with the quoted uncertainty at $1\sigma$ ([Bertotti, Iess & Tortora 2003](https://www.nature.com/articles/nature01997)). A commonly used uncertainty-scale summary is $|\gamma-1|\lesssim2.3\times10^{-5}$; using that scale gives $\omega_{\mathrm{BD}}\gtrsim4.35\times10^4$. This is not a 95% confidence interval. The lower bound calibrates the allowed input parameter; the theory does not derive a unique $\omega_{\mathrm{BD}}$. It applies to massless constant-$\omega$ BD; adding a scalar mass or screening changes the inference. Separately, MESSENGER reported $\beta-1=(-1.6\pm1.8)\times10^{-5}$ as a formal covariance uncertainty under a metric-theory parameterization; the GR value lies within the reported $1\sigma$ uncertainty, and the result depends on the fit and correlated parameters ([Genova et al. 2018](https://www.nature.com/articles/s41467-017-02558-1)). A 2025 summary quotes a looser $|\beta-1|\lesssim8\times10^{-5}$ scale without assigning it a confidence level ([de Mora Losada et al. 2025](https://www.aanda.org/articles/aa/pdf/2025/02/aa52814-24.pdf)).
 
 In the weak-field isotropic metric, using the locally measured Newton constant $G_N$ and Newtonian potential $U=G_NM/r>0$,
 $$g_{00}=-(1-2U/c^2)+O(c^{-4}),\qquad g_{ij}=(1+2\gamma_{\mathrm{PPN}}U/c^2)\delta_{ij}+O(c^{-4}).$$
 Compared with the earlier sign convention $\Phi_N=-U$, this is the same weak-field form as `BENCH-03.3`. The PPN spatial-curvature parameter is therefore a prediction of the BD dynamics.
 
-### 4.3. Gravitational Redshift (`PRED-04.2`)
+### 4.3. Shapiro Time Delay (`PRED-04.2`)
+
+In the weak-field isotropic metric, let $U=G_NM/r>0$. Setting $ds^2=0$ gives
+$$c\,dt\simeq\left[1+(1+\gamma_{\mathrm{PPN}})\frac{U}{c^2}\right]dl.$$
+Subtracting the flat-space travel time and integrating along the unperturbed path between endpoints at radial distances $r_e$ and $r_r$, separated by Euclidean distance $R$, yields the one-way Shapiro delay
+$$\Delta t_{\mathrm{BD}}=(1+\gamma_{\mathrm{PPN}})\frac{G_NM}{c^3}\ln\!\left(\frac{r_e+r_r+R}{r_e+r_r-R}\right).$$
+The logarithmic approximation assumes a weak static field and a straight zeroth-order path; higher-order corrections are omitted. For massless Brans–Dicke,
+$$1+\gamma_{\mathrm{PPN}}=\frac{2\omega_{\mathrm{BD}}+3}{\omega_{\mathrm{BD}}+2}=2-\frac{1}{\omega_{\mathrm{BD}}+2},\qquad \frac{\Delta t_{\mathrm{BD}}}{\Delta t_{\mathrm{GR}}}=\frac{1+\gamma_{\mathrm{PPN}}}{2}=1-\frac{1}{2(\omega_{\mathrm{BD}}+2)}.$$
+Using the commonly quoted Cassini scale $|\gamma-1|\lesssim2.3\times10^{-5}$, the coefficient of the logarithm differs from GR by at most about $1.15\times10^{-5}$ (with the same endpoint geometry). This is the model's Shapiro-delay output; applying it to a specific tracking dataset also requires its two-way link geometry, solar-plasma model, and nuisance-parameter analysis. The weak-field delay formula and PPN dependence are standard [post-Newtonian results](https://pmc.ncbi.nlm.nih.gov/articles/PMC5255900/), evaluated here for the selected BD parameterization.
+
+As a transparent scale estimate, take nearly opposite solar-conjunction endpoints at $r_e=1\,\mathrm{AU}$ and $r_r=7.4\,\mathrm{AU}$ with impact parameter $b=1.6R_\odot$. Using $\ln[(r_e+r_r+R)/(r_e+r_r-R)]\simeq\ln(4r_er_r/b^2)=13.19$ gives a GR one-way delay of about $130\,\mu\mathrm{s}$ and round-trip delay of about $260\,\mu\mathrm{s}$. At the Cassini uncertainty-scale bound, the allowed BD-vs-GR coefficient difference corresponds to at most about $1.5\,\mathrm{ns}$ one-way (about $3.0\,\mathrm{ns}$ round-trip) for this idealized geometry. These are illustrative calculations, not a reanalysis of Cassini tracking data.
+
+### 4.4. Gravitational Redshift (`PRED-04.2`)
 
 In a stationary metric, a photon has conserved Killing energy $E=-p_t$. A static observer has four-velocity $u^t=1/\sqrt{-g_{00}}$ (with $x^0=ct$), so its locally measured photon frequency is proportional to $E/\sqrt{-g_{00}}$. Therefore
 $$\frac{\nu_r}{\nu_e}=\sqrt{\frac{[-g_{00}(e)]}{[-g_{00}(r)]}}.$$
 For a weak, static source with $\Phi_N=-G_NM/r$, the BD field equations give $g_{00}=-(1+2\Phi_N/c^2)+O(c^{-4})$ in the standard weak-field gauge. This becomes $\nu_r/\nu_e\simeq1+[\Phi_N(e)-\Phi_N(r)]/c^2$. Universal Jordan-frame matter coupling makes this metric the one measured by clocks and photons. A strong-field redshift requires solving the source and boundary-value problem, rather than extrapolating this weak-field expression.
 
-### 4.4. Test-Body Orbits (`PRED-04.2`)
+### 4.5. Test-Body Orbits (`PRED-04.2`)
 
 For a structureless test body, the matter action is $S_{\mathrm{pp}}=-mc\int\mathrm{d}s$ (restoring $c$), whose stationary paths are timelike geodesics of the Jordan metric. In the Newtonian limit this gives $\ddot{\mathbf{x}}=-\nabla\Phi_N$. At first post-Newtonian order, the standard periapsis advance for a weakly self-gravitating test body is
 $$\Delta\varpi=\frac{2+2\gamma_{\mathrm{PPN}}-\beta_{\mathrm{PPN}}}{3}\frac{6\pi G_NM}{a(1-e^2)c^2}=\frac{1+2\gamma_{\mathrm{PPN}}}{3}\frac{6\pi G_NM}{a(1-e^2)c^2},$$
 where $a$ and $e$ are the orbit's semi-major axis and eccentricity. The second equality uses $\beta_{\mathrm{PPN}}=1$. This is the GR value in the $\omega_{\mathrm{BD}}\to\infty$ limit, with a small finite-$\omega_{\mathrm{BD}}$ correction. Compact bodies can acquire scalar sensitivities, so this test-body PPN formula does not cover strong-field binary dynamics.
 
-### 4.5. Gravitational-Wave Characteristics (`PRED-04.3`)
+### 4.6. Gravitational-Wave Characteristics (`PRED-04.3`)
 
 Linearizing the massless field equations about a regular vacuum background yields two tensor polarizations and one scalar radiative degree of freedom. The principal (highest-derivative) parts of the tensor and scalar wave equations have the Jordan-metric null cone as their characteristic cone, so their geometric-optics propagation speed is the local metric light speed $c$. The model can still differ from GR in polarization content and source generation, including scalar radiation. The multimessenger GW170817/GRB 170817A constraint on tensor-wave speed is consistent with this luminal prediction; it is not a bound on every possible scalar amplitude or emission channel. See the [Brans–Dicke wave-sector review](https://link.springer.com/article/10.1140/epjc/s10052-021-09123-7) and the [LIGO/Virgo multimessenger result](https://arxiv.org/abs/1710.05834).
 
-### 4.6. Model-Specific Outputs and Their Status (`LIM-04.3`)
+### 4.7. Scalar-Sector Signature and Model Status (`PRED-04.3`, `LIM-04.3`)
+
+The static scalar field gives a quantitative weak-field signature. For a weakly self-gravitating, nonrelativistic source, $T\simeq-\rho c^2$ and the scalar equation reduces to a Poisson equation. With $\phi\to\phi_0$ at infinity, the exterior solution to leading order is
+$$\frac{\phi(r)-\phi_0}{\phi_0}\simeq\frac{1}{\omega_{\mathrm{BD}}+2}\frac{G_NM}{rc^2}=(1-\gamma_{\mathrm{PPN}})\frac{U(r)}{c^2}.$$
+Equivalently, the dimensionless Einstein-frame scalar coupling satisfies $\alpha_0^2=1/(2\omega_{\mathrm{BD}}+3)$ and $1-\gamma=2\alpha_0^2/(1+\alpha_0^2)$. At the conventional Cassini-scale limit $\omega_{\mathrm{BD}}\gtrsim4.35\times10^4$, this gives $\alpha_0\lesssim3.4\times10^{-3}$ and, at the solar photosphere where $U_\odot/c^2\simeq2.12\times10^{-6}$, $|\phi-\phi_0|/\phi_0\lesssim4.9\times10^{-11}$. This is a scalar-field profile, not a detector strain. A waveform amplitude or dipole-radiation prediction requires compact-body sensitivities, source parameters, and a detector-response calculation; those are not supplied here.
+
+### 4.8. Model-Specific Outputs and Their Status (`LIM-04.3`)
 
 The equations yield the conditional PPN parameters, metric redshift, test-body geodesics, and luminal wave characteristics calculated above. The additional scalar degree of freedom allows scalar polarization/radiation; its quantitative amplitude for a source is not calculated here, so it is a candidate discriminator rather than a new, quantified URG prediction. These are known consequences of the selected Brans–Dicke model, not novel results of this research program. The model reproduces weak-field GR only within observational precision at large $\omega_{\mathrm{BD}}$. It leaves open the UARS Level-0-to-Level-1 emergence map and must not be described as a derivation of spacetime or of a varying physical local $c$.

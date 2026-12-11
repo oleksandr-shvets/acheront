@@ -88,7 +88,8 @@ if __name__ == "__main__":
         r = minimize(negTV, rng.uniform(0, np.pi, 8), method="Nelder-Mead",
                      options={"maxiter": 1500, "xatol": 1e-4, "fatol": 1e-7})
         best = max(best, -r.fun)
-    print(f"Hall sample: M/2=TV>= {best:.6f}; hence global F=1-M/2 <= {1-best:.6f} (sampled lower bound from 25 fixed-seed Nelder-Mead restarts over four 3D setting directions)")
+    print(f"Hall sample quadrature estimate: M/2≈{best:.6f}; corresponding F≈{1-best:.6f} (25 fixed-seed Nelder-Mead restarts over four 3D setting directions)")
+    print("Finite optimizer and quadrature result only; no certified bound or all-settings supremum is computed.")
 
     # Naive gauge-invariant spinor (Bargmann) weight: Re Tr[Pa Pb Pn] = (1 + a.b + (a+b).n)/4
     for k in [1.0, 4.0]:

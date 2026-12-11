@@ -50,15 +50,18 @@ The repository also contains [Substrate Evolution](research/substrate-evolution/
 
 ## 2. What is URG?
 
-**URG (UARS Relational Gravity)** is a proposed physical interpretation at Level 1, the conditional effective causal-metric description, investigating the relationship between gravitational phenomena, signal propagation, and effective geometry.
+**URG v1 (UARS Relational Gravity)** is the relational-ontology interpretation of a specified Level-1 massless Jordan-frame Brans–Dicke model. It introduces no independent gravitational equations; the model's own predictions and limitations are summarized in [`FORMALIZATION.md`](FORMALIZATION.md).
 
-Its initial hypothesis is:
+The status of the layers is:
 
-> UARS Level 0 is an atemporal relational substrate. Conditional on an emergent Level 1, URG investigates whether gravitational effects can be represented through field-dependent signal propagation and effective geometry; the L0-to-L1 derivation remains open.
+- L0 is a foundational atemporal-relational hypothesis without a completed mathematical model.
+- A minimal order-plus-volume toy map is specified in [`L0-L1-toy-map.md`](L0-L1-toy-map.md); it is conditional on a manifoldlike continuum limit and does not derive physical causality or clocks.
+- L1 is the effective Lorentzian description, with Brans–Dicke selected as the current dynamics.
+- The L0-to-L1 physical emergence mechanism remains open.
 
-This approach explores whether phenomena conventionally described through spacetime curvature can instead be understood through gravitationally dependent constraints on causal propagation.
+The selected baseline couples matter, clocks, and electromagnetic signals to the Jordan metric, so locally measured light speed is constant. Field-dependent coordinate speeds are metric-coordinate effects in this baseline.
 
-The initial mathematical direction introduces:
+The earlier scalar-speed direction is retained as a restricted legacy optical toy model:
 
 \[
 c_g = c_g(\Phi)
@@ -75,7 +78,7 @@ A preliminary effective metric ansatz is:
 ds^2=-c_g^2(\Phi)dt^2+h_{ij}dx^idx^j
 \]
 
-This expression is a starting point for investigation, not an established replacement for the metric of General Relativity.
+This ansatz keeps a fixed Euclidean spatial metric and yields $\gamma=0$ in the weak-field limit, so it fails the light-deflection benchmark. It is not the URG v1 baseline.
 
 An essential distinction is made between:
 
@@ -88,7 +91,7 @@ In particular, a position-dependent coordinate speed of light already occurs in 
 
 ### Central research question
 
-**Can an effective causal-metric description emerge from an atemporal relational substrate, and can URG reproduce gravitational observations within that effective level?**
+**Can the atemporal L0 structure produce the effective L1 causal and metric data, including matter clocks and the selected gravitational dynamics?**
 
 ---
 
@@ -120,9 +123,9 @@ The fundamental substrate may remain invariant while effective geometric propert
 
 This raises the possibility that gravitational geometry is an effective description rather than a fundamental property of the underlying structure.
 
-### 3.4. Gravity as a Causal Propagation Constraint
+### 3.4. Gravity and Causal Propagation
 
-Rather than assuming spacetime curvature as the starting point, URG investigates whether gravitational phenomena can be described through modifications of causal propagation conditions.
+The earlier URG motivation considered gravitational phenomena through modified causal propagation. URG v1 uses Brans–Dicke metric-scalar dynamics; its local matter and light signals follow the same Jordan metric. Any model with varying locally measured propagation speed would require separate equations and empirical tests.
 
 The central challenge is to determine whether this approach can reproduce the complete observable phenomenology of General Relativity.
 
@@ -166,19 +169,19 @@ The project explicitly recognizes several unresolved theoretical and experimenta
 
 1. **Metric reconstruction:** Can the effective metric of General Relativity be reconstructed from relational propagation conditions?
 
-2. **PPN compatibility:** Can the framework reproduce the experimentally established Parameterized Post-Newtonian parameters, particularly \(\gamma \approx 1\)?
+2. **PPN calibration:** The selected massless Brans–Dicke model has $\gamma=(\omega_{\rm BD}+1)/(\omega_{\rm BD}+2)$ and $\beta=1$. Its large free coupling must be calibrated to solar-system bounds; UARS does not derive that value.
 
 3. **Equivalence principle:** Can gravitational effects remain universal across different materials and physical systems?
 
 4. **Local Lorentz invariance:** Can a gravitationally dependent propagation limit be reconciled with existing tests of local Lorentz invariance?
 
-5. **Gravitational waves:** Can the framework explain the observed agreement between electromagnetic and gravitational-wave propagation speeds?
+5. **Scalar waves:** The selected model's scalar mode is luminal in vacuum. Source-dependent scalar polarization/radiation amplitudes and their observational limits remain to be calculated.
 
 6. **Strong-field gravity:** Can the model reproduce black-hole physics, photon trajectories, and gravitational lensing?
 
-7. **Experimental distinction:** Does URG predict measurable deviations from General Relativity?
+7. **Experimental distinction:** A quantified scalar-sector observable or another model-specific difference from GR remains to be calculated; no novel UARS-derived deviation is established.
 
-An important preliminary finding is that the simplest URG metric ansatz, combining a variable temporal component with a fixed Euclidean spatial metric, does not reproduce the observed PPN parameter \(\gamma \approx 1\).
+An important preliminary finding is that the legacy lapse-only metric ansatz, combining a variable temporal component with a fixed Euclidean spatial metric, does not reproduce the observed PPN parameter $\gamma\approx1$.
 
 Consequently, this initial formulation is insufficient.
 

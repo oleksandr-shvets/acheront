@@ -1,6 +1,6 @@
 # ARC-03: A Gram-positivity test — where the ARC-01/02 families sit relative to the quantum set
  
-**Status:** v0.2, reproducible with [`arc_03_positivity_test.py`](arc_03_positivity_test.py) using the pinned [`requirements.txt`](requirements.txt). Run `/tmp/arc-venv/bin/python ARC/arc_03_positivity_test.py` after the setup command in ARC-01. The code prints software versions, quadrature settings, sampled coefficients, and a resolution-convergence check. Follows [ARC-01](ARC-01-Gibbs-consistency_correlations.md) and [ARC-02](ARC-02-L0-Weight.md).
+**Status:** v0.3, reproducible with [`arc_03_positivity_test.py`](arc_03_positivity_test.py) using the pinned [`requirements.txt`](requirements.txt). Run `/tmp/arc-venv/bin/python ARC/arc_03_positivity_test.py` after the setup command in ARC-01. The code prints software versions, quadrature settings, sampled coefficients, and a resolution-convergence check. The quadrature estimates have no rigorous error certificate; they are numerical evidence, not certified signs. Follows [ARC-01](ARC-01-Gibbs-consistency_correlations.md) and [ARC-02](ARC-02-L0-Weight.md).
  
 ## 1. Criterion (exact)
  
@@ -18,7 +18,7 @@ This is an exact criterion for this restricted, unbiased, rotation-covariant, pe
 |---|---|---|---|---|---|---|---|
 | c₂ | 0.0000 | −0.0021 | −0.0104 | −0.0519 | −0.1029 | −0.1622 | −0.2799 |
  
-The tabulated $c_2$ is negative for every displayed nonzero $\kappa$, and the sign survives the printed resolution comparison:
+The estimated $c_2$ is negative for every displayed nonzero $\kappa$, and its sign is stable across the printed resolution comparison:
 
 | $\kappa$ | 180×360 | 360×720 | 720×1440 |
 |---:|---:|---:|---:|
@@ -26,7 +26,7 @@ The tabulated $c_2$ is negative for every displayed nonzero $\kappa$, and the si
 | 0.5 | −0.051927 | −0.051927 | −0.051917 |
 | 1.6088 (κ\*) | −0.162244 | −0.162245 | −0.162213 |
 
-The negative estimated $c_2$ at the tuned-CHSH value $\kappa_*=1.6088$ disqualifies that parameter value from the quantum set; the finite-resolution result is stable across the displayed grids. The same holds for the other displayed nonzero values. This finite numerical scan is **not** an analytic proof for every $\kappa>0$; a proof of the global statement remains open. The $\kappa=0$ point is the classical Bell correlator $E=(2/\pi)\arcsin(\cos\theta)$; its exact expansion has nonnegative odd-mode coefficients and vanishing even modes.
+The negative $c_2$ estimate at the tuned-CHSH value $\kappa_*=1.6088$ is strong numerical evidence against quantum admissibility at that parameter; the estimate is stable across the displayed grids. Since no rigorous quadrature error bound is computed, this script alone does not certify the exact sign and therefore does not prove exclusion. The same limitation applies to the other displayed nonzero values. This finite numerical scan is also **not** an analytic proof for every $\kappa>0$; a proof of the global statement remains open. The $\kappa=0$ point is the classical Bell correlator $E=(2/\pi)\arcsin(\cos\theta)$; its exact expansion has nonnegative odd-mode coefficients and vanishing even modes.
  
 Finite-setting witnesses use RNG seed 3 and random sets of 8–20 directions (200 sets per size). The smallest sampled Gram eigenvalues are −0.350 at $\kappa=0.5$ and −1.207 at $\kappa=1.609$. These are witnesses only for the tested sets, not a full positivity proof; interpolation noise makes this check unreliable at very small $\kappa$. Use the Legendre coefficient as the primary diagnostic, with the resolution check.
  
@@ -40,7 +40,7 @@ The script also scans CHSH values for pure Legendre modes $\ell=1,\ldots,79$ in 
  
 ## 4. Corrections to earlier notes
  
-- **ARC-01 §3/§5:** reaching $2\sqrt2$ at the tuned $\kappa_*$ in a restricted CHSH family does not imply that the full correlator is quantum-admissible: the sampled $c_2$ there is negative. At $\kappa=0.5$, the restricted CHSH value is about 2.272 while the sampled $c_2<0$. The current numerical test establishes non-admissibility at the tested values, not analytically for every $\kappa>0$. CHSH alone can miss this failure.
+- **ARC-01 §3/§5:** reaching $2\sqrt2$ at the tuned $\kappa_*$ in a restricted CHSH family does not establish quantum admissibility of the full correlator: the quadrature estimate of $c_2$ is negative. At $\kappa=0.5$, the restricted CHSH value is about 2.272 while the sampled $c_2<0$. The current test gives numerical evidence at sampled values, with no certified quadrature error or analytic proof for every $\kappa>0$. CHSH alone can miss a positivity failure.
 - **ARC-02 §5.2:** "any f(θ) is no-signalling-consistent" remains true. Gram positivity now supplies a restriction (c_l ≥ 0) but not uniqueness.
  
 ## 5. Open criticisms (please attack)

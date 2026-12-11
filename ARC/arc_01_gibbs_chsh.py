@@ -114,7 +114,8 @@ if __name__ == "__main__":
     rhos = [rho_grid(settings[a], settings[b], ks) for a, b in pairs]
     tv_pair = max(tv(rhos[i], rhos[j]) for i in range(4) for j in range(i))
     tv_uniform = [tv(r, np.ones_like(r)) for r in rhos]
-    print(f"four CHSH-pair TV maximum={tv_pair:.6f}; Hall M/2 >= {tv_pair:.6f}; global F <= {1-tv_pair:.6f}")
+    print(f"four CHSH-pair TV quadrature estimate={tv_pair:.6f}; sampled Hall M/2 estimate≈{tv_pair:.6f}; sampled F estimate≈{1-tv_pair:.6f}")
+    print("These are uncertified finite-setting/quadrature estimates, not rigorous bounds or an all-settings cost.")
     print(f"TV from uniform over four CHSH pairs: min={min(tv_uniform):.6f}, max={max(tv_uniform):.6f}")
     print("No-signalling grid check at kappa*: max marginal deviations from 1/2 =", end=" ")
     ps = [marginal_plus(settings[a], settings[b], ks, side)

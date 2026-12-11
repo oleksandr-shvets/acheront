@@ -54,7 +54,8 @@ def min_eig_witness(kappa, rng, sizes=(8, 12, 20), tries=200):
 if __name__ == "__main__":
     np.set_printoptions(precision=4, suppress=True)
     print(f"numpy={np.__version__}, scipy={scipy.__version__}; sphere grid={NA}x{NP}; Legendre quadrature=64 nodes")
-    print("ARC-01 c2 (negative exact coefficient excludes quantum realizability; values are quadrature estimates):")
+    print("ARC-01 c2 estimates (quantum admissibility requires exact c2 >= 0; these quadrature signs are uncertified):")
+    print("No rigorous quadrature error bound is computed; treat these as finite numerical evidence only.")
     ks = [0, 0.02, 0.05, 0.1, 0.25, 0.5, 1.0, 1.6088, 3.0]
     for k in ks:
         c = legendre_coeffs(k, 2)

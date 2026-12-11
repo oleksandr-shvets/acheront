@@ -7,6 +7,8 @@
 **Version:** 0.1.0  
 **Date:** December 2026
 
+**Version note:** This note documents the earlier lapse-only, fixed-spatial-metric toy model. URG v1 has since been specified as a relational interpretation of the massless Jordan-frame Brans–Dicke L1 baseline; it introduces no independent gravity equations. The lapse-only model remains excluded by the light-deflection test and is not the URG v1 baseline. See [`relational-gravity/readme.md`](readme.md) and [`FORMALIZATION.md`](../FORMALIZATION.md).
+
 ---
 
 ## 1. Research Objective
@@ -17,12 +19,7 @@ The working hypothesis is:
 
 > UARS Level 0 is an atemporal relational substrate. Conditional on an emergent Level 1, URG investigates whether gravitational effects can be represented through field-dependent signal propagation and effective geometry. The L0-to-L1 derivation remains open.
 
-Two possible outcomes are considered:
-
-1. URG is mathematically equivalent to GR but provides a different physical interpretation.
-2. URG predicts measurable deviations from GR and therefore represents a genuinely different physical theory.
-
-The research must establish which possibility is mathematically viable.
+The current model decision is that URG v1 supplies an ontological interpretation of Brans–Dicke dynamics at L1. Differences from GR are conditional Brans–Dicke effects; no novel deviation is derived from UARS. A future model with distinct dynamics would require a separately specified version and its own observational tests.
 
 ---
 
@@ -91,7 +88,7 @@ The experiment measured the frequency shift of radio signals travelling between 
 Result:
 
 \[
-\gamma-1=(2.1\pm2.3)\times10^{-5}
+\gamma-1=(2.1\pm2.3)\times10^{-5}\quad(1\sigma)
 \]
 
 Here, \(\gamma\) is the Parameterized Post-Newtonian (PPN) parameter.
@@ -102,7 +99,7 @@ General Relativity predicts:
 \gamma=1
 \]
 
-**Source:** [Nature — A measurement of the solar gravitational deflection of radio waves using the Cassini spacecraft](https://www.nature.com/articles/nature01997)
+**Source:** [Bertotti, Iess & Tortora, “A test of general relativity using radio links with the Cassini spacecraft,” Nature (2003)](https://www.nature.com/articles/nature01997). The paper reports the quoted central value and $1\sigma$ uncertainty; later summaries often quote the uncertainty scale $|\gamma-1|\lesssim2.3\times10^{-5}$, which is not a 95% interval.
 
 **Implication for URG:**
 
@@ -504,7 +501,7 @@ A gravitationally dependent coordinate speed of light already appears naturally 
 
 Therefore, it cannot independently establish URG as a new physical theory.
 
-### Conclusion 2 — The Simplest URG Metric Is Experimentally Excluded
+### Conclusion 2 — The Legacy Lapse-Only Toy Metric Is Experimentally Excluded
 
 A fixed Euclidean spatial metric combined with a variable temporal component gives:
 
@@ -546,7 +543,7 @@ The third approach investigates whether effective spatial geometry can emerge at
 
 URG has not yet demonstrated a measurable deviation from GR.
 
-Its initial scalar propagation-speed model does not reproduce existing observations.
+The legacy scalar propagation-speed model with fixed Euclidean spatial geometry does not reproduce existing observations. The selected Brans–Dicke baseline is assessed separately in the current formalization.
 
 The next step is to determine whether a more general relational propagation model can reproduce the PPN parameters and, subsequently, whether it predicts experimentally distinguishable effects.
 

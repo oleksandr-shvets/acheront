@@ -84,9 +84,12 @@ UARS distinguishes two levels and one concrete physical research direction:
 | **L1 — Effective causal-metric description** | An emergent event set $\mathcal E$, causal order $\prec$, signal conditions $\Phi$, clock observables, and, where reconstructible, an effective metric $g_{\mathrm{eff}}$. | Conditional interface; not derived from L0. |
 | **URG — UARS Relational Gravity** | A proposed L1 physical interpretation with a concrete massless Jordan-frame Brans–Dicke scalar–tensor baseline and universal metric coupling. | Research hypothesis; its PPN parameter $\gamma=(\omega_{\mathrm{BD}}+1)/(\omega_{\mathrm{BD}}+2)$ is constrained by Cassini, and the L0-to-L1 emergence remains open. The earlier fixed-spatial-metric ansatz is a restricted toy model that fails the light-deflection test. |
 
-URG is therefore not a claim that spacetime is the L0 substrate or that the effective L1 geometry is fundamentally static. Its specific physical content must come from a defined L1 dynamics and testable predictions.
+**URG v1 is the relational-ontology interpretation of the selected Brans–Dicke L1 model.** It is not a distinct set of gravity equations and introduces no independently derived physical propagation law. The selected Jordan-frame model has constant locally measured light speed; field-dependent coordinate speeds are metric-coordinate effects. Any future URG version with new dynamics must specify its own action/equations, matter coupling, and observable departures.
+
+The minimal order-plus-volume example in [L0-L1-toy-map.md](L0-L1-toy-map.md) makes the interface explicit and includes a worked $\mathbb Z^4$-to-Minkowski map. That example encodes the target cone and dimension, so it checks the map but does not derive physical causality, a clock mechanism, or Brans–Dicke dynamics from L0.
+
 The model equations and their weak-field checks are documented in [FORMALIZATION.md](FORMALIZATION.md) and [derivations.md](derivations.md).
-In that baseline, $\omega_{\mathrm{BD}}$ remains a free input; observational bounds constrain it but UARS does not derive its value. The listed Brans–Dicke results are model outputs, not new results claimed for GR or UARS.
+In that baseline, $\omega_{\mathrm{BD}}$ remains a free input; observational bounds constrain it but UARS does not derive its value. The listed Brans–Dicke results are known model outputs, not new results claimed for GR or UARS.
 
 ## Separate speculative direction: Substrate Evolution
 

@@ -14,13 +14,13 @@ Domain: Theoretical Physics / Relational Gravity / General Relativity
 
 UARS Relational Gravity (URG) is a proposed physical interpretation at Level 1 of the UARS programme. Level 0 is the atemporal relational substrate; Level 1 is a conditional effective causal-metric description. URG investigates whether gravitational effects at Level 1 can be represented through field dynamics and effective geometry. Its selected baseline is a metric scalar–tensor model; a physically varying local signal speed is not assumed.
 
-URG does not assume that spacetime is the Level-0 substrate or that the effective Level-1 geometry is static. Its Brans–Dicke baseline tests whether the relational interpretation can reproduce established gravitational observations while making a measurable distinction from GR; the effective metric may be curved.
+URG does not assume that spacetime is the Level-0 substrate or that the effective Level-1 geometry is static. URG v1 is the relational-ontology interpretation of its selected Brans–Dicke baseline. Observable differences from GR in v1 are Brans–Dicke model effects, not new effects derived from UARS; the L0-to-L1 map remains open.
 
 The central hypothesis is:
 
 > At Level 1, gravitational fields may be represented by coupled matter and metric/scalar dynamics that determine effective causal propagation and geometry. This representation is conditional on the emergence of Level 1 from the atemporal Level-0 substrate, a derivation that remains open.
 
-URG tests whether its specified Brans–Dicke baseline can recover established GR predictions within observational bounds and offer a measurable difference from GR.
+URG v1 tests whether the specified Brans–Dicke baseline recovers established GR predictions within observational bounds. It has no independent URG field equations.
 
 This is a research hypothesis, not an established physical theory.
 
@@ -92,7 +92,7 @@ Variation gives
 
 $$G_{\mu\nu}=\frac{8\pi}{\phi}T_{\mu\nu}+\frac{\omega_{\mathrm{BD}}}{\phi^2}\left(\nabla_\mu\phi\nabla_\nu\phi-\frac12 g_{\mu\nu}(\nabla\phi)^2\right)+\frac{1}{\phi}\left(\nabla_\mu\nabla_\nu\phi-g_{\mu\nu}\Box\phi\right),\qquad \Box\phi=\frac{8\pi T}{2\omega_{\mathrm{BD}}+3}.$$
 
-Here $T_{\mu\nu}$ is the matter stress tensor and $T=g^{\mu\nu}T_{\mu\nu}$. Test bodies follow Jordan-metric geodesics; the scalar field is sourced by the trace $T$. The corresponding PPN parameters are $\gamma=(\omega_{\mathrm{BD}}+1)/(\omega_{\mathrm{BD}}+2)$ and $\beta=1$. The Cassini bound commonly summarized as $|\gamma-1|<2.1\times10^{-5}$ requires $\omega_{\mathrm{BD}}\gtrsim4\times10^4$ in this massless constant-coupling model. Weak-field redshift and orbits follow from its metric solution and universal matter coupling. Its massless tensor and scalar modes propagate on the metric null cone in vacuum, while scalar polarization/radiation remains a possible difference from GR. Detailed assumptions and calculations are collected in [`FORMALIZATION.md`](../FORMALIZATION.md) and [`derivations.md`](../derivations.md).
+Here $T_{\mu\nu}$ is the matter stress tensor and $T=g^{\mu\nu}T_{\mu\nu}$. Test bodies follow Jordan-metric geodesics; the scalar field is sourced by the trace $T$. The corresponding PPN parameters are $\gamma=(\omega_{\mathrm{BD}}+1)/(\omega_{\mathrm{BD}}+2)$ and $\beta=1$. Cassini reported $\gamma-1=(2.1\pm2.3)\times10^{-5}$ at $1\sigma$; using the commonly quoted $|\gamma-1|\lesssim2.3\times10^{-5}$ scale gives $\omega_{\mathrm{BD}}\gtrsim4.35\times10^4$ for massless constant-coupling BD. This is an approximate uncertainty-scale limit, not a 95% interval. The Shapiro-delay formula and weak-field scalar profile are calculated in [`derivations.md`](../derivations.md). The scalar-profile bound is not a gravitational-wave strain prediction; source-dependent scalar radiation remains uncomputed.
 
 This is a chosen and constrained L1 model, not a derivation from UARS Level 0. It does not implement a varying locally measured speed of light. The earlier lapse-only ansatz
 
@@ -109,12 +109,13 @@ URG compares its specified L1 model with GR; the categories below keep establish
 | Quantity | GR reference / test | Status in the selected Brans–Dicke baseline |
 |---|---|---|
 | Light deflection and lensing | Weak-field PPN deflection | The equations predict $\gamma_{\mathrm{PPN}}=(\omega_{\mathrm{BD}}+1)/(\omega_{\mathrm{BD}}+2)$; observational agreement requires the Cassini-compatible range. |
-| Shapiro time delay | Positive weak-field delay | A benchmark target; the BD-specific travel-time calculation has not yet been done. |
+| Shapiro time delay | Positive weak-field delay | The one-way weak-field logarithmic delay is derived in `derivations.md`; a fit to Cassini's two-way data and solar-plasma nuisance model remains future work. |
 | Redshift | Ratio of static clock lapse factors | Derived for the model in the weak field; a strong-field source solution is still needed. |
 | Orbits | Newtonian limit and post-Newtonian periapsis advance | Test-body geodesics and the PPN periapsis expression follow from the Jordan metric; strong-field binary dynamics is not covered. |
 | Gravitational waves | Luminal tensor-wave speed | Tensor and scalar characteristics are luminal in vacuum for the massless model; extra scalar radiation is allowed, but its source-dependent amplitude is not calculated here. |
+| Scalar sector | Scalar field and polarization/radiation | The static weak-field profile is bounded by $|\delta\phi|/\phi_0\lesssim4.9\times10^{-11}$ at the solar photosphere using the conventional Cassini-scale coupling limit; this is not a detector strain or a binary waveform prediction. |
 
-The coupling $\omega_{\mathrm{BD}}$ is a free model input. Cassini supplies a lower bound of roughly $4\times10^4$ for massless constant-coupling BD; choosing a value in that range is observational calibration, not a value derived from UARS. The PPN formulas and redshift/orbit results are known consequences of Brans–Dicke theory, not novel results of URG. The earlier lapse-only $c_g$ toy model does not reproduce the GR benchmarks and remains a restricted ansatz.
+The coupling $\omega_{\mathrm{BD}}$ is a free model input. The commonly quoted Cassini uncertainty-scale value $|\gamma-1|\lesssim2.3\times10^{-5}$ gives $\omega_{\mathrm{BD}}\gtrsim4.35\times10^4$ for massless constant-coupling BD; this approximate limit is not a 95% interval. Choosing a value in that range is observational calibration, not a value derived from UARS. The PPN formulas, Shapiro delay, redshift, orbit, and scalar profile are known consequences of Brans–Dicke theory, not novel results of URG. The earlier lapse-only $c_g$ toy model does not reproduce the GR benchmarks and remains a restricted ansatz.
 
 ---
 

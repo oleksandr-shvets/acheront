@@ -30,9 +30,9 @@ The numerical notes test toy models, not the ARC ontology itself. In the determi
 
 | Note | Result | Status / limit |
 |---|---|---|
-| [ARC-01](ARC-01-Gibbs-consistency_correlations.md) | A tuned Gibbs weight reaches $2\sqrt2$ in one symmetric CHSH family but misses the singlet angular law and fails the Gram-positivity test at the sampled nonzero couplings. | Hall's all-setting cost $M$ is uncomputed. On four CHSH setting pairs, quadrature estimates $M/2\ge0.328624$, hence $F\le0.671376$; this is only a restricted numerical estimate. |
-| [ARC-02](ARC-02-L0-Weight.md) | An inverse-designed lune weight yields the exact singlet law $C=-\cos\theta$, unbiased marginals, and a quantum-admissible cosine kernel. | The law is fitted by construction. A finite search over 3D setting directions estimates $M/2\ge0.141744$ and $F\le0.858256$; no continuum-certified global cost is claimed. |
-| [ARC-03](ARC-03-Gram-positivity_test.md) | The exact cosine kernel is PSD; ARC-01 has negative $c_2$ in the displayed numerical scan. | This disqualifies those tested Gibbs parameters, not every $\kappa>0$ analytically. Positivity is not derived from UARS. |
+| [ARC-01](ARC-01-Gibbs-consistency_correlations.md) | A tuned Gibbs weight reaches $2\sqrt2$ in one symmetric CHSH family but misses the singlet angular law. ARC-03 finds negative quadrature estimates of $c_2$ at sampled nonzero couplings; signs are not rigorously certified. | Hall's all-setting cost $M$ is uncomputed. On four CHSH setting pairs, the sampled quadrature estimate is $M/2\approx0.328624$ ($F\approx0.671376$); neither value is a certified bound or all-settings result. |
+| [ARC-02](ARC-02-L0-Weight.md) | An inverse-designed lune weight yields the exact singlet law $C=-\cos\theta$, unbiased marginals, and a quantum-admissible cosine kernel. | The law is fitted by construction. A finite search over 3D setting directions gives the sampled quadrature estimate $M/2\approx0.141744$ ($F\approx0.858256$); this is not a certified continuum bound or global cost. |
+| [ARC-03](ARC-03-Gram-positivity_test.md) | The exact cosine kernel is PSD; ARC-01 has negative estimated $c_2$ in the displayed finite numerical scan. | Estimates are stable across the reported grids but lack certified error bounds, so exact exclusion is not claimed. Positivity is not derived from UARS. |
 
 Hall's convention is $M=\sup\int|\rho_{ab}-\rho_{a'b'}|d\lambda$ and $F=1-M/2$. Pairwise TV from a uniform reference distribution is a different cost measure; the notes keep them separate. Reproduction instructions and pinned NumPy/SciPy versions are in [ARC/requirements.txt](requirements.txt) and in the computational notes.
 
@@ -157,7 +157,7 @@ The research framework proposes three conceptual layers.
 | L0 — UARS | Atemporal relational substrate; no primitive physical spacetime | Foundational hypothesis |
 | L1 — effective description | Emergent physical events and observables; quantum and causal-metric structures require separate derivations | Conditional interface |
 | ARC | Proposed relational interpretation of quantum correlations at the effective level | Not derived from L0; its toy models use measurement-dependent distributions |
-| URG | Proposed gravitational interpretation at the effective causal-metric level | Not derived from L0; dynamics remain open |
+| URG v1 | Relational-ontology interpretation of the selected Brans–Dicke L1 model | No independent URG dynamics; L0-to-L1 emergence remains open |
 
 The proposed relationship is:
 

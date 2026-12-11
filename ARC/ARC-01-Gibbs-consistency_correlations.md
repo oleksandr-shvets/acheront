@@ -60,7 +60,7 @@ With the pinned quadrature and 25 bisection iterations, it reports $\kappa_*=1.6
  
 At this displayed table's 15-degree points RMS deviation is approximately 0.290; the script's full 1-degree scan gives RMS $0.280106$ and maximum absolute deviation $0.463069$ at $125^\circ$. Agreement near $45^\circ$ is partly by construction through tuning the symmetric CHSH value.
  
-**Measurement-dependence cost at κ\*.** On the four displayed CHSH setting pairs, the script gives $\max\mathrm{TV}(\rho_{ab},\rho_0)=0.192379$, $\min\mathrm{TV}(\rho_{ab},\rho_0)=0.180058$, and maximum pairwise $\mathrm{TV}(\rho_{ab},\rho_{a'b'})=0.328624$. Only the last number is the Hall-style pairwise comparison, and only over this finite set; it implies $M/2\ge0.328624$ and $F\le0.671376$, not an exact global cost. The Gibbs model's all-settings $M$ remains uncomputed. Hall's definition and comparison values are in [Hall 2010](https://arxiv.org/abs/1007.5518).
+**Measurement-dependence cost at κ\*.** On the four displayed CHSH setting pairs, the script estimates $\max\mathrm{TV}(\rho_{ab},\rho_0)=0.192379$, $\min\mathrm{TV}(\rho_{ab},\rho_0)=0.180058$, and maximum pairwise $\mathrm{TV}(\rho_{ab},\rho_{a'b'})\approx0.328624$. Only the last is Hall's pairwise cost, sampled over this finite set. The reported values use numerical quadrature without a certified error bound, so they are finite numerical estimates, not rigorous bounds. The Gibbs model's all-settings $M$ and $F$ remain uncomputed. Hall's definition and comparison values are in [Hall 2010](https://arxiv.org/abs/1007.5518).
  
 ## 4. Corrections to earlier drafts
  
