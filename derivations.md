@@ -102,3 +102,46 @@ $$\frac{\mathrm{d}l}{\mathrm{d}t} \approx c_0 \sqrt{\frac{1 + \frac{2\Phi_{\math
 * **Speed vs. index vs. medium:** $n_{\mathrm{eff}} = c_0 / c_g$ is a parameterization; it does not by itself turn empty space into a material medium or prove full tensorial equivalence with GR.
 * **Weak-field agreement vs. full theory:** matching weak-field deflection, delay, redshift, and Newtonian free fall is a necessary benchmark (`FALS-02`), not a complete proof of GR equivalence in strong fields or full dynamical tensor regimes (`LIM-03.1`, `FALS-04`).
 * **Causality vs. arrival time:** path-dependent travel time differences do not reverse causal order ($e_1 \prec e_2$) along causally connected events.
+
+## 4. Concrete L1 Baseline: Massless Jordan-Frame Brans–Dicke
+
+This section evaluates the specific model declared by `MODEL-04.1` in `FORMALIZATION.md`. It is a standard scalar–tensor model chosen to make the L1 gravitational dynamics explicit. It is not derived from UARS Level 0 and does not implement a varying locally measured speed of light.
+
+### 4.1. Action and Field Equations (`MODEL-04.1`, `EQ-04.1`)
+
+Take signature $(-,+,+,+)$, set $c=1$ in the action, use a positive scalar $\phi$, constant $\omega_{\mathrm{BD}}>-3/2$, and set the scalar potential to zero. Assume asymptotic flatness with $\phi\to\phi_0>0$; the action is written up to the boundary term appropriate to the chosen variational boundary conditions:
+$$S=\frac{1}{16\pi}\int \mathrm{d}^4x\sqrt{-g}\left(\phi R-\frac{\omega_{\mathrm{BD}}}{\phi}\nabla_\mu\phi\nabla^\mu\phi\right)+S_{\mathrm m}[g_{\mu\nu},\psi].$$
+Matter is universally and minimally coupled to the Jordan metric $g_{\mu\nu}$. Varying with respect to $g^{\mu\nu}$ and $\phi$ gives
+$$G_{\mu\nu}=\frac{8\pi}{\phi}T_{\mu\nu}+\frac{\omega_{\mathrm{BD}}}{\phi^2}\left(\nabla_\mu\phi\nabla_\nu\phi-\frac12 g_{\mu\nu}(\nabla\phi)^2\right)+\frac{1}{\phi}\left(\nabla_\mu\nabla_\nu\phi-g_{\mu\nu}\Box\phi\right),$$
+$$\Box\phi=\frac{8\pi T}{2\omega_{\mathrm{BD}}+3},\qquad \nabla_\mu T^{\mu\nu}=0,$$
+where $T_{\mu\nu}=-(2/\sqrt{-g})\delta S_{\mathrm m}/\delta g^{\mu\nu}$ and $T=g^{\mu\nu}T_{\mu\nu}$. The scalar equation follows by combining the direct scalar variation with the trace of the metric equation. The conservation law follows from diffeomorphism invariance of the matter action and its universal metric coupling.
+
+### 4.2. PPN Parameters and Cassini Constraint (`PRED-04.1`)
+
+For the massless constant-coupling theory in the weak-field regime with asymptotic scalar value $\phi_0$, the standard PPN solution gives
+$$\gamma_{\mathrm{PPN}}=\frac{\omega_{\mathrm{BD}}+1}{\omega_{\mathrm{BD}}+2},\qquad \beta_{\mathrm{PPN}}=1.$$
+Thus $\gamma_{\mathrm{PPN}}-1=-1/(\omega_{\mathrm{BD}}+2)$; it is not an independently adjustable value once $\omega_{\mathrm{BD}}$ is chosen. In units $c=1$, the Newton constant measured in a Cavendish experiment is $G_N=\phi_0^{-1}(2\omega_{\mathrm{BD}}+4)/(2\omega_{\mathrm{BD}}+3)$. Using the commonly quoted Cassini bound $|\gamma-1|<2.1\times10^{-5}$ gives $\omega_{\mathrm{BD}}\gtrsim4.7\times10^4$ (often summarized as $\omega_{\mathrm{BD}}>4\times10^4$). The bound is conditional on the massless constant-$\omega$ BD model; adding a scalar mass or screening changes the inference. See [Scholarpedia's Jordan–Brans–Dicke review](https://www.scholarpedia.org/article/Jordan-Brans-Dicke_Theory) and Clifford Will's [review of tests of GR](https://link.springer.com/article/10.12942/lrr-2014-4) for the PPN result, and [this review](https://arxiv.org/abs/1710.03156) for the Cassini-to-$\omega_{\mathrm{BD}}$ constraint.
+
+In the weak-field isotropic metric, using the locally measured Newton constant $G_N$ and Newtonian potential $U=G_NM/r>0$,
+$$g_{00}=-(1-2U/c^2)+O(c^{-4}),\qquad g_{ij}=(1+2\gamma_{\mathrm{PPN}}U/c^2)\delta_{ij}+O(c^{-4}).$$
+Compared with the earlier sign convention $\Phi_N=-U$, this is the same weak-field form as `BENCH-03.3`. The PPN spatial-curvature parameter is therefore a prediction of the BD dynamics.
+
+### 4.3. Gravitational Redshift (`PRED-04.2`)
+
+In a stationary metric, a photon has conserved Killing energy $E=-p_t$. A static observer has four-velocity $u^t=1/\sqrt{-g_{00}}$ (with $x^0=ct$), so its locally measured photon frequency is proportional to $E/\sqrt{-g_{00}}$. Therefore
+$$\frac{\nu_r}{\nu_e}=\sqrt{\frac{[-g_{00}(e)]}{[-g_{00}(r)]}}.$$
+For a weak, static source with $\Phi_N=-G_NM/r$, the BD field equations give $g_{00}=-(1+2\Phi_N/c^2)+O(c^{-4})$ in the standard weak-field gauge. This becomes $\nu_r/\nu_e\simeq1+[\Phi_N(e)-\Phi_N(r)]/c^2$. Universal Jordan-frame matter coupling makes this metric the one measured by clocks and photons. A strong-field redshift requires solving the source and boundary-value problem, rather than extrapolating this weak-field expression.
+
+### 4.4. Test-Body Orbits (`PRED-04.2`)
+
+For a structureless test body, the matter action is $S_{\mathrm{pp}}=-mc\int\mathrm{d}s$ (restoring $c$), whose stationary paths are timelike geodesics of the Jordan metric. In the Newtonian limit this gives $\ddot{\mathbf{x}}=-\nabla\Phi_N$. At first post-Newtonian order, the standard periapsis advance for a weakly self-gravitating test body is
+$$\Delta\varpi=\frac{2+2\gamma_{\mathrm{PPN}}-\beta_{\mathrm{PPN}}}{3}\frac{6\pi G_NM}{a(1-e^2)c^2}=\frac{1+2\gamma_{\mathrm{PPN}}}{3}\frac{6\pi G_NM}{a(1-e^2)c^2},$$
+where $a$ and $e$ are the orbit's semi-major axis and eccentricity. The second equality uses $\beta_{\mathrm{PPN}}=1$. This is the GR value in the $\omega_{\mathrm{BD}}\to\infty$ limit, with a small finite-$\omega_{\mathrm{BD}}$ correction. Compact bodies can acquire scalar sensitivities, so this test-body PPN formula does not cover strong-field binary dynamics.
+
+### 4.5. Gravitational-Wave Characteristics (`PRED-04.3`)
+
+Linearizing the massless field equations about a regular vacuum background yields two tensor polarizations and one scalar radiative degree of freedom. The principal (highest-derivative) parts of the tensor and scalar wave equations have the Jordan-metric null cone as their characteristic cone, so their geometric-optics propagation speed is the local metric light speed $c$. The model can still differ from GR in polarization content and source generation, including scalar radiation. The multimessenger GW170817/GRB 170817A constraint on tensor-wave speed is consistent with this luminal prediction; it is not a bound on every possible scalar amplitude or emission channel. See the [Brans–Dicke wave-sector review](https://link.springer.com/article/10.1140/epjc/s10052-021-09123-7) and the [LIGO/Virgo multimessenger result](https://arxiv.org/abs/1710.05834).
+
+### 4.6. What This Baseline Establishes—and Does Not (`LIM-04.3`)
+
+The model supplies one set of equations tying matter, the effective metric, and the scalar field together. Its distinguishing weak-field parameter is $\gamma_{\mathrm{PPN}}<1$ at finite $\omega_{\mathrm{BD}}$, constrained to be very close to one; its additional scalar radiation is another possible discriminator. It reproduces weak-field GR only within observational precision at large $\omega_{\mathrm{BD}}$. It leaves open the UARS Level-0-to-Level-1 emergence map and must not be described as a derivation of spacetime or of a varying physical local $c$.

@@ -82,9 +82,10 @@ UARS distinguishes two levels and one concrete physical research direction:
 |---|---|---|
 | **L0 — UARS ontology** | The atemporal relational substrate $\mathcal U=(\mathcal C,\mathcal R,\mathcal T,\mathcal I)$. It assumes no physical time, spacetime, causal order, or metric. Transformations in $\mathcal T$ are formal relations, not physical evolution. | Foundational hypothesis; mathematical structure remains to be specified. |
 | **L1 — Effective causal-metric description** | An emergent event set $\mathcal E$, causal order $\prec$, signal conditions $\Phi$, clock observables, and, where reconstructible, an effective metric $g_{\mathrm{eff}}$. | Conditional interface; not derived from L0. |
-| **URG — UARS Relational Gravity** | A proposed physical interpretation/model at L1 in which gravitational phenomena are described through field-dependent signal propagation and effective geometry. | Research hypothesis; its simplest fixed-spatial-metric ansatz fails the weak-field PPN $\gamma$ test, while a more general dynamics has not yet been specified. |
+| **URG — UARS Relational Gravity** | A proposed L1 physical interpretation with a concrete massless Jordan-frame Brans–Dicke scalar–tensor baseline and universal metric coupling. | Research hypothesis; its PPN parameter $\gamma=(\omega_{\mathrm{BD}}+1)/(\omega_{\mathrm{BD}}+2)$ is constrained by Cassini, and the L0-to-L1 emergence remains open. The earlier fixed-spatial-metric ansatz is a restricted toy model that fails the light-deflection test. |
 
 URG is therefore not a claim that spacetime is the L0 substrate or that the effective L1 geometry is fundamentally static. Its specific physical content must come from a defined L1 dynamics and testable predictions.
+The model equations and their weak-field checks are documented in [FORMALIZATION.md](FORMALIZATION.md) and [derivations.md](derivations.md).
 
 # 3. Axiomatic Foundations
 

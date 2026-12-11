@@ -12,15 +12,15 @@ Domain: Theoretical Physics / Relational Gravity / General Relativity
 
 ## 1. Abstract
 
-UARS Relational Gravity (URG) is a proposed physical interpretation at Level 1 of the UARS programme. Level 0 is the atemporal relational substrate; Level 1 is a conditional effective causal-metric description. URG investigates whether gravitational effects at Level 1 can be represented through field-dependent signal-propagation conditions and an effective geometry.
+UARS Relational Gravity (URG) is a proposed physical interpretation at Level 1 of the UARS programme. Level 0 is the atemporal relational substrate; Level 1 is a conditional effective causal-metric description. URG investigates whether gravitational effects at Level 1 can be represented through field dynamics and effective geometry. Its selected baseline is a metric scalar–tensor model; a physically varying local signal speed is not assumed.
 
-URG does not assume that spacetime is the Level-0 substrate or that the effective Level-1 geometry is static. It investigates whether a propagation-based interpretation can reproduce GR's predictions, while remaining explicit that an effective metric may still be curved.
+URG does not assume that spacetime is the Level-0 substrate or that the effective Level-1 geometry is static. Its Brans–Dicke baseline tests whether the relational interpretation can reproduce established gravitational observations while making a measurable distinction from GR; the effective metric may be curved.
 
 The central hypothesis is:
 
-> At Level 1, gravitational fields may be represented through changes in causal signal-propagation conditions and effective geometry. This representation is conditional on the emergence of Level 1 from the atemporal Level-0 substrate, a derivation that remains open.
+> At Level 1, gravitational fields may be represented by coupled matter and metric/scalar dynamics that determine effective causal propagation and geometry. This representation is conditional on the emergence of Level 1 from the atemporal Level-0 substrate, a derivation that remains open.
 
-URG seeks to investigate whether the mathematical and observational predictions of General Relativity can be recovered from this relational interpretation, and whether it offers a physically meaningful alternative to the geometric description of gravity.
+URG tests whether its specified Brans–Dicke baseline can recover established GR predictions within observational bounds and offer a measurable difference from GR.
 
 This is a research hypothesis, not an established physical theory.
 
@@ -60,22 +60,11 @@ Physical events are connected through causal relationships.
 
 The causal structure is treated as a fundamental component of physical reality rather than merely a mathematical consequence of spacetime geometry.
 
-### 3.3. Gravitationally Dependent Propagation
+### 3.3. Matter Coupling and Propagation
 
-The maximum propagation speed of causal interactions in vacuum is hypothesized to depend on the local gravitational field.
+The concrete L1 baseline selected for URG is massless Jordan-frame Brans–Dicke scalar–tensor gravity with universal metric coupling of matter. In this baseline, matter, clocks, and electromagnetic signals couple to the same effective metric. The locally measured vacuum light speed is therefore the metric light speed; a coordinate propagation speed may vary with coordinates and the metric.
 
-We introduce:
-
-\[
-c_g(x)
-\]
-
-where:
-
-- \(c_g\) is the gravitationally dependent propagation limit;
-- \(x\) represents a spacetime location.
-
-The relationship between \(c_g\) and the gravitational field remains to be derived.
+This choice replaces the earlier ungrounded postulate of a physically varying local propagation limit as the immediate baseline. A distinct model with varying locally measured speed would need additional fields or non-universal couplings and separate observational tests.
 
 ### 3.4. Effective Geometric Description
 
@@ -93,77 +82,23 @@ This distinction is fundamental to the development and experimental evaluation o
 
 ---
 
-## 4. Mathematical Framework
+## 4. Concrete L1 Model: Massless Jordan-Frame Brans–Dicke
 
-### 4.1. Static Spatial Substrate
+The selected baseline makes URG's L1 dynamics concrete while leaving its L0 emergence question open. In units $c=1$ and signature $(-,+,+,+)$, choose a positive scalar $\phi$, constant coupling $\omega_{\mathrm{BD}}>-3/2$, zero scalar potential, and universal coupling of matter to the Jordan metric:
 
-Assume a fixed spatial metric:
+$$S=\frac{1}{16\pi}\int \mathrm{d}^4x\sqrt{-g}\left[\phi R-\frac{\omega_{\mathrm{BD}}}{\phi}\nabla_\mu\phi\nabla^\mu\phi\right]+S_{\mathrm m}[g_{\mu\nu},\psi].$$
 
-\[
-d\ell^2 = h_{ij}dx^i dx^j
-\]
+Variation gives
 
-where \(h_{ij}\) represents the invariant spatial geometry of the proposed substrate.
+$$G_{\mu\nu}=\frac{8\pi}{\phi}T_{\mu\nu}+\frac{\omega_{\mathrm{BD}}}{\phi^2}\left(\nabla_\mu\phi\nabla_\nu\phi-\frac12 g_{\mu\nu}(\nabla\phi)^2\right)+\frac{1}{\phi}\left(\nabla_\mu\nabla_\nu\phi-g_{\mu\nu}\Box\phi\right),\qquad \Box\phi=\frac{8\pi T}{2\omega_{\mathrm{BD}}+3}.$$
 
-### 4.2. Gravitationally Dependent Propagation Speed
+Here $T_{\mu\nu}$ is the matter stress tensor and $T=g^{\mu\nu}T_{\mu\nu}$. Test bodies follow Jordan-metric geodesics; the scalar field is sourced by the trace $T$. The corresponding PPN parameters are $\gamma=(\omega_{\mathrm{BD}}+1)/(\omega_{\mathrm{BD}}+2)$ and $\beta=1$. The Cassini bound commonly summarized as $|\gamma-1|<2.1\times10^{-5}$ requires $\omega_{\mathrm{BD}}\gtrsim4\times10^4$ in this massless constant-coupling model. Weak-field redshift and orbits follow from its metric solution and universal matter coupling. Its massless tensor and scalar modes propagate on the metric null cone in vacuum, while scalar polarization/radiation remains a possible difference from GR. Detailed assumptions and calculations are collected in [`FORMALIZATION.md`](../FORMALIZATION.md) and [`derivations.md`](../derivations.md).
 
-Introduce a propagation function:
+This is a chosen and constrained L1 model, not a derivation from UARS Level 0. It does not implement a varying locally measured speed of light. The earlier lapse-only ansatz
 
-\[
-c_g = c_g(\Phi)
-\]
+$$ds^2=-c_g^2(\Phi)dt^2+h_{ij}dx^i dx^j$$
 
-where \(\Phi\) represents the gravitational potential or, more generally, an appropriate gravitational field variable.
-
-The proposed relationship is:
-
-\[
-\frac{d\ell}{dt}=c_g(\Phi)
-\]
-
-for the limiting propagation of causal signals.
-
-### 4.3. Effective Metric
-
-A preliminary static metric ansatz is:
-
-\[
-\boxed{
-ds^2=-c_g^2(\Phi)dt^2+h_{ij}dx^i dx^j
-}
-\]
-
-This expression describes a static spacetime with a gravitationally dependent lapse function.
-
-It provides a starting point for investigating the relationship between propagation speed and effective spacetime geometry.
-
-**Important:** This metric ansatz does not establish that arbitrary solutions of General Relativity can be reproduced using a fixed spatial metric and a variable propagation speed. That equivalence is an open mathematical question.
-
-### 4.4. Coordinate and Local Propagation Speeds
-
-URG must explicitly distinguish:
-
-- Coordinate propagation speed.
-- Locally measured physical propagation speed.
-- Fundamental causal propagation limit.
-
-In standard General Relativity, the locally measured vacuum speed of light remains \(c\), while coordinate propagation speeds can depend on the metric and coordinate choice.
-
-Therefore, URG investigates two possible interpretations:
-
-**Interpretation A — Coordinate-level variation**
-
-The apparent variation of propagation speed results from the effective metric.
-
-This interpretation may be mathematically equivalent to a particular formulation of GR.
-
-**Interpretation B — Physical variation**
-
-The locally measured maximum causal propagation speed changes in response to gravitational fields.
-
-This represents a genuinely different physical hypothesis and requires investigation of local Lorentz invariance, equivalence-principle constraints, and experimental bounds.
-
-Interpretation B is the principal research direction of URG.
+is retained only as a restricted toy model; its fixed spatial metric gives $\gamma=0$ in the weak-field parameterization and fails the observed light-deflection benchmark. It is not the selected baseline.
 
 ---
 
@@ -175,17 +110,15 @@ The initial research objective is to determine whether the following phenomena c
 
 | General Relativity phenomenon | URG research interpretation |
 |---|---|
-| Gravitational time dilation | Variation in causal propagation conditions |
-| Gravitational redshift | Changes in propagation and energy relationships |
-| Gravitational light deflection | Spatial gradients in effective propagation characteristics |
-| Gravitational lensing | Effective refractive behavior of vacuum |
-| Shapiro time delay | Increased signal propagation time |
-| Orbital dynamics | Relational reconstruction of gravitational motion |
-| Gravitational waves | Dynamic propagation of gravitational disturbances |
+| Gravitational time dilation and redshift | Jordan-metric clock rates in the BD solution |
+| Gravitational light deflection and lensing | Effective metric with $\gamma_{\mathrm{PPN}}=(\omega_{\mathrm{BD}}+1)/(\omega_{\mathrm{BD}}+2)$ |
+| Shapiro time delay | Null propagation in the same weak-field metric |
+| Orbital dynamics | Jordan-metric geodesics and their post-Newtonian corrections |
+| Gravitational waves | Luminal tensor and scalar characteristics, with possible scalar radiation |
 
-These are research targets, not established equivalences.
+These predictions are conditional on the specified massless Brans–Dicke baseline and its parameter range; they are not a derivation from Level 0.
 
-In particular, reproducing light deflection, gravitational redshift, and orbital dynamics simultaneously will require more than simply introducing a scalar variable \(c_g\).
+The lapse-only $c_g$ toy model does not reproduce these effects together; the selected scalar–tensor baseline instead supplies coupled metric and scalar field equations.
 
 ---
 
@@ -234,18 +167,16 @@ The development of URG is divided into several research stages.
 
 ### Stage 1 — Conceptual Formalization
 
-- Define the static spacetime hypothesis.
-- Formalize the concept of gravitationally dependent propagation.
+- Specify the conditional L0-to-L1 interface.
+- Formalize causal propagation and distinguish coordinate speeds from local measurements.
 - Distinguish physical propagation limits from coordinate effects.
 - Define the relationship between causal structure and effective geometry.
 
 ### Stage 2 — Mathematical Reconstruction
 
-- Define a mathematically consistent propagation function.
-- Investigate static metric configurations.
-- Compare the resulting effective metric with Schwarzschild geometry.
-- Determine whether the spatial metric can remain invariant.
-- Investigate the mathematical conditions for recovering GR solutions.
+- Work out solutions of the selected Brans–Dicke field equations.
+- Compare the weak- and strong-field metric with GR solutions.
+- Determine the allowed coupling range from observations.
 
 ### Stage 3 — Physical Consistency
 
@@ -281,14 +212,11 @@ Investigate whether the framework can describe:
 
 The following questions remain unresolved.
 
-1. Can a candidate Level-1 model with a fixed spatial metric reproduce the complete phenomenology of GR?
-2. Can a gravitationally dependent local propagation limit be reconciled with local Lorentz invariance?
-3. Is the proposed propagation function scalar, tensorial, or derived from a deeper relational structure?
-4. Can gravitational time dilation emerge exclusively from propagation constraints?
-5. Can gravitational lensing and orbital dynamics be derived within the same mathematical framework?
-6. How should gravitational waves be interpreted if the fundamental spacetime substrate is static?
-7. Is the effective metric an emergent representation of causal propagation or an independent physical structure?
-8. What experimental observation could distinguish URG from standard GR?
+1. Can the L0-to-L1 emergence interface be derived from UARS?
+2. Does the specified Brans–Dicke baseline remain viable across solar-system, binary-pulsar, and cosmological tests?
+3. What observationally allowed scalar-radiation or polarization signal distinguishes it from GR?
+4. What extensions, if any, can represent field-dependent propagation without violating local constraints?
+5. Is the effective metric an emergent representation of causal propagation or an independent physical structure?
 
 These questions define the research program.
 
@@ -343,10 +271,10 @@ The objective is to develop a rigorous mathematical framework before making clai
 | Term | Definition |
 |---|---|
 | URG | UARS Relational Gravity |
-| Static Spacetime | Fundamentally invariant spacetime substrate |
+| Jordan metric | Effective L1 metric to which matter is universally coupled in the selected baseline |
 | Causal Relation | Physical causal connection between events |
 | Causal Propagation | Realization of causal influence |
-| \(c_g\) | Gravitationally dependent causal propagation limit |
+| \(c_g\) | Coordinate-dependent signal speed parameter where used; not a varying locally measured light speed in the selected baseline |
 | Effective Geometry | Geometric representation of causal relationships |
 | Gravitational Constraint | Modification of causal propagation conditions |
 

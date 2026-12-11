@@ -16,6 +16,7 @@ This document **does not** claim that the hypothesis is already a proven physica
 * `[Consequence/Derivation]` — a statement obtained from definitions and axioms; supporting derivations and checks for selected statements are provided in `derivations.md`.
 * `[Consequence/Known Result]` — a standard result from established mathematical physics, with its assumptions stated.
 * `[Benchmark Criterion]` — an observational target against which a specific model version is to be evaluated.
+* `[Model Specification]` / `[Model Equation]` / `[Model Prediction]` — respectively, a declared model choice, its governing equation, and a result evaluated within that model.
 * `[Model Requirement]` — a minimum item that each concrete version must specify to be assessable.
 * `[Model Limitation]` — an explicit boundary on the applicability of an approximation or analogy.
 * `[Falsifiability Criterion]` — a condition under which a specific version of the model is considered falsified.
@@ -88,15 +89,26 @@ This document **does not** claim that the hypothesis is already a proven physica
   3. **Gravitational redshift / frequency shift:** signals transmitted between causally ordered events $e_{\mathrm{em}} \prec e_{\mathrm{rec}}$ across differing background conditions $\Phi$ reproduce $\Delta \nu / \nu \approx \Delta \Phi_{\mathrm{N}} / c_0^2$ to first order.
   4. **Free-fall / geodesic motion:** slow test-body motion in the weak-field limit reduces to $\ddot{\mathbf{x}} \approx -\nabla \Phi_{\mathrm{N}}$ along timelike/causal paths.
 * **`LIM-03.1` Incomplete Equivalence from the Weak Field `[Model Limitation]`:** Reproducing weak-field effects (such as light bending, signal delay, or redshift) or specific optical analogies does **not** automatically prove mathematical or physical identity with GR in strong fields, around rotating/compact sources, or in full dynamical tensor regimes.
-* **`LIM-03.2` Calibration of $\gamma_{\mathrm{eff}}$ `[Model Limitation]`:** In the current version, $\gamma_{\mathrm{eff}}$ is a free parameter; the GR benchmark in `BENCH-03.3` holds for $\gamma_{\mathrm{eff}}=1$ by assumption. A version that does not derive $\gamma_{\mathrm{eff}}$ from its dynamics (`AX-04.1`) is calibrated to the GR result, not a derivation of it.
+* **`LIM-03.2` Calibration of $\gamma_{\mathrm{eff}}$ `[Model Limitation]`:** In the model-independent weak-field parameterization, $\gamma_{\mathrm{eff}}$ is free and the GR benchmark in `BENCH-03.3` holds for $\gamma_{\mathrm{eff}}=1$ by assumption. The selected BD baseline fixes it dynamically as $\gamma_{\mathrm{PPN}}=(\omega_{\mathrm{BD}}+1)/(\omega_{\mathrm{BD}}+2)$ (`PRED-04.1`); it does not set it to one. A version without such a dynamics law is calibrated to the GR result, not a derivation of it.
 
 ---
 
 ## 4. Stage 4: Dynamics, Completeness Limits, and Falsifiability Criteria
 
 ### 4.1. Dynamics of Causal Structure Updates
-* **`AX-04.1` Influence of Matter and Energy on Causal Conditions `[Axiom/Hypothesis]`:** Energy-momentum distribution and physical interactions modify local signal propagation conditions $\Phi$ and/or the structure of causal relations $(\mathcal{E}, \prec)$, inducing a change in the effective geometry $g_{\mathrm{eff}}$.
+* **`AX-04.1` Influence of Matter and Energy on Causal Conditions `[Axiom/Hypothesis]`:** Energy-momentum distribution and physical interactions modify local signal propagation conditions $\Phi$ and/or the structure of causal relations $(\mathcal{E}, \prec)$, inducing a change in the effective geometry $g_{\mathrm{eff}}$. For the concrete baseline specified below, this hypothesis is implemented by massless Jordan-frame Brans–Dicke (BD) scalar–tensor dynamics; it is not derived from Level 0.
 * **`AX-04.2` Causal Correctness of Evolution `[Axiom/Hypothesis]`:** The update rule for causal structure must preserve its causal correctness within the physical regime of the model.
+
+### 4.1.1. Concrete L1 Baseline: Massless Jordan-Frame Brans–Dicke
+* **`MODEL-04.1` Brans–Dicke Baseline `[Model Specification]`:** Adopt the Jordan-frame metric $g_{\mu\nu}=g_{\mathrm{eff},\mu\nu}$, a positive scalar $\phi$, constant coupling $\omega_{\mathrm{BD}}>-3/2$, zero scalar potential, and universal minimal coupling of all matter fields $\psi$ to this same metric. In units $c=1$ and signature $(-,+,+,+)$, the action is
+  $$S=\frac{1}{16\pi}\int \mathrm{d}^4x\,\sqrt{-g}\left[\phi R-\frac{\omega_{\mathrm{BD}}}{\phi}\nabla_\mu\phi\nabla^\mu\phi\right]+S_{\mathrm{m}}[g_{\mu\nu},\psi].$$
+  This is a concrete, falsifiable L1 model choice, not a derivation of the model from UARS Level 0. Matter follows Jordan-metric geodesics in the test-body limit and obeys $\nabla_\mu T^{\mu\nu}=0$. The scalar is sourced by the trace of the matter stress tensor.
+* **`EQ-04.1` Brans–Dicke Field Equations `[Model Equation]`:** With $T_{\mu\nu}=-(2/\sqrt{-g})\delta S_{\mathrm m}/\delta g^{\mu\nu}$ and $T=g^{\mu\nu}T_{\mu\nu}$,
+  $$G_{\mu\nu}=\frac{8\pi}{\phi}T_{\mu\nu}+\frac{\omega_{\mathrm{BD}}}{\phi^2}\left(\nabla_\mu\phi\nabla_\nu\phi-\frac12g_{\mu\nu}(\nabla\phi)^2\right)+\frac{1}{\phi}\left(\nabla_\mu\nabla_\nu\phi-g_{\mu\nu}\Box\phi\right),\qquad \Box\phi=\frac{8\pi T}{2\omega_{\mathrm{BD}}+3}.$$
+* **`PRED-04.1` Weak-Field PPN Parameters `[Model Prediction]`:** For constant-$\omega_{\mathrm{BD}}$, massless BD with a regular weak-field solution, $\gamma_{\mathrm{PPN}}=(\omega_{\mathrm{BD}}+1)/(\omega_{\mathrm{BD}}+2)$ and $\beta_{\mathrm{PPN}}=1$. With asymptotic scalar value $\phi_0$, the locally measured Newton constant is $G_N=\phi_0^{-1}(2\omega_{\mathrm{BD}}+4)/(2\omega_{\mathrm{BD}}+3)$ in units $c=1$. Thus $\gamma_{\mathrm{PPN}}$ is fixed by the coupling parameter rather than independently set to one. The Cassini constraint requires approximately $\omega_{\mathrm{BD}}>4\times10^4$ under the commonly quoted $|\gamma-1|<2.1\times10^{-5}$ bound. This baseline reproduces GR only to the accuracy allowed by that large-coupling limit; it still predicts a scalar sector.
+* **`PRED-04.2` Redshift and Orbits `[Model Prediction]`:** For static observers in a stationary metric, $\nu_r/\nu_e=\sqrt{[-g_{00}(e)]/[-g_{00}(r)]}$; the weak-field redshift follows from the metric sourced by the BD equations. Test bodies follow timelike geodesics of the Jordan metric. At first post-Newtonian order the periapsis advance is $\Delta\varpi=\frac{2+2\gamma_{\mathrm{PPN}}-\beta_{\mathrm{PPN}}}{3}\frac{6\pi G_N M}{a(1-e^2)c^2}$, with $G_N$ the locally measured Newton constant; strong-field bodies can require scalar sensitivities and are outside this formula's scope.
+* **`PRED-04.3` Wave Sector `[Model Prediction]`:** In the massless, zero-potential model, the tensor modes and the scalar mode have luminal characteristics in vacuum in the geometric-optics limit; matter and electromagnetic signals couple to the same Jordan metric. The theory therefore predicts local gravitational-wave speed $c$ at this level, while allowing an additional scalar polarization and scalar radiation. This baseline does not implement a varying locally measured light speed.
+* **`LIM-04.3` Interpretation Boundary `[Model Limitation]`:** Brans–Dicke supplies a standard metric scalar–tensor dynamics for testing URG at L1. It does not derive causal propagation from an atemporal substrate and does not by itself establish a physical medium or variable local signal speed. The previous fixed-spatial-metric/lapse-only ansatz remains a restricted toy model and is not this baseline.
 
 ### 4.2. Points of Potential Divergence from GR and Simple Models
 * **`LIM-04.1` Scalar Limit of $n_{\mathrm{eff}}$ `[Model Limitation]`:** Models with only scalar speed inhomogeneity can diverge from the full tensor metric of GR in regimes with significant tensor anisotropy, rotation, or complex wave modes.
@@ -119,7 +131,7 @@ This document **does not** claim that the hypothesis is already a proven physica
 
 ## 5. Stage 5: Documentation and Status Registry
 
-Selected derivations and checks—including the $n_{\mathrm{eff}}$ parameterization, propagation-time functional, ray equation, coordinate transformations, and weak-field light deflection—are collected in **`derivations.md`**. The weak-field delay, redshift, and free-fall entries are currently benchmark statements; the supplement does not derive them from a model dynamics law.
+Selected derivations and checks—including the $n_{\mathrm{eff}}$ parameterization, propagation-time functional, ray equation, coordinate transformations, weak-field light deflection, and the Brans–Dicke model predictions—are collected in **`derivations.md`**. The model-independent weak-field delay, redshift, and free-fall entries in `BENCH-03.3` remain benchmark criteria; the supplement now separately derives redshift and test-body motion for the specified Brans–Dicke baseline. A model-specific Shapiro-delay calculation remains future work.
 
 | ID | Statement Title | Status | Dependencies |
 | :--- | :--- | :--- | :--- |
@@ -135,8 +147,11 @@ Selected derivations and checks—including the $n_{\mathrm{eff}}$ parameterizat
 | `PROP-03.1`–`03.3` | Limiting transitions: SR, local equivalence, weak field & ray bending | `[Consequence/Derivation]` | Stages 1–2 |
 | `BENCH-03.3` | Weak-field benchmark criteria (deflection, delay, redshift, free fall) | `[Benchmark Criterion]` | `DEF-02.3`, `PROP-03.3` |
 | `LIM-03.1` | Incomplete equivalence from the weak field | `[Model Limitation]` | `PROP-03.3`, `BENCH-03.3` |
-| `LIM-03.2` | Calibration of $\gamma_{\mathrm{eff}}$ | `[Model Limitation]` | `BENCH-03.3`, `AX-04.1` |
+| `LIM-03.2` | Calibration of model-independent $\gamma_{\mathrm{eff}}$ | `[Model Limitation]` | `BENCH-03.3`, `AX-04.1`, `PRED-04.1` |
 | `AX-04.1`–`04.2` | Update dynamics and causal correctness | `[Axiom/Hypothesis]` | Stages 1–3 |
+| `MODEL-04.1`, `EQ-04.1` | Massless Jordan-frame Brans–Dicke baseline and field equations | `[Model Specification]`, `[Model Equation]` | `AX-00`, `DEF-02.3` |
+| `PRED-04.1`–`04.3` | BD PPN, redshift/orbit, and wave-sector predictions | `[Model Prediction]` | `MODEL-04.1`, `EQ-04.1` |
 | `LIM-04.1`–`04.2` | Scalar limit of $n_{\mathrm{eff}}$, strong fields, and discreteness | `[Model Limitation]` | Stages 2–4 |
+| `LIM-04.3` | Interpretation boundary for BD as an L1 model | `[Model Limitation]` | `MODEL-04.1` |
 | `FALS-01`–`08` | Falsifiability criteria for the hypothesis / specific implementations | `[Falsifiability Criterion]` | Stages 1–4 |
 | `REQ-04.1` | Predictions and observational discriminants for each model version | `[Model Requirement]` | `BENCH-03.3`, `FALS-01`–`08` |
