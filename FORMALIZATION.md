@@ -13,7 +13,7 @@
 This document **does not** claim that the hypothesis is already a proven physical law or a complete replacement for general relativity (GR). All statements are classified by status:
 * `[Definition]` — a mathematical or operational definition of a quantity or object.
 * `[Axiom/Hypothesis]` — an initial assumption of the UARS model.
-* `[Consequence/Derivation]` — a statement obtained from definitions and axioms (detailed derivations are provided in `derivations.md`).
+* `[Consequence/Derivation]` — a statement obtained from definitions and axioms; supporting derivations and checks for selected statements are provided in `derivations.md`.
 * `[Consequence/Known Result]` — a standard result from established mathematical physics, with its assumptions stated.
 * `[Benchmark Criterion]` — an observational target against which a specific model version is to be evaluated.
 * `[Model Requirement]` — a minimum item that each concrete version must specify to be assessable.
@@ -118,7 +118,7 @@ This document **does not** claim that the hypothesis is already a proven physica
 
 ## 5. Stage 5: Documentation and Status Registry
 
-All detailed mathematical derivations, step-by-step checks of the definition $n_{\mathrm{eff}} = c_0 / c_g$, the propagation time functional, coordinate transformations, and limiting cases are collected in the separate document **`derivations.md`**.
+Selected derivations and checks—including the $n_{\mathrm{eff}}$ parameterization, propagation-time functional, ray equation, coordinate transformations, and weak-field light deflection—are collected in **`derivations.md`**. The weak-field delay, redshift, and free-fall entries are currently benchmark statements; the supplement does not derive them from a model dynamics law.
 
 | ID | Statement Title | Status | Dependencies |
 | :--- | :--- | :--- | :--- |
