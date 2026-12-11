@@ -88,6 +88,10 @@ URG is therefore not a claim that spacetime is the L0 substrate or that the effe
 The model equations and their weak-field checks are documented in [FORMALIZATION.md](FORMALIZATION.md) and [derivations.md](derivations.md).
 In that baseline, $\omega_{\mathrm{BD}}$ remains a free input; observational bounds constrain it but UARS does not derive its value. The listed Brans–Dicke results are model outputs, not new results claimed for GR or UARS.
 
+## Separate speculative direction: Substrate Evolution
+
+[Substrate Evolution](research/substrate-evolution/readme.md) is a civilizational-futurist scenario collection, kept separate from UARS/URG physics. Its ideas about achronous computing and Inner/Outer Civilizations are not derived from the theory's axioms or equations and have no mathematical or empirical support established here. They should not be read as physical claims or predictions.
+
 # 3. Axiomatic Foundations
 
 We propose five preliminary axioms.

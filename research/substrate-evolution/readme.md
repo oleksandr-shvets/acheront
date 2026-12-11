@@ -1,22 +1,24 @@
 # Substrate Evolution
 
-**Part of the UARS Theory**
+**Status:** Independent civilizational-futurist scenario; not part of the UARS/URG physical theory.
 
-Evolution of computational substrates, virtual worlds, and civilizations across successive Technical Singularities.
+This document explores speculative scenarios about computational substrates, virtual worlds, and civilizations across hypothetical technological singularities. It is a vision and research prompt, not a physical model or a forecast.
+
+**Epistemic boundary:** The scenarios below are not derived from the UARS axioms, the URG field equations, or empirical results. In particular, no mathematical or physical support is currently provided for achronous computers, Inner Civilizations, or a federation across physical and hypothetical substrates. These ideas must not be cited as predictions or consequences of UARS/URG.
 
 ## Overview
 
-Substrate Evolution explores the technological and civilizational evolution from classical silicon-based computing to achronous computational systems and the emergence of a multi-substrate Universe.
+Substrate Evolution sketches possible technological and civilizational paths from classical computing toward hypothetical achronous computational systems and a multi-substrate universe. These are conjectural scenarios, not established developments.
 
-It describes three major generations of the Substrate:
+It uses three imagined stages to organize the scenario; these are not established technological generations:
 
 - **Substrate 1.0** — Classical computational reality.
 - **Substrate 2.0** — Hybrid silicon and quantum computational reality.
 - **Substrate 3.0** — Achronous civilization and the federation of Inner and Outer Civilizations.
 
-The project begins with the conceptual universe of *The Substrate Trilogy* by the Wachowski sisters and develops its technological and civilizational implications into a broader evolutionary framework.
+The project takes inspiration from a fictional universe referred to here as *The Substrate Trilogy* and develops speculative technological and civilizational scenarios from that starting point. Fictional inspiration does not provide scientific evidence for the scenarios.
 
-## Evolutionary Generations
+## Scenario Generations
 
 ### Substrate 1.0 — First Technical Singularity
 
@@ -57,7 +59,7 @@ Virtual worlds become independent environments of existence rather than merely s
 
 **Technological substrate:** Silicon computing combined with the proposed Universal Atemporal Relational Substrate (UARS).
 
-Substrate 3.0 represents a fundamental transition in the organization of civilization.
+In this scenario, Substrate 3.0 represents a hypothetical transition in the organization of civilization.
 
 Characteristics:
 
@@ -70,11 +72,11 @@ Characteristics:
 
 **Milestone:** Second Technical Singularity.
 
-Virtual worlds evolve from alternative environments of existence into primary centers of universal civilizational development.
+The scenario imagines virtual worlds evolving from alternative environments into major centers of civilizational development.
 
 ## Civilizational Architecture
 
-Substrate 3.0 establishes two fundamental classes of civilizations.
+The Substrate 3.0 scenario distinguishes two hypothetical classes of civilizations.
 
 ### Inner Civilizations
 
@@ -108,9 +110,9 @@ Characteristics:
 
 ## United Federation of Inner and Outer Civilizations
 
-Substrate 3.0 introduces a federative architecture connecting Inner and Outer Civilizations.
+The scenario imagines a federative architecture connecting Inner and Outer Civilizations.
 
-The Federation provides an organizational framework for cooperation and interoperability between two fundamentally different civilizational substrates:
+In the scenario, the Federation is an organizational framework for cooperation and interoperability between two assumed civilizational substrates:
 
 | Dimension | Inner Civilizations | Outer Civilizations |
 |---|---|---|
@@ -138,7 +140,7 @@ These distinctions are essential for understanding the transition from classical
 
 ## Evolutionary Timeline
 
-| Generation | Technological Substrate | Singularity | Civilizational Development |
+| Scenario generation | Assumed technological substrate | Hypothetical singularity | Imagined civilizational development |
 |---|---|---|---|
 | Substrate 1.0 | Silicon | First Technical Singularity | Emergence of computational realities |
 | Substrate 2.0 | Silicon + Quantum / Time-Free | Transitional Era | Virtual worlds achieve functional equivalence with physical reality |
@@ -184,14 +186,14 @@ Substrate-evolution/
 
 ## Relationship with UARS
 
-Substrate Evolution is part of the broader UARS ecosystem.
+Substrate Evolution is a separate speculative project that shares terminology and themes with UARS. It is not part of the physical theory and does not follow from its axioms or equations.
 
-UARS proposes the Universal Atemporal Relational Substrate underlying Inner Civilizations.
+The scenario uses UARS as a fictional or hypothetical substrate for Inner Civilizations; no theory or evidence in this repository establishes that such civilizations can exist there.
 
-Substrate Evolution explores the consequences of this substrate for computational systems, virtual worlds, civilizational development, and the emergence of a federated multi-substrate Universe.
+It explores imagined consequences for computational systems, virtual worlds, civilizational development, and a federated multi-substrate universe. These are narrative possibilities, not consequences demonstrated by UARS/URG.
 
 ## Vision
 
-**From simulated reality to autonomous virtual worlds. From autonomous virtual worlds to achronous civilizations. From separate civilizations to a federated Universe.**
+**A speculative arc: from simulated reality to autonomous virtual worlds, hypothetical achronous civilizations, and a federated universe.**
 
-Substrate Evolution explores the transition from the First to the Second Technical Singularity and the emergence of a civilization capable of existing and developing across fundamentally different substrates.
+Substrate Evolution imagines transitions across hypothetical technological singularities and a civilization operating across different substrates. It makes no physical prediction about whether these transitions or substrates are possible.

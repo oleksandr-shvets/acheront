@@ -44,6 +44,8 @@ The project aims to develop a consistent mathematical framework capable of conne
 
 UARS is a foundational hypothesis and research program, not an experimentally established physical theory.
 
+The repository also contains [Substrate Evolution](research/substrate-evolution/readme.md), a separate civilizational-futurist scenario project. Its proposed achronous civilizations and multi-substrate future are not consequences or predictions of UARS/URG; no mathematical derivation or empirical support for them is established here.
+
 ---
 
 ## 2. What is URG?
