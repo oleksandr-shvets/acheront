@@ -1,25 +1,29 @@
 # Formalization of UARS Relational Gravity
 
 **Status:** Working specification of a research hypothesis (Stages 1–5)  
-**Repository:** `https://github.com/oleksandr-shvets/uarst/`  
+**Repository:** `https://github.com/oleksandr-shvets/acheront`
 **Companion Supplement:** [`derivations.md`](derivations.md)
 
 ---
 
 ## 0. Purpose, Scope, and Methodological Status
 
-**UARS Relational Gravity** is treated in this document as a research hypothesis and a relational-signal interpretation of gravitational effects. The core idea is that gravitational phenomena are described through causal relations between events and the conditions of physical signal propagation on a fundamental spacetime substrate, without adopting the curvature of spacetime itself as a primary ontological object.
+**UARS Relational Gravity** is treated in this document as a research hypothesis and a relational-signal interpretation of gravitational effects. The core idea is that gravitational phenomena are described through causal relations between events and the conditions of physical signal propagation, without adopting the curvature of spacetime itself as a primary ontological object. The formalism is stated at the level of an *emergent* causal event structure $(\mathcal E,\prec)$ with signal-propagation conditions $\Phi$. It is conditional on the existence of this level and does **not** assume spacetime to be fundamental. The derivation of $(\mathcal E,\prec)$ from the atemporal substrate of the UARS ontology (see `README.md`, questions Q4–Q5) is an open problem and is not attempted here. Its benchmark calculations use the effective description within standard GR; they do not address Level 0.
 
 This document **does not** claim that the hypothesis is already a proven physical law or a complete replacement for general relativity (GR). All statements are classified by status:
 * `[Definition]` — a mathematical or operational definition of a quantity or object.
 * `[Axiom/Hypothesis]` — an initial assumption of the UARS model.
-* `[Consequence/Derivation]` — a statement obtained from definitions and axioms (detailed derivations are provided in `FORMALIZATION–RESULTS.md`).
+* `[Consequence/Derivation]` — a statement obtained from definitions and axioms (detailed derivations are provided in `derivations.md`).
 * `[Model Limitation]` — an explicit boundary on the applicability of an approximation or analogy.
 * `[Falsifiability Criterion]` — a condition under which a specific version of the model is considered falsified.
 
 ---
 
 ## 1. Stage 1: Axiomatics and Primitive Concepts (Ontological Framework)
+
+### 1.0. Interface to the UARS Ontology
+* **`AX-00` Emergence Interface `[Axiom/Hypothesis]`:** There exists a level of description at which the atemporal substrate $\mathcal U$ admits an effective event set $\mathcal E$, a partial order $\prec$, and local clock observables (proper-time readings along causal paths). All statements of Stages 1–5 refer to this level. *Status: not derived from $\mathcal U$; this is the principal open interface between the two layers of the programme.*
+* **`LIM-00` Conditional Character `[Model Limitation]`:** Results of Stages 1–5 are conditional on `AX-00`. They do not constitute evidence for the atemporal substrate, and failure to derive `AX-00` from $\mathcal U$ would not by itself invalidate Stages 1–5 as a description of effective gravitational phenomena.
 
 ### 1.1. Primitive Objects and Relations
 * **`DEF-01.1` Set of Events $\mathcal{E}$ `[Definition]`:** A set of elementary physical events $e \in \mathcal{E}$ (acts of interaction, emission, absorption, or local signal registration), primary with respect to any arbitrary coordinate grid.
@@ -28,7 +32,7 @@ This document **does not** claim that the hypothesis is already a proven physica
 * **`DEF-01.4` Causal Condition Parameters $\Phi$ `[Definition]`:** A set of local and nonlocal characteristics of the causal medium / substrate that determine signal propagation conditions.
 
 ### 1.2. Basic Axioms
-* **`AX-01.1` Primacy of Causality `[Axiom/Hypothesis]`:** The fundamental level of description is the causal structure $(\mathcal{E}, \prec)$ and signal propagation conditions $\Phi$, rather than a pre-assigned global curved spacetime metric.
+* **`AX-01.1` Primacy of Causality `[Axiom/Hypothesis]`:** At the level defined by `AX-00`, the primary description is the causal structure $(\mathcal{E}, \prec)$ and signal propagation conditions $\Phi$, rather than a pre-assigned global curved spacetime metric. The causal structure is itself understood as emergent from the underlying substrate (`AX-00`).
 * **`AX-01.2` Invariance of Causal Order `[Axiom/Hypothesis]`:** If $e_1 \prec e_2$, this causal relation and order do not depend on the choice of coordinate systems or observer description. The relativity of coordinate simultaneity applies to spacelike-separated / causally unconnected events and does not replace causal order.
 * **`AX-01.3` Distinction of Speeds and Parameters `[Axiom/Hypothesis]`:** The formalism distinguishes between:
   1. local signal propagation speed;
@@ -51,6 +55,7 @@ This document **does not** claim that the hypothesis is already a proven physica
 * **`PROP-02.2` Propagation Time Functional and Fermat's Principle `[Consequence/Derivation]`:** Along a path $\gamma$ with coordinate path element $\mathrm{d}l$, the effective signal propagation time is written as
   $$T[\gamma] = \int_{\gamma} \frac{\mathrm{d}l}{c_g} = \frac{1}{c_0} \int_{\gamma} n_{\mathrm{eff}}\,\mathrm{d}l,$$
   and the variational condition $\delta T[\gamma] = 0$ describes ray deflection in spatially inhomogeneous conditions of $n_{\mathrm{eff}}$.
+  `[Model Limitation]` The quantities $c_g$, $n_{\mathrm{eff}}$ and the functional $T[\gamma]$ presuppose a notion of duration (clock readings). In the atemporal setting this is available only after the emergence of clock observables (`AX-00`). A partial order $\prec$ alone does not define duration (README §7).
 * **`LIM-02.1` Limit of the Scalar Optical Analogy `[Model Limitation]`:** The relation $n_{\mathrm{eff}} = c_0 / c_g$ is a parameterization / ray analogy dependent on the choice of coordinates (when $c_g$ is a coordinate speed). A variable propagation speed on its own does not exhaust the full tensor structure of the gravitational field.
 
 ### 2.3. Reconstruction of Effective Interval and Metric $g_{\mathrm{eff}}$
@@ -102,12 +107,14 @@ This document **does not** claim that the hypothesis is already a proven physica
 
 ## 5. Stage 5: Documentation and Status Registry
 
-All detailed mathematical derivations, step-by-step checks of the definition $n_{\mathrm{eff}} = c_0 / c_g$, the propagation time functional, coordinate transformations, and limiting cases are collected in the separate document **`FORMALIZATION–RESULTS.md`**.
+All detailed mathematical derivations, step-by-step checks of the definition $n_{\mathrm{eff}} = c_0 / c_g$, the propagation time functional, coordinate transformations, and limiting cases are collected in the separate document **`derivations.md`**.
 
 | ID | Statement Title | Status | Dependencies |
 | :--- | :--- | :--- | :--- |
+| `AX-00` | Emergence interface to the UARS ontology | `[Axiom/Hypothesis]` | — |
+| `LIM-00` | Conditional character of Stages 1–5 | `[Model Limitation]` | `AX-00` |
 | `DEF-01.1`–`01.4` | Events $\mathcal{E}$, order $\prec$, paths $\gamma$, conditions $\Phi$ | `[Definition]` | — |
-| `AX-01.1`–`01.4` | Primacy of causality, invariance, distinction of quantities | `[Axiom/Hypothesis]` | `DEF-01.1`–`01.4` |
+| `AX-01.1`–`01.4` | Primacy of causality, invariance, distinction of quantities | `[Axiom/Hypothesis]` | `AX-00`, `DEF-01.1`–`01.4` |
 | `DEF-02.1`–`02.3` | Causal sets, $n_{\mathrm{eff}} = c_0 / c_g$, metric $g_{\mathrm{eff}}$ | `[Definition]` | `DEF-01.1`–`01.4`, `AX-01.3` |
 | `PROP-02.1`–`02.2` | Causal boundaries, propagation time, and Fermat's principle | `[Consequence/Derivation]` | `DEF-02.1`–`02.2` |
 | `LIM-02.1` | Limit of the scalar optical analogy | `[Model Limitation]` | `DEF-02.2`, `PROP-02.2` |

@@ -2,7 +2,7 @@
 
 **Main Specification:** [`FORMALIZATION.md`](FORMALIZATION.md)  
 
-This supplement collects step-by-step derivations, identities, and analyses of limiting regimes for the **UARS Relational Gravity** hypothesis in accordance with the statements in `FORMALIZATION.md`.
+This supplement collects step-by-step derivations, identities, and analyses of limiting regimes for the **UARS Relational Gravity** hypothesis in accordance with the statements in `FORMALIZATION.md`. Its results are confined to Level 1, the effective causal-event description, and comparisons with standard GR; they make no claim about deriving Level 1 from the Level 0 atemporal UARS substrate.
 
 ---
 

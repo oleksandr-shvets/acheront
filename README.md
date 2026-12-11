@@ -1,4 +1,4 @@
-# ACHERONT: Universal Atemporal Relational Substrate (ontology)
+# ACHERONT: UARS — Universal Atemporal Relational Substrate (ontology)
 ## Toward an Atemporal Computational Ontology of Emergent Space-Time and Physical Reality
 
 **Author:** Oleksandr A. Shvets  
@@ -10,7 +10,7 @@
 
 ## Abstract
 
-This paper introduces Acheront (Universal Atemporal Relational Substrate), a conceptual theory proposing that physical space-time and physical interactions may emerge from a more fundamental, atemporal relational computational structure.
+This paper introduces Acheront (UARS — Universal Atemporal Relational Substrate), a conceptual theory proposing that physical space-time and physical interactions may emerge from a more fundamental, atemporal relational computational structure.
 
 The central hypothesis is that the foundational substrate of physical reality does not require a pre-existing spatial geometry or temporal dimension. Instead, it is conceived as a universal computational structure characterized by relational organization, computational universality, and structural generativity.
 
@@ -34,13 +34,13 @@ Despite substantial progress in general relativity, quantum mechanics, and quant
 
 Several theoretical approaches investigate the possibility that space-time is not fundamental but emerges from deeper mathematical or physical structures.
 
-Relational Substrate explores a related possibility through a computational-relational approach.
+UARS explores a related possibility through a computational-relational approach.
 
 The central question is:
 
 **Can a universal computational structure exist without assuming space and time as fundamental dimensions, while allowing both to emerge as properties of its internal relational organization?**
 
-Atemporal Substrate proposes that the answer may be affirmative.
+UARS proposes that the answer may be affirmative.
 
 The theory begins with three conceptual distinctions:
 
@@ -54,7 +54,7 @@ These distinctions allow us to investigate a foundational substrate in which com
 
 We define UARS as:
 
-**Universal Relational Atemporal Substrate — a universal, atemporal, relational computational structure capable of generating and organizing structural configurations from which spatial, temporal, and physical properties may emerge.**
+**Universal Atemporal Relational Substrate — a universal, atemporal, relational computational structure capable of generating and organizing structural configurations from which spatial, temporal, and physical properties may emerge.**
 
 The substrate is not understood as a physical container.
 
@@ -315,6 +315,8 @@ However, UARS proposes a specific combination of foundational assumptions:
 5. Emergent physical space-time.
 
 The novelty of this combination, and whether it can yield results not obtainable from existing theories, remains to be established through mathematical development and comparison with existing literature.
+
+**Relation to UARS Relational Gravity.** The file `FORMALIZATION.md` develops the effective-gravity layer of the programme at the level of an emergent causal event structure. It is conditional on the emergence interface `AX-00` and does not claim to derive spacetime from the substrate. The bridge between the two layers is open (Q4, Q5, Q7).
 
 # 11. Fundamental Research Questions
 
