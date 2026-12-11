@@ -1,6 +1,6 @@
 # UARS Relational Gravity (URG)
 
-### Gravity as a Field-Dependent Constraint on Causal Propagation in Static Spacetime
+### A Level-1 Physical Interpretation of Causal Propagation and Effective Geometry
 
 **Part of the UARS Theory**
 
@@ -12,13 +12,13 @@ Domain: Theoretical Physics / Relational Gravity / General Relativity
 
 ## 1. Abstract
 
-UARS Relational Gravity (URG) is a proposed relational interpretation of gravitation in which spacetime is treated as a fundamentally static substrate, while gravitational fields affect the maximum propagation speed of causal interactions through vacuum.
+UARS Relational Gravity (URG) is a proposed physical interpretation at Level 1 of the UARS programme. Level 0 is the atemporal relational substrate; Level 1 is a conditional effective causal-metric description. URG investigates whether gravitational effects at Level 1 can be represented through field-dependent signal-propagation conditions and an effective geometry.
 
-Unlike the conventional geometric interpretation of General Relativity (GR), where gravitation is described through spacetime curvature, URG investigates whether gravitational phenomena can be described through variations in the causal propagation structure of an otherwise static spacetime.
+URG does not assume that spacetime is the Level-0 substrate or that the effective Level-1 geometry is static. It investigates whether a propagation-based interpretation can reproduce GR's predictions, while remaining explicit that an effective metric may still be curved.
 
 The central hypothesis is:
 
-> Spacetime itself does not dynamically curve under the influence of matter and energy. Instead, gravitational fields modify the maximum propagation speed of causal interactions, producing observable effects conventionally described as spacetime curvature.
+> At Level 1, gravitational fields may be represented through changes in causal signal-propagation conditions and effective geometry. This representation is conditional on the emergence of Level 1 from the atemporal Level-0 substrate, a derivation that remains open.
 
 URG seeks to investigate whether the mathematical and observational predictions of General Relativity can be recovered from this relational interpretation, and whether it offers a physically meaningful alternative to the geometric description of gravity.
 
@@ -30,13 +30,13 @@ This is a research hypothesis, not an established physical theory.
 
 URG proposes a distinction between:
 
-1. **Spacetime substrate** — a fundamentally static structure.
-2. **Causal relations** — relationships connecting physical events.
-3. **Causal propagation** — the physical realization of causal relationships.
-4. **Gravitational influence** — a field-dependent modification of propagation conditions.
-5. **Effective geometry** — the geometric description emerging from observable causal propagation.
+1. **Level-0 substrate** — the atemporal UARS relational ontology, with no primitive physical spacetime.
+2. **Level-1 causal relations** — an effective order connecting emergent physical events.
+3. **Causal propagation** — signal behavior described at Level 1.
+4. **Gravitational influence** — a proposed field-dependent modification of Level-1 propagation conditions.
+5. **Effective geometry** — a metric description reconstructed at Level 1, which may be curved.
 
-In this framework, gravitational effects may arise from variations in the maximum speed of causal propagation rather than from intrinsic changes in spacetime geometry.
+In this framework, gravitational effects may be represented by variations in causal-propagation conditions at Level 1, without treating spacetime geometry as primitive at Level 0.
 
 The hypothesis does not assume that spacetime is merely an illusion or that physical geometry is unobservable.
 
@@ -46,13 +46,13 @@ Instead, it questions whether geometric curvature is fundamental or an effective
 
 ## 3. Fundamental Principles
 
-### 3.1. Static Spacetime
+### 3.1. Level-0 Atemporality and Level-1 Effective Geometry
 
-The underlying spacetime substrate is assumed to possess a fixed spatial structure.
+The Level-0 UARS substrate is atemporal and does not presuppose physical space or spacetime.
 
-Matter and energy do not dynamically deform this fundamental substrate.
+The Level-1 effective geometry may be dynamic or curved. Whether it can be derived from Level 0 is open.
 
-This assumption distinguishes URG from the conventional geometric interpretation of GR.
+The fixed-spatial-metric ansatz studied below is one restricted Level-1 model, not a definition of UARS or a universal URG postulate.
 
 ### 3.2. Primacy of Causal Relations
 
@@ -208,18 +208,17 @@ The central question is whether gravitational geometry can emerge from a more fu
 
 ## 7. Relationship to UARS Theory
 
-URG theory is a specialized physical research direction within the broader Universal Achronous Relational Substrate (UARS) theory.
+URG is a specialized physical research direction within the broader Universal Atemporal Relational Substrate (UARS) programme.
 
 The conceptual relationship is:
 
 | UARS component | URG interpretation |
 |---|---|
-| Substrate | Fundamental spacetime structure |
-| Relations | Causal relationships between events |
-| Propagation | Physical realization of causal relations |
-| Constraints | Limits on causal propagation |
-| Gravity | Field-dependent propagation constraints |
-| Effective geometry | Observable geometric description |
+| UARS Level 0 | Atemporal relational substrate; no primitive spacetime |
+| Emergence interface | Open mapping from Level 0 to Level 1 |
+| Level 1 | Effective events, causal order, clocks, propagation, and metric description |
+| URG interpretation | Proposed field-dependent propagation account of gravitation at Level 1 |
+| Effective geometry | Potentially curved Level-1 metric description |
 
 URG investigates whether gravitational phenomena can be understood as manifestations of constraints on causal relations.
 
@@ -282,7 +281,7 @@ Investigate whether the framework can describe:
 
 The following questions remain unresolved.
 
-1. Can a static spatial substrate reproduce the complete phenomenology of GR?
+1. Can a candidate Level-1 model with a fixed spatial metric reproduce the complete phenomenology of GR?
 2. Can a gravitationally dependent local propagation limit be reconciled with local Lorentz invariance?
 3. Is the proposed propagation function scalar, tensorial, or derived from a deeper relational structure?
 4. Can gravitational time dilation emerge exclusively from propagation constraints?
@@ -317,7 +316,7 @@ The physical validity of the second interpretation must be established through m
 
 ## 11. Core Statement
 
-> Spacetime is fundamentally static. Gravity does not necessarily deform the substrate; it may modify the conditions under which causal relations propagate through it. What appears as spacetime curvature may be an effective geometric representation of gravitationally constrained causal propagation.
+> UARS Level 0 is atemporal. Conditional on an emergent Level 1, URG investigates whether gravitational effects can be represented by field-dependent causal propagation and effective geometry. The Level-0/Level-1 bridge remains undriven, and the Level-1 geometry may be curved.
 
 ---
 

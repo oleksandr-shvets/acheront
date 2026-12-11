@@ -3,7 +3,7 @@
 ## Relational Normalization as a Foundation for Emergent Physical Structures
 
 **Status:** Research proposal / early-stage theoretical framework  
-**Project:** Universal Achronous Relational Substrate (UARS)  
+**Project:** Universal Atemporal Relational Substrate (UARS)
 **Related research direction:** UARS Relational Gravity (URG)
 
 ---
@@ -16,7 +16,7 @@ The central idea is that a relational structure may have multiple representation
 
 RNF aims to define a canonical or normalized representation that preserves the relevant structural invariants while eliminating representational redundancy.
 
-Within the **Universal Achronous Relational Substrate (UARS)** hypothesis, this approach may provide a mathematical foundation for investigating how physical properties emerge from an underlying relational substrate.
+Within the **Universal Atemporal Relational Substrate (UARS)** hypothesis, this approach may provide a mathematical foundation for investigating how physical properties emerge from an underlying relational substrate.
 
 The research question is:
 
@@ -978,7 +978,7 @@ The following works provide relevant mathematical and physical context. They do 
 
 | Term | Meaning |
 |---|---|
-| UARS | Universal Achronous Relational Substrate |
+| UARS | Universal Atemporal Relational Substrate |
 | URG | UARS Relational Gravity |
 | RNF | Relational Normal Forms |
 | RNF-S | Structural Normalization |

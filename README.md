@@ -75,6 +75,18 @@ The theory does not initially assume that the substrate possesses dimensionality
 
 These properties must be derived or independently justified.
 
+## 2.1. Levels of Description
+
+UARS distinguishes two levels and one concrete physical research direction:
+
+| Level | Meaning | Status |
+|---|---|---|
+| **L0 — UARS ontology** | The atemporal relational substrate $\mathcal U=(\mathcal C,\mathcal R,\mathcal T,\mathcal I)$. It assumes no physical time, spacetime, causal order, or metric. Transformations in $\mathcal T$ are formal relations, not physical evolution. | Foundational hypothesis; mathematical structure remains to be specified. |
+| **L1 — Effective causal-metric description** | An emergent event set $\mathcal E$, causal order $\prec$, signal conditions $\Phi$, clock observables, and, where reconstructible, an effective metric $g_{\mathrm{eff}}$. | Conditional interface; not derived from L0. |
+| **URG — UARS Relational Gravity** | A proposed physical interpretation/model at L1 in which gravitational phenomena are described through field-dependent signal propagation and effective geometry. | Research hypothesis; its simplest fixed-spatial-metric ansatz fails the weak-field PPN $\gamma$ test, while a more general dynamics has not yet been specified. |
+
+URG is therefore not a claim that spacetime is the L0 substrate or that the effective L1 geometry is fundamentally static. Its specific physical content must come from a defined L1 dynamics and testable predictions.
+
 # 3. Axiomatic Foundations
 
 We propose five preliminary axioms.

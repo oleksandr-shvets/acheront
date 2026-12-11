@@ -4,7 +4,7 @@
 
 **Status:** Working Hypothesis  
 **Research Domain:** Quantum Foundations, Emergent Spacetime, Relational Ontology, Quantum Gravity  
-**Framework:** UARS — Universal Achronous Relational Substrate
+**Framework:** UARS — Universal Atemporal Relational Substrate
 
 ---
 
@@ -26,7 +26,7 @@ ARC is not presented as an established physical theory. It is a research hypothe
 
 # 2. Conceptual Background
 
-## 2.1. UARS — Universal Achronous Relational Substrate
+## 2.1. UARS — Universal Atemporal Relational Substrate
 
 UARS provides the underlying ontological framework.
 
@@ -128,9 +128,12 @@ The research framework proposes three conceptual layers.
 
 | Layer | Component | Function |
 |---|---|---|
-| L0 | UARS | Fundamental Achronous relational ontology |
-| L1 | ARC | Achronous connectivity between quantum systems |
-| L2 | Relational Gravity | Emergent spacetime geometry and gravitational manifestations |
+| Level / proposal | Meaning | Status |
+|---|---|---|
+| L0 — UARS | Atemporal relational substrate; no primitive physical spacetime | Foundational hypothesis |
+| L1 — effective description | Emergent physical events and observables; quantum and causal-metric structures require separate derivations | Conditional interface |
+| ARC | Proposed relational interpretation of quantum correlations at the effective level | Not derived from L0; its toy models use measurement-dependent distributions |
+| URG | Proposed gravitational interpretation at the effective causal-metric level | Not derived from L0; dynamics remain open |
 
 The proposed relationship is:
 
@@ -296,5 +299,5 @@ The deeper research ambition is to investigate whether quantum correlations and 
 **End of Report**
 
 Document: ARC Conceptual Research Report  
-Framework: UARS — Universal Achronous Relational Substrate  
+Framework: UARS — Universal Atemporal Relational Substrate
 Research Status: Exploratory Hypothesis

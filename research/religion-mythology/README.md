@@ -4,7 +4,7 @@
 
 ## 1. Overview
 
-This research project explores conceptual and structural parallels between the **Universal Achronous Relational Substrate (UARS)**, **UARS Relational Gravity (URG)**, and cosmological ideas found in religious, philosophical, and mythological traditions.
+This research project explores conceptual and structural parallels between the **Universal Atemporal Relational Substrate (UARS)**, **UARS Relational Gravity (URG)**, and cosmological ideas found in religious, philosophical, and mythological traditions.
 
 Across different cultures and historical periods, people have developed narratives and philosophical systems addressing fundamental questions:
 
@@ -35,7 +35,7 @@ The project has five primary objectives:
 
 ### 3.1 UARS — Ontological Perspective
 
-UARS proposes the **Universal Achronous Relational Substrate** as a fundamental relational foundation.
+UARS proposes the **Universal Atemporal Relational Substrate** as a fundamental relational foundation.
 
 Its ontological starting point is:
 

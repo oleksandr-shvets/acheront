@@ -3,7 +3,7 @@
 
 **Research Overview**  
 **Author:** Oleksandr A. Shvets  
-**Project:** UARS — Universal Relational Achronos Substrate  
+**Project:** UARS — Universal Atemporal Relational Substrate
 **Research Direction:** URG — UARS Relational Gravity  
 **Version:** 0.1.0  
 **Status:** Conceptual Research / Open Theoretical Investigation
@@ -14,7 +14,7 @@
 
 ## 1. What is UARS?
 
-**UARS (Universal Relational Achronos Substrate)** is an independent theoretical research initiative investigating whether physical spacetime and physical interactions can emerge from a more fundamental, atemporal relational computational structure.
+**UARS (Universal Atemporal Relational Substrate)** is an independent theoretical research initiative investigating whether physical spacetime and physical interactions can emerge from a more fundamental, atemporal relational computational structure.
 
 The central hypothesis is that physical space and time do not necessarily constitute the fundamental substrate of reality.
 
@@ -48,11 +48,11 @@ UARS is a foundational hypothesis and research program, not an experimentally es
 
 ## 2. What is URG?
 
-**URG (UARS Relational Gravity)** is a specialized research direction investigating the relationship between gravitational phenomena, causal propagation, and the effective geometry of spacetime.
+**URG (UARS Relational Gravity)** is a proposed physical interpretation at Level 1, the conditional effective causal-metric description, investigating the relationship between gravitational phenomena, signal propagation, and effective geometry.
 
 Its initial hypothesis is:
 
-> Spacetime can be understood as a fundamentally static substrate, while gravitational fields modify the maximum propagation speed of causal interactions through vacuum.
+> UARS Level 0 is an atemporal relational substrate. Conditional on an emergent Level 1, URG investigates whether gravitational effects can be represented through field-dependent signal propagation and effective geometry; the L0-to-L1 derivation remains open.
 
 This approach explores whether phenomena conventionally described through spacetime curvature can instead be understood through gravitationally dependent constraints on causal propagation.
 
@@ -86,7 +86,7 @@ In particular, a position-dependent coordinate speed of light already occurs in 
 
 ### Central research question
 
-**Can gravitational phenomena emerge from field-dependent causal propagation constraints within a fundamentally static substrate, without treating spacetime curvature as a fundamental property?**
+**Can an effective causal-metric description emerge from an atemporal relational substrate, and can URG reproduce gravitational observations within that effective level?**
 
 ---
 
@@ -249,7 +249,7 @@ Scientific criticism and independent verification are considered essential compo
 
 ## 7. Project and Contact
 
-**Project:** UARS — Universal Relational Achronos Substrate
+**Project:** UARS — Universal Atemporal Relational Substrate
 
 **Research Direction:** UARS Relational Gravity (URG)
 

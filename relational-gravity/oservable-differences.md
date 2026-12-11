@@ -15,7 +15,7 @@ The central objective is to determine whether UARS Relational Gravity (URG) make
 
 The working hypothesis is:
 
-> Spacetime is fundamentally static. Gravitational fields modify the maximum propagation speed of causal interactions, while observable gravitational phenomena emerge from changes in causal propagation conditions.
+> UARS Level 0 is an atemporal relational substrate. Conditional on an emergent Level 1, URG investigates whether gravitational effects can be represented through field-dependent signal propagation and effective geometry. The L0-to-L1 derivation remains open.
 
 Two possible outcomes are considered:
 
@@ -432,7 +432,7 @@ We should not ignore this result.
 
 ### 6.3. Revised Relational Interpretation
 
-A possible alternative is to distinguish the fundamental spatial substrate from its effective geometric representation.
+A possible research strategy is to distinguish the atemporal Level-0 substrate from the effective Level-1 geometry reconstructed from causal propagation.
 
 Define:
 
@@ -440,7 +440,7 @@ Define:
 h_{ij}^{(0)}
 \]
 
-as the fundamental static spatial substrate.
+as a candidate Level-1 fixed spatial metric in the restricted ansatz under study; it is not the Level-0 UARS substrate.
 
 Define:
 
@@ -520,7 +520,7 @@ whereas experiments require:
 
 ### Conclusion 3 — The Relational Substrate Hypothesis Remains Open
 
-A distinction between fundamental static substrate geometry and emergent effective geometry may provide a mathematically viable direction.
+A distinction between the atemporal Level-0 substrate and emergent Level-1 geometry may provide a mathematically viable direction.
 
 However, we must establish whether it produces new physical predictions or merely reformulates GR.
 
@@ -530,7 +530,7 @@ However, we must establish whether it produces new physical predictions or merel
 
 The central objective of URG Research Stage 02:
 
-> Can the complete effective spacetime metric of General Relativity be reconstructed from causal propagation relations within a fundamentally static spatial substrate, without treating spacetime curvature as a fundamental physical property?
+> Can the complete effective spacetime metric of General Relativity be reconstructed from causal propagation relations at Level 1, and can that Level-1 structure be derived from the atemporal Level-0 substrate?
 
 Three mathematical approaches deserve investigation:
 
@@ -538,7 +538,7 @@ Three mathematical approaches deserve investigation:
 2. **Relational Geometry** — Deriving effective metric properties from causal relations between events.
 3. **Emergent Spatial Geometry** — Recovering the spatial component of the GR metric from relational propagation constraints.
 
-The third approach is particularly interesting because it could preserve the foundational UARS assumption of a static substrate without requiring the effective geometry to be static.
+The third approach investigates whether effective spatial geometry can emerge at Level 1 from relational structure at Level 0. No spatial geometry is assumed to be part of the Level-0 substrate.
 
 ---
 

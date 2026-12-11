@@ -55,7 +55,7 @@ Virtual worlds become independent environments of existence rather than merely s
 
 ### Substrate 3.0 — Second Technical Singularity
 
-**Technological substrate:** Silicon computing combined with Universal Achronous Relational (UARS).
+**Technological substrate:** Silicon computing combined with the proposed Universal Atemporal Relational Substrate (UARS).
 
 Substrate 3.0 represents a fundamental transition in the organization of civilization.
 
@@ -78,13 +78,13 @@ Substrate 3.0 establishes two fundamental classes of civilizations.
 
 ### Inner Civilizations
 
-**Substrate:** Universal Achronous Relational (UARS).
+**Substrate:** Universal Atemporal Relational Substrate (UARS).
 
 **Infrastructure:** Achronous Computational Systems.
 
 Characteristics:
 
-- Existence supported by the Universal Achronous Relational substrate.
+- Existence hypothesized to be supported by the Universal Atemporal Relational Substrate.
 - Achronous computational infrastructure.
 - Relational rather than exclusively temporal organization.
 - Independence from conventional physical time-space.
@@ -114,7 +114,7 @@ The Federation provides an organizational framework for cooperation and interope
 
 | Dimension | Inner Civilizations | Outer Civilizations |
 |---|---|---|
-| Substrate | Universal Achronous Relational (UARS) | Physical Time-Space |
+| Substrate | Universal Atemporal Relational Substrate (UARS) | Physical time-space |
 | Infrastructure | Achronous Computational Systems | Physical Computational Systems |
 | Environment | Achronous Relational Worlds | Physical Worlds |
 | Temporal organization | Achronous | Chronological |
@@ -186,7 +186,7 @@ Substrate-evolution/
 
 Substrate Evolution is part of the broader UARS ecosystem.
 
-UARS provides the Universal Achronous Relational substrate underlying Inner Civilizations.
+UARS proposes the Universal Atemporal Relational Substrate underlying Inner Civilizations.
 
 Substrate Evolution explores the consequences of this substrate for computational systems, virtual worlds, civilizational development, and the emergence of a federated multi-substrate Universe.
 
